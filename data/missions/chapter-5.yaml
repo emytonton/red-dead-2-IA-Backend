@@ -1,0 +1,52 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: welcome-to-the-new-world
+  name_en: Welcome to the New World
+  name_pt: Bem-Vindo ao Novo Mundo
+  chapter: chapter-5
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Welcome_to_the_New_World
+- slug: a-kind-and-benevolent-despot
+  name_en: A Kind and Benevolent Despot
+  name_pt: Um Gentil e Benevolente Déspota
+  chapter: chapter-5
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/A_Kind_and_Benevolent_Despot
+- slug: savagery-unleashed
+  name_en: Savagery Unleashed
+  name_pt: Selvageria Desenfreada
+  chapter: chapter-5
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Savagery_Unleashed
+- slug: hell-hath-no-fury
+  name_en: Hell Hath No Fury
+  name_pt: Inferno e Fúria
+  chapter: chapter-5
+  order: 4
+  source_url: https://reddead.fandom.com/wiki/Hell_Hath_No_Fury
+- slug: paradise-mercifully-departed
+  name_en: Paradise Mercifully Departed
+  name_pt: Partindo do Paraíso
+  chapter: chapter-5
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/Paradise_Mercifully_Departed
+- slug: dear-uncle-tacitus
+  name_en: Dear Uncle Tacitus
+  name_pt: Querido Tio Tacitus
+  chapter: chapter-5
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/Dear_Uncle_Tacitus
+- slug: fleeting-joy
+  name_en: Fleeting Joy
+  name_pt: Alegria Efêmera
+  chapter: chapter-5
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/Fleeting_Joy
