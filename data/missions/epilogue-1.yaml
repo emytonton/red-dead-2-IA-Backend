@@ -1,0 +1,76 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: the-wheel
+  name_en: The Wheel
+  name_pt: A Vida não Para
+  chapter: epilogue-1
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/The_Wheel
+- slug: simple-pleasures
+  name_en: Simple Pleasures
+  name_pt: Prazeres Simples
+  chapter: epilogue-1
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Simple_Pleasures
+- slug: farming-for-beginners
+  name_en: Farming, For Beginners
+  name_pt: Como Ser um Fazendeiro, para Iniciantes
+  chapter: epilogue-1
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Farming,_For_Beginners
+- slug: fatherhood-for-beginners
+  name_en: Fatherhood, For Beginners
+  name_pt: Como Ser Pai, para Iniciantes
+  chapter: epilogue-1
+  order: 4
+  source_url: https://reddead.fandom.com/wiki/Fatherhood,_For_Beginners
+- slug: old-habits
+  name_en: Old Habits
+  name_pt: Velhos Hábitos
+  chapter: epilogue-1
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/Old_Habits
+- slug: fatherhood-for-idiots
+  name_en: Fatherhood, For Idiots
+  name_pt: Como Ser Pai, para Idiotas
+  chapter: epilogue-1
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/Fatherhood,_For_Idiots
+- slug: jim-milton-rides-again
+  name_en: Jim Milton Rides, Again?
+  name_pt: Jim Milton Ataca, Novamente?
+  chapter: epilogue-1
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/Jim_Milton_Rides,_Again%3F
+- slug: motherhood
+  name_en: Motherhood
+  name_pt: Maternidade
+  chapter: epilogue-1
+  order: 8
+  source_url: https://reddead.fandom.com/wiki/Motherhood
+- slug: gainful-employment
+  name_en: Gainful Employment
+  name_pt: Emprego Lucrativo
+  chapter: epilogue-1
+  order: 9
+  source_url: https://reddead.fandom.com/wiki/Gainful_Employment
+- slug: the-landowning-classes
+  name_en: The Landowning Classes
+  name_pt: A Classe Proprietária
+  chapter: epilogue-1
+  order: 10
+  source_url: https://reddead.fandom.com/wiki/The_Landowning_Classes
+- slug: home-of-the-gentry
+  name_en: Home of the Gentry?
+  name_pt: Misturando-se com a Gentalha?
+  chapter: epilogue-1
+  order: 11
+  source_url: https://reddead.fandom.com/wiki/Home_of_the_Gentry%3F
