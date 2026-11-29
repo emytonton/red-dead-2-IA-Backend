@@ -1,0 +1,65 @@
+# Raças de cavalo do Compêndio (19). Para os 100% bastam 10.
+# Lista conferida em PowerPyx (Full Compendium) e gtabase.com; links da Red Dead Wiki.
+# Sem nomes PT-BR (a wiki PT-BR não tem essas páginas; raças ficam com o nome original).
+
+category: horse
+source:
+  url: https://www.powerpyx.com/red-dead-redemption-2-full-compendium/
+  license: Lista de nomes (fatos) conferida na fonte; nenhum texto copiado
+items:
+- slug: american-paint
+  name_en: American Paint
+  source_url: https://reddead.fandom.com/wiki/American_Paint
+- slug: american-standardbred
+  name_en: American Standardbred
+  source_url: https://reddead.fandom.com/wiki/American_Standardbred_(RDR_2)
+- slug: andalusian
+  name_en: Andalusian
+  source_url: https://reddead.fandom.com/wiki/Andalusian
+- slug: appaloosa
+  name_en: Appaloosa
+  source_url: https://reddead.fandom.com/wiki/Appaloosa
+- slug: arabian
+  name_en: Arabian
+  source_url: https://reddead.fandom.com/wiki/Arabian
+- slug: ardennes
+  name_en: Ardennes
+  source_url: https://reddead.fandom.com/wiki/Ardennes
+- slug: belgian-draft
+  name_en: Belgian Draft
+- slug: dutch-warmblood
+  name_en: Dutch Warmblood
+  source_url: https://reddead.fandom.com/wiki/Dutch_Warmblood_(RDR_2)
+- slug: hungarian-halfbred
+  name_en: Hungarian Halfbred
+  source_url: https://reddead.fandom.com/wiki/Hungarian_Half-bred_(RDR_2)
+- slug: kentucky-saddler
+  name_en: Kentucky Saddler
+  source_url: https://reddead.fandom.com/wiki/Kentucky_Saddler_(RDR_2)
+- slug: missouri-fox-trotter
+  name_en: Missouri Fox Trotter
+  source_url: https://reddead.fandom.com/wiki/Missouri_Fox_Trotter
+- slug: morgan
+  name_en: Morgan
+  source_url: https://reddead.fandom.com/wiki/Morgan
+- slug: mustang
+  name_en: Mustang
+  source_url: https://reddead.fandom.com/wiki/Mustang
+- slug: nokota
+  name_en: Nokota
+  source_url: https://reddead.fandom.com/wiki/Nokota
+- slug: shire
+  name_en: Shire
+  source_url: https://reddead.fandom.com/wiki/Shire
+- slug: suffolk-punch
+  name_en: Suffolk Punch
+  source_url: https://reddead.fandom.com/wiki/Suffolk_Punch
+- slug: tennessee-walker
+  name_en: Tennessee Walker
+  source_url: https://reddead.fandom.com/wiki/Tennessee_Walker
+- slug: thoroughbred
+  name_en: Thoroughbred
+  source_url: https://reddead.fandom.com/wiki/Thoroughbred
+- slug: turkoman
+  name_en: Turkoman
+  source_url: https://reddead.fandom.com/wiki/Turkoman
