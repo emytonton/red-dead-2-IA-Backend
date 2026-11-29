@@ -1,0 +1,236 @@
+# Peixes (15 espécies, cada uma com sua versão lendária).
+# Fonte: Red Dead Wiki (Fandom), "Fishing" e páginas de cada espécie; nomes PT-BR
+# pelos links de idioma da wiki. Peixes lendários não têm página PT-BR (sem name_pt).
+# Licença CC BY-SA 3.0.
+
+category: fish
+source:
+  url: https://reddead.fandom.com/wiki/Fishing
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: bluegill
+  name_en: Bluegill
+  name_pt: Perca-Sol de Guelras Azuis
+  source_url: https://reddead.fandom.com/wiki/Bluegill
+- slug: bullhead-catfish
+  name_en: Bullhead Catfish
+  name_pt: Peixe-Gato-Cabeçudo
+  source_url: https://reddead.fandom.com/wiki/Bullhead_Catfish
+- slug: chain-pickerel
+  name_en: Chain Pickerel
+  name_pt: Lúcio-Negro
+  source_url: https://reddead.fandom.com/wiki/Chain_Pickerel
+- slug: channel-catfish
+  name_en: Channel Catfish
+  name_pt: Bagre-Americano
+  source_url: https://reddead.fandom.com/wiki/Channel_Catfish
+- slug: lake-sturgeon
+  name_en: Lake Sturgeon
+  name_pt: Esturjão-de-Lago
+  source_url: https://reddead.fandom.com/wiki/Lake_Sturgeon
+- slug: largemouth-bass
+  name_en: Largemouth Bass
+  name_pt: Achigã
+  source_url: https://reddead.fandom.com/wiki/Largemouth_Bass
+- slug: longnose-gar
+  name_en: Longnose Gar
+  name_pt: Boca-de-Jacaré
+  source_url: https://reddead.fandom.com/wiki/Longnose_Gar
+- slug: muskie
+  name_en: Muskie
+  name_pt: Lúcio-Almiscarado
+  source_url: https://reddead.fandom.com/wiki/Muskie
+- slug: northern-pike
+  name_en: Northern Pike
+  name_pt: Lúcio
+  source_url: https://reddead.fandom.com/wiki/Northern_Pike
+- slug: perch
+  name_en: Perch
+  name_pt: Perca
+  source_url: https://reddead.fandom.com/wiki/Perch
+- slug: redfin-pickerel
+  name_en: Redfin Pickerel
+  name_pt: Lúcio-Colorado
+  source_url: https://reddead.fandom.com/wiki/Redfin_Pickerel
+- slug: rock-bass
+  name_en: Rock Bass
+  name_pt: Achigã-da-Rocha
+  source_url: https://reddead.fandom.com/wiki/Rock_Bass
+- slug: smallmouth-bass
+  name_en: Smallmouth Bass
+  name_pt: Achigã-Boca-Pequena
+  source_url: https://reddead.fandom.com/wiki/Smallmouth_Bass
+- slug: sockeye-salmon
+  name_en: Sockeye Salmon
+  name_pt: Salmão-Vermelho
+  source_url: https://reddead.fandom.com/wiki/Sockeye_Salmon
+- slug: steelhead-trout
+  name_en: Steelhead Trout
+  name_pt: Truta-Arco-Íris
+  source_url: https://reddead.fandom.com/wiki/Steelhead_Trout
+items:
+- slug: bluegill
+  name_en: Bluegill
+  name_pt: Perca-Sol de Guelras Azuis
+  group: bluegill
+  source_url: https://reddead.fandom.com/wiki/Bluegill
+- slug: legendary-bluegill
+  name_en: Legendary Bluegill
+  group: bluegill
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Bluegill
+- slug: bullhead-catfish
+  name_en: Bullhead Catfish
+  name_pt: Peixe-Gato-Cabeçudo
+  group: bullhead-catfish
+  source_url: https://reddead.fandom.com/wiki/Bullhead_Catfish
+- slug: legendary-bullhead-catfish
+  name_en: Legendary Bullhead Catfish
+  group: bullhead-catfish
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Bullhead_Catfish
+- slug: chain-pickerel
+  name_en: Chain Pickerel
+  name_pt: Lúcio-Negro
+  group: chain-pickerel
+  source_url: https://reddead.fandom.com/wiki/Chain_Pickerel
+- slug: legendary-chain-pickerel
+  name_en: Legendary Chain Pickerel
+  group: chain-pickerel
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Chain_Pickerel
+- slug: channel-catfish
+  name_en: Channel Catfish
+  name_pt: Bagre-Americano
+  group: channel-catfish
+  source_url: https://reddead.fandom.com/wiki/Channel_Catfish
+- slug: legendary-channel-catfish
+  name_en: Legendary Channel Catfish
+  group: channel-catfish
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Channel_Catfish
+- slug: lake-sturgeon
+  name_en: Lake Sturgeon
+  name_pt: Esturjão-de-Lago
+  group: lake-sturgeon
+  source_url: https://reddead.fandom.com/wiki/Lake_Sturgeon
+- slug: legendary-lake-sturgeon
+  name_en: Legendary Lake Sturgeon
+  group: lake-sturgeon
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Lake_Sturgeon
+- slug: largemouth-bass
+  name_en: Largemouth Bass
+  name_pt: Achigã
+  group: largemouth-bass
+  source_url: https://reddead.fandom.com/wiki/Largemouth_Bass
+- slug: legendary-largemouth-bass
+  name_en: Legendary Largemouth Bass
+  group: largemouth-bass
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Largemouth_Bass
+- slug: longnose-gar
+  name_en: Longnose Gar
+  name_pt: Boca-de-Jacaré
+  group: longnose-gar
+  source_url: https://reddead.fandom.com/wiki/Longnose_Gar
+- slug: legendary-longnose-gar
+  name_en: Legendary Longnose Gar
+  group: longnose-gar
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Longnose_Gar
+- slug: muskie
+  name_en: Muskie
+  name_pt: Lúcio-Almiscarado
+  group: muskie
+  source_url: https://reddead.fandom.com/wiki/Muskie
+- slug: legendary-muskie
+  name_en: Legendary Muskie
+  group: muskie
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Muskie
+- slug: northern-pike
+  name_en: Northern Pike
+  name_pt: Lúcio
+  group: northern-pike
+  source_url: https://reddead.fandom.com/wiki/Northern_Pike
+- slug: legendary-northern-pike
+  name_en: Legendary Northern Pike
+  group: northern-pike
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Northern_Pike
+- slug: perch
+  name_en: Perch
+  name_pt: Perca
+  group: perch
+  source_url: https://reddead.fandom.com/wiki/Perch
+- slug: legendary-perch
+  name_en: Legendary Perch
+  group: perch
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Perch
+- slug: redfin-pickerel
+  name_en: Redfin Pickerel
+  name_pt: Lúcio-Colorado
+  group: redfin-pickerel
+  source_url: https://reddead.fandom.com/wiki/Redfin_Pickerel
+- slug: legendary-redfin-pickerel
+  name_en: Legendary Redfin Pickerel
+  group: redfin-pickerel
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Redfin_Pickerel
+- slug: rock-bass
+  name_en: Rock Bass
+  name_pt: Achigã-da-Rocha
+  group: rock-bass
+  source_url: https://reddead.fandom.com/wiki/Rock_Bass
+- slug: legendary-rock-bass
+  name_en: Legendary Rock Bass
+  group: rock-bass
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Rock_Bass
+- slug: smallmouth-bass
+  name_en: Smallmouth Bass
+  name_pt: Achigã-Boca-Pequena
+  group: smallmouth-bass
+  source_url: https://reddead.fandom.com/wiki/Smallmouth_Bass
+- slug: legendary-smallmouth-bass
+  name_en: Legendary Smallmouth Bass
+  group: smallmouth-bass
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Smallmouth_Bass
+- slug: sockeye-salmon
+  name_en: Sockeye Salmon
+  name_pt: Salmão-Vermelho
+  group: sockeye-salmon
+  source_url: https://reddead.fandom.com/wiki/Sockeye_Salmon
+- slug: legendary-sockeye-salmon
+  name_en: Legendary Sockeye Salmon
+  group: sockeye-salmon
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Sockeye_Salmon
+- slug: steelhead-trout
+  name_en: Steelhead Trout
+  name_pt: Truta-Arco-Íris
+  group: steelhead-trout
+  source_url: https://reddead.fandom.com/wiki/Steelhead_Trout
+- slug: legendary-steelhead-trout
+  name_en: Legendary Steelhead Trout
+  group: steelhead-trout
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Steelhead_Trout
