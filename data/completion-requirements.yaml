@@ -1,0 +1,221 @@
+# Requisitos para os 100% de conclusão (Progresso > Conclusão total no jogo).
+# Fonte: Red Dead Wiki (Fandom), "100% Completion (RDR2)", licença CC BY-SA 3.0.
+# A wiki não tem versão PT-BR desta página: os textos em português são tradução própria
+# (nomes de missões seguem os nomes oficiais em PT-BR).
+
+category: completion_requirement
+source:
+  url: https://reddead.fandom.com/wiki/100%25_Completion_(RDR2)
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: missions-and-events
+  name_en: Missions and Events
+  name_pt: Missões e eventos
+- slug: collectibles
+  name_en: Collectibles
+  name_pt: Colecionáveis
+- slug: compendium
+  name_en: Compendium
+  name_pt: Compêndio
+- slug: player
+  name_en: Player
+  name_pt: Jogador
+- slug: miscellaneous
+  name_en: Miscellaneous
+  name_pt: Diversos
+items:
+- slug: missions-and-events-1
+  name_en: Complete all 107 story missions required to finish the story.
+  name_pt: Conclua as 107 missões da história necessárias para terminar o jogo.
+  group: missions-and-events
+  order: 1
+  target: 107
+- slug: missions-and-events-2
+  name_en: Complete any 10 stranger mission strands.
+  name_pt: Conclua 10 linhas de missões de estranhos quaisquer.
+  group: missions-and-events
+  order: 2
+  target: 10
+- slug: missions-and-events-3
+  name_en: Complete any 5 bounty hunter missions.
+  name_pt: Conclua 5 missões de caça a recompensas quaisquer.
+  group: missions-and-events
+  order: 3
+  target: 5
+- slug: missions-and-events-4
+  name_en: Complete 25 random encounters.
+  name_pt: Conclua 25 encontros aleatórios.
+  group: missions-and-events
+  order: 4
+  target: 25
+- slug: missions-and-events-5
+  name_en: Survive a gang ambush.
+  name_pt: Sobreviva a uma emboscada de gangue.
+  group: missions-and-events
+  order: 5
+- slug: missions-and-events-6
+  name_en: Clear 6 gang hideouts.
+  name_pt: Limpe 6 esconderijos de gangues.
+  group: missions-and-events
+  order: 6
+  target: 6
+- slug: collectibles-1
+  name_en: Find any 1 Point of Interest.
+  name_pt: Encontre 1 ponto de interesse qualquer.
+  group: collectibles
+  order: 1
+  target: 1
+- slug: collectibles-2
+  name_en: Visit all 9 graves of your fallen companions. (Available only after story completion)
+  name_pt: Visite os 9 túmulos dos companheiros mortos (só depois de terminar a história).
+  group: collectibles
+  order: 2
+  target: 9
+- slug: collectibles-3
+  name_en: Collect 1 complete set of Cigarette Cards.
+  name_pt: Junte 1 coleção completa de cartas de cigarro.
+  group: collectibles
+  order: 3
+  target: 1
+- slug: collectibles-4
+  name_en: Complete A Test of Faith.
+  name_pt: Conclua "Um Teste de Fé".
+  group: collectibles
+  order: 4
+- slug: collectibles-5
+  name_en: Complete A Fisher of Fish.
+  name_pt: Conclua "Pescando como Peixe".
+  group: collectibles
+  order: 5
+- slug: collectibles-6
+  name_en: Complete Duchesses and other Animals.
+  name_pt: Conclua "Duquesas e Outros Animais".
+  group: collectibles
+  order: 6
+- slug: collectibles-7
+  name_en: Complete Geology for Beginners.
+  name_pt: Conclua "Geologia para Iniciantes".
+  group: collectibles
+  order: 7
+- slug: collectibles-8
+  name_en: Complete A Better World, A New Friend.
+  name_pt: Conclua "Um Mundo Melhor, um Novo Amigo".
+  group: collectibles
+  order: 8
+- slug: collectibles-9
+  name_en: Complete a Treasure Hunt chain.
+  name_pt: Conclua uma sequência de caça ao tesouro.
+  group: collectibles
+  order: 9
+- slug: collectibles-10
+  name_en: Find all 20 Dreamcatchers.
+  name_pt: Encontre os 20 filtros dos sonhos.
+  group: collectibles
+  order: 10
+  target: 20
+- slug: compendium-1
+  name_en: Discover any 50 animal species.
+  name_pt: Descubra 50 espécies de animais quaisquer.
+  group: compendium
+  order: 1
+  target: 50
+- slug: compendium-2
+  name_en: Discover any 10 Equipment items.
+  name_pt: Descubra 10 equipamentos quaisquer.
+  group: compendium
+  order: 2
+  target: 10
+- slug: compendium-3
+  name_en: Discover any 10 fish species.
+  name_pt: Descubra 10 espécies de peixes quaisquer.
+  group: compendium
+  order: 3
+  target: 10
+- slug: compendium-4
+  name_en: Discover all 6 gangs.
+  name_pt: Descubra as 6 gangues.
+  group: compendium
+  order: 4
+  target: 6
+- slug: compendium-5
+  name_en: Discover any 10 horse breeds.
+  name_pt: Descubra 10 raças de cavalo quaisquer.
+  group: compendium
+  order: 5
+  target: 10
+- slug: compendium-6
+  name_en: Discover any 20 plant species.
+  name_pt: Descubra 20 espécies de plantas quaisquer.
+  group: compendium
+  order: 6
+  target: 20
+- slug: compendium-7
+  name_en: Discover 48 weapons.
+  name_pt: Descubra 48 armas.
+  group: compendium
+  order: 7
+  target: 48
+- slug: player-1
+  name_en: Reach Level 10 Health, Stamina, and Dead Eye.
+  name_pt: Chegue ao nível 10 de Vida, Fôlego e Olhos da Morte.
+  group: player
+  order: 1
+- slug: player-2
+  name_en: Achieve level 4 Bonding with your Horse.
+  name_pt: Alcance o nível 4 de vínculo com o seu cavalo.
+  group: player
+  order: 2
+- slug: player-3
+  name_en: Complete all 90 Challenges.
+  name_pt: Conclua os 90 desafios.
+  group: player
+  order: 3
+  target: 90
+- slug: miscellaneous-1
+  name_en: Investigate any 5 shacks.
+  name_pt: Investigue 5 cabanas quaisquer.
+  group: miscellaneous
+  order: 1
+  target: 5
+- slug: miscellaneous-2
+  name_en: Kill any 5 Legendary Animals.
+  name_pt: Mate 5 animais lendários quaisquer.
+  group: miscellaneous
+  order: 2
+  target: 5
+- slug: miscellaneous-3
+  name_en: Play each table game at least once.
+  name_pt: Jogue cada jogo de mesa pelo menos uma vez.
+  group: miscellaneous
+  order: 3
+- slug: miscellaneous-4
+  name_en: Interact with 5 special characters.
+  name_pt: Interaja com 5 personagens especiais.
+  group: miscellaneous
+  order: 4
+  target: 5
+- slug: miscellaneous-5
+  name_en: Take a bath at least once. (Available in hotels)
+  name_pt: Tome banho pelo menos uma vez (nos hotéis).
+  group: miscellaneous
+  order: 5
+- slug: miscellaneous-6
+  name_en: Watch a show.
+  name_pt: Assista a um espetáculo.
+  group: miscellaneous
+  order: 6
+- slug: miscellaneous-7
+  name_en: Watch a live show at the Theater.
+  name_pt: Assista a um espetáculo ao vivo no teatro.
+  group: miscellaneous
+  order: 7
+- slug: miscellaneous-8
+  name_en: Craft 1 recipe from six different category types.
+  name_pt: Fabrique 1 receita de seis categorias diferentes.
+  group: miscellaneous
+  order: 8
+- slug: miscellaneous-9
+  name_en: Complete a Home Robbery, a Shop Robbery, a Coach Robbery and a Train Robbery.
+  name_pt: Faça um roubo a casa, um roubo a loja, um roubo a carruagem e um roubo a trem.
+  group: miscellaneous
+  order: 9
