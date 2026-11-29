@@ -1,0 +1,127 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: further-questions-of-female-suffrage
+  name_en: Further Questions of Female Suffrage
+  name_pt: Mais Questões sobre o Sufrágio Feminino
+  chapter: chapter-3
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Further_Questions_of_Female_Suffrage
+- slug: friends-in-very-low-places
+  name_en: Friends in Very Low Places
+  name_pt: Amigos em Todos os Lugares
+  chapter: chapter-3
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Friends_in_Very_Low_Places
+- slug: a-short-walk-in-a-pretty-town
+  name_en: A Short Walk in a Pretty Town
+  name_pt: Um Breve Passeio em uma Bela Cidade
+  chapter: chapter-3
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/A_Short_Walk_in_a_Pretty_Town
+- slug: blood-feuds-ancient-and-modern
+  name_en: Blood Feuds, Ancient and Modern
+  name_pt: Rixas de Família, Velhas e Novas
+  chapter: chapter-3
+  order: 4
+  source_url: https://reddead.fandom.com/wiki/Blood_Feuds,_Ancient_and_Modern
+- slug: the-battle-of-shady-belle
+  name_en: The Battle of Shady Belle
+  name_pt: A Batalha de Shady Belle
+  chapter: chapter-3
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/The_Battle_of_Shady_Belle
+- slug: the-new-south
+  name_en: The New South
+  name_pt: O Novo Sul
+  chapter: chapter-3
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/The_New_South
+- slug: the-course-of-true-love-i
+  name_en: The Course of True Love I
+  name_pt: A Rota do Verdadeiro Amor - Parte I
+  chapter: chapter-3
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_I
+- slug: american-distillation
+  name_en: American Distillation
+  name_pt: Destilação Americana
+  chapter: chapter-3
+  order: 8
+  source_url: https://reddead.fandom.com/wiki/American_Distillation
+- slug: an-honest-mistake
+  name_en: An Honest Mistake
+  name_pt: Boas Intenções
+  chapter: chapter-3
+  order: 9
+  source_url: https://reddead.fandom.com/wiki/An_Honest_Mistake
+- slug: the-course-of-true-love-ii
+  name_en: The Course of True Love II
+  name_pt: A Rota do Verdadeiro Amor - Parte II
+  chapter: chapter-3
+  order: 10
+  source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_II
+- slug: the-course-of-true-love-iii
+  name_en: The Course of True Love III
+  name_pt: A Rota do Verdadeiro Amor - Parte III
+  chapter: chapter-3
+  order: 11
+  source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_III
+- slug: advertising-the-new-american-art
+  name_en: Advertising, The New American Art
+  name_pt: Propaganda, a Nova Arte Americana
+  chapter: chapter-3
+  order: 12
+  source_url: https://reddead.fandom.com/wiki/Advertising,_The_New_American_Art
+- slug: magicians-for-sport
+  name_en: Magicians for Sport
+  name_pt: Mágicos nas Horas Vagas
+  chapter: chapter-3
+  order: 13
+  source_url: https://reddead.fandom.com/wiki/Magicians_for_Sport
+- slug: the-fine-joys-of-tobacco
+  name_en: The Fine Joys of Tobacco
+  name_pt: Os Simples Prazeres do Tabaco
+  chapter: chapter-3
+  order: 14
+  source_url: https://reddead.fandom.com/wiki/The_Fine_Joys_of_Tobacco
+- slug: horse-flesh-for-dinner
+  name_en: Horse Flesh for Dinner
+  name_pt: Bife a Cavalo
+  chapter: chapter-3
+  order: 15
+  source_url: https://reddead.fandom.com/wiki/Horse_Flesh_for_Dinner
+- slug: blessed-are-the-peacemakers
+  name_en: Blessed are the Peacemakers
+  name_pt: Bem-Aventurados os Pacificadores
+  chapter: chapter-3
+  order: 16
+  source_url: https://reddead.fandom.com/wiki/Blessed_are_the_Peacemakers
+- slug: preaching-forgiveness-as-he-went
+  name_en: Preaching Forgiveness as He Went
+  name_pt: Pregando Perdão por onde Passa
+  chapter: chapter-3
+  order: 17
+  source_url: https://reddead.fandom.com/wiki/Preaching_Forgiveness_as_He_Went
+- slug: sodom-back-to-gomorrah
+  name_en: Sodom? Back to Gomorrah
+  name_pt: Sodoma? Voltando para Gomorra
+  chapter: chapter-3
+  order: 18
+  source_url: https://reddead.fandom.com/wiki/Sodom%3F_Back_to_Gomorrah
+- slug: money-lending-and-other-sins-iv
+  name_en: Money Lending and Other Sins IV
+  name_pt: Agiotagem e Outros Pecados - Parte IV  # inferido pelo padrão da série; sem página na wiki PT-BR
+  chapter: chapter-3
+  order: 19
+  tags:
+  - honor
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_IV
