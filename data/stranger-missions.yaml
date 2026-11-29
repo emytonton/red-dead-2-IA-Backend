@@ -1,0 +1,147 @@
+# Missões de estranhos (linhas de missões opcionais). Para os 100% bastam 10 linhas.
+# "Money Lending", "Do Not Seek Absolution", "Of Men and Angels", "Help a Brother Out"
+# e "Brothers and Sisters" também são de estranhos, mas ficam nas missões da história.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II"
+# (PT-BR), licença CC BY-SA 3.0. Nomes PT-BR: 10 pelos links de idioma da wiki e o resto
+# pareado pelo título equivalente na lista PT-BR.
+
+category: stranger_mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: a-better-world-a-new-friend
+  name_en: A Better World, A New Friend
+  name_pt: Um Mundo Melhor, um Novo Amigo
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/A_Better_World,_A_New_Friend
+- slug: a-bright-bouncing-boy
+  name_en: A Bright Bouncing Boy
+  name_pt: Um Garoto Elétrico
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/A_Bright_Bouncing_Boy
+- slug: a-fine-night-for-it
+  name_en: A Fine Night For It
+  name_pt: O Povo da Noite
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/A_Fine_Night_For_It
+- slug: a-fisher-of-fish
+  name_en: A Fisher of Fish
+  name_pt: Pescando como Peixe
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/A_Fisher_of_Fish
+- slug: a-test-of-faith
+  name_en: A Test of Faith
+  name_pt: Um Teste de Fé
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/A_Test_of_Faith
+- slug: all-that-glitters
+  name_en: All That Glitters
+  name_pt: Tudo que Brilha
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/All_That_Glitters
+- slug: american-dreams
+  name_en: American Dreams
+  name_pt: Sonhos Americanos
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/American_Dreams
+- slug: arcadia-for-amateurs
+  name_en: Arcadia for Amateurs
+  name_pt: Arcádia para Amadores
+  parts: 5
+  source_url: https://reddead.fandom.com/wiki/Arcadia_for_Amateurs
+- slug: duchesses-and-other-animals
+  name_en: Duchesses and other Animals
+  name_pt: Duquesas e Outros Animais
+  parts: 6
+  source_url: https://reddead.fandom.com/wiki/Duchesses_and_other_Animals
+- slug: fundraiser
+  name_en: Fundraiser
+  name_pt: Arrecadação de Fundos
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/Fundraiser
+- slug: geology-for-beginners
+  name_en: Geology for Beginners
+  name_pt: Geologia para Iniciantes
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/Geology_for_Beginners
+- slug: hes-british-of-course
+  name_en: He's British, of Course
+  name_pt: Só Podia ser Britânico
+  parts: 5
+  source_url: https://reddead.fandom.com/wiki/He's_British,_of_Course
+- slug: idealism-and-pragmatism-for-beginners
+  name_en: Idealism and Pragmatism for Beginners
+  name_pt: Idealismo e Pragmatismo para Iniciantes
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/Idealism_and_Pragmatism_for_Beginners
+- slug: no-good-deed
+  name_en: No Good Deed
+  name_pt: Nenhuma Boa Ação…
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/No_Good_Deed
+- slug: oh-brother
+  name_en: Oh, Brother
+  name_pt: Oh, Irmão
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/Oh,_Brother
+- slug: smoking-and-other-hobbies
+  name_en: Smoking and other Hobbies
+  name_pt: Fumar e Outros Passatempos
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/Smoking_and_other_Hobbies
+- slug: the-american-inferno-burnt-out
+  name_en: The American Inferno, Burnt Out
+  name_pt: O Inferno Americano, Queimado
+  parts: 5
+  source_url: https://reddead.fandom.com/wiki/The_American_Inferno,_Burnt_Out
+- slug: the-artists-way
+  name_en: The Artist’s Way
+  name_pt: Arte e Manha
+  parts: 4
+  source_url: https://reddead.fandom.com/wiki/The_Artist%E2%80%99s_Way
+- slug: the-iniquities-of-history
+  name_en: The Iniquities of History
+  name_pt: As Iniquidades da História
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/The_Iniquities_of_History
+- slug: the-mercies-of-knowledge
+  name_en: The Mercies of Knowledge
+  name_pt: As Benevolências do Conhecimento
+  parts: 7
+  source_url: https://reddead.fandom.com/wiki/The_Mercies_of_Knowledge
+- slug: the-noblest-of-men-and-a-woman
+  name_en: The Noblest of Men, and a Woman
+  name_pt: O mais Nobre dos Homens e uma Mulher
+  parts: 4
+  source_url: https://reddead.fandom.com/wiki/The_Noblest_of_Men,_and_a_Woman
+- slug: the-smell-of-the-grease-paint
+  name_en: The Smell of the Grease Paint
+  name_pt: O Cheiro de Tinta a Óleo
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/The_Smell_of_the_Grease_Paint
+- slug: the-ties-that-bind-us
+  name_en: The Ties That Bind Us
+  name_pt: Os Laços que nos Unem
+  parts: 4
+  source_url: https://reddead.fandom.com/wiki/The_Ties_That_Bind_Us
+- slug: the-veteran
+  name_en: The Veteran
+  name_pt: O Veterano
+  parts: 4
+  source_url: https://reddead.fandom.com/wiki/The_Veteran
+- slug: the-wisdom-of-the-elders
+  name_en: The Wisdom of the Elders
+  name_pt: A Sabedoria dos Anciãos
+  parts: 5
+  source_url: https://reddead.fandom.com/wiki/The_Wisdom_of_the_Elders
+- slug: to-the-ends-of-the-earth
+  name_en: To the Ends of the Earth
+  name_pt: Cada Palmo de Terra
+  parts: 1
+  source_url: https://reddead.fandom.com/wiki/To_the_Ends_of_the_Earth
+- slug: charlotte-balfour
+  name_en: Charlotte Balfour missions
+  name_pt: Missões de Charlotte Balfour
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/Charlotte_Balfour
