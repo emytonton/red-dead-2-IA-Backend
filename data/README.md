@@ -14,6 +14,14 @@ data/
   collectibles/dreamcatchers.yaml   filtros dos sonhos (20)
   collectibles/dinosaur-bones.yaml  ossos de dinossauro (30)
   collectibles/rock-carvings.yaml   entalhes em rocha (10)
+  compendium/horses.yaml            raças de cavalo (19)
+  compendium/weapons.yaml           armas (60 do compêndio + 8 a conferir)
+  compendium/equipment.yaml         equipamentos (74)
+  compendium/gangs.yaml             gangues (6)
+  gang-hideouts.yaml                esconderijos de gangue (9)
+  bounties.yaml                     caça a recompensas (13 cartazes + 8 durante missões)
+  treasure-hunts.yaml               sequências de mapas do tesouro (8)
+  points-of-interest.yaml           pontos de interesse (50)
   completion-requirements.yaml      requisitos para os 100% (35)
 ```
 
@@ -35,19 +43,21 @@ O CI roda a mesma validação (e `tests/test_dataset_files.py`, que confere as c
 | `group` | Grupo do item (espécie, conjunto de desafios, coleção, estado), definido em `groups` |
 | `region` | Estado e/ou área do mapa |
 | `chapter` / `order` | Capítulo e ordem (missões: ordem sugerida; desafios: nível; colecionáveis: número) |
-| `parts` | Quantidade de partes (missões de estranhos) |
+| `parts` | Quantidade de partes (missões de estranhos) ou de mapas (caças ao tesouro) |
 | `target` | Quantidade exigida (requisitos de 100%) |
-| `tags` | `optional`, `honor`, `cutscene`, `legendary` |
+| `tags` | `optional`, `honor`, `cutscene`, `legendary`, `mission_specific`, `exclusive` (edição especial/pré-venda), `unverified` (fontes divergem) |
 | `source_url` | Página de origem |
 
 ## Fontes e licença
 
-Só use fontes de licença aberta, com atribuição. O conteúdo atual vem da [Red Dead Wiki](https://reddead.fandom.com) (Fandom), em inglês e PT-BR, sob **CC BY-SA 3.0**; cada arquivo registra a fonte em `source` e os itens em `source_url`. Os dados derivados seguem a mesma licença.
+Textos (descrições, dicas de local) só de fontes de licença aberta, com atribuição. O conteúdo vem principalmente da [Red Dead Wiki](https://reddead.fandom.com) (Fandom), em inglês e PT-BR, sob **CC BY-SA 3.0**; cada arquivo registra a fonte em `source` e os itens em `source_url`. Os dados derivados seguem a mesma licença.
+
+Quando a wiki não tem a lista completa, os **nomes** (fatos) são conferidos em guias como [PowerPyx](https://www.powerpyx.com/red-dead-redemption-2-full-compendium/) e [gtabase.com](https://www.gtabase.com/red-dead-redemption-2/guides/red-dead-redemption-2-100-completion-guide-checklist), sem copiar texto deles. Isso vale para as listas do compêndio de cavalos, armas, equipamentos e gangues; links e detalhes continuam vindo da wiki.
 
 Quando a wiki não tem versão PT-BR, o cabeçalho do arquivo diz o que foi feito:
 
 - **Requisitos de 100%:** textos em português são tradução própria.
-- **Peixes lendários, cartas de cigarro e descrições de locais dos colecionáveis:** ficam só em inglês.
+- **Peixes lendários, cartas de cigarro, cavalos, armas, equipamentos, gangues, recompensas, mapas do tesouro, pontos de interesse e descrições de locais:** ficam só em inglês (nomes próprios ou sem fonte em português).
 - **Rótulos de colecionáveis numerados** ("Filtro dos Sonhos 1", "Entalhe em Rocha 1"…): gerados a partir do número.
 - **Missões de estranhos:** 10 nomes PT-BR vêm do link de idioma da wiki; os outros 17 foram pareados pelo título equivalente na lista PT-BR.
 
@@ -56,3 +66,6 @@ Quando a wiki não tem versão PT-BR, o cabeçalho do arquivo diz o que foi feit
 - **Animais:** a tabela da wiki lista 180 variedades, mas o texto da mesma página fala em 178. Mantidas as 180 até confirmar no jogo quais duas não contam.
 - **Missões:** a wiki diz que 107 missões da história contam para os 100%; nossa lista tem 122 porque inclui missões opcionais e partes listadas separadamente. "Money Lending and Other Sins IV" não tem página na wiki PT-BR (nome em português pelo padrão da série).
 - **Cartas:** na coleção "Horses", a wiki dá o mesmo local para "American Standardbred" e "Missouri Fox Trotter"; um dos dois provavelmente está errado na fonte.
+- **Peixes lendários:** a wiki tem página para os 15 (incluindo os dois pickerels como Modo História), mas a gtabase fala em 13 peixes lendários. Mantidos os 15.
+- **Armas:** a lista do compêndio de 2018 tem 60 (gtabase cita 59). As 8 armas da wiki que não estão nela ficam marcadas `unverified`; "Lowry's Revolver" fica de fora (só pelo GTA Online, segundo a wiki).
+- **Equipamentos:** 74 na lista de 2018; leitores relatam até 79 em versões mais novas.
