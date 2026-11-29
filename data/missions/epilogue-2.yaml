@@ -1,0 +1,84 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: bare-knuckle-friendships
+  name_en: Bare Knuckle Friendships
+  name_pt: Amizade no Soco
+  chapter: epilogue-2
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Bare_Knuckle_Friendships
+- slug: an-honest-days-labors
+  name_en: An Honest Day's Labors
+  name_pt: Um Dia de Trabalho Honesto
+  chapter: epilogue-2
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/An_Honest_Day's_Labors
+- slug: home-improvement-for-beginners
+  name_en: Home Improvement for Beginners
+  name_pt: Como Construir uma Casa, para Iniciantes
+  chapter: epilogue-2
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Home_Improvement_for_Beginners
+- slug: the-tool-box
+  name_en: The Tool Box
+  name_pt: A Caixa de Ferramentas
+  chapter: epilogue-2
+  order: 4
+  source_url: https://reddead.fandom.com/wiki/The_Tool_Box
+- slug: a-new-jerusalem
+  name_en: A New Jerusalem
+  name_pt: Uma Nova Jerusalém
+  chapter: epilogue-2
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/A_New_Jerusalem
+- slug: a-quick-favor-for-an-old-friend
+  name_en: A Quick Favor for an Old Friend
+  name_pt: Um Favorzinho para um Velho Amigo
+  chapter: epilogue-2
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/A_Quick_Favor_for_an_Old_Friend
+- slug: uncles-bad-day
+  name_en: Uncle's Bad Day
+  name_pt: Um Mau Dia para o Tio
+  chapter: epilogue-2
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/Uncle's_Bad_Day
+- slug: the-best-of-women
+  name_en: The Best of Women
+  name_pt: O Melhor das Mulheres
+  chapter: epilogue-2
+  order: 8
+  tags:
+  - cutscene
+  source_url: https://reddead.fandom.com/wiki/The_Best_of_Women
+- slug: trying-again
+  name_en: Trying Again
+  name_pt: Tentando de Novo
+  chapter: epilogue-2
+  order: 9
+  source_url: https://reddead.fandom.com/wiki/Trying_Again
+- slug: a-really-big-bastard
+  name_en: A Really Big Bastard
+  name_pt: Um Grande Filho de uma Quenga
+  chapter: epilogue-2
+  order: 10
+  source_url: https://reddead.fandom.com/wiki/A_Really_Big_Bastard
+- slug: a-new-future-imagined
+  name_en: A New Future Imagined
+  name_pt: Imaginando um Novo Futuro
+  chapter: epilogue-2
+  order: 11
+  source_url: https://reddead.fandom.com/wiki/A_New_Future_Imagined
+- slug: american-venom
+  name_en: American Venom
+  name_pt: Veneno Americano
+  chapter: epilogue-2
+  order: 12
+  source_url: https://reddead.fandom.com/wiki/American_Venom
