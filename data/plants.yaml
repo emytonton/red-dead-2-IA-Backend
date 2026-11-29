@@ -1,0 +1,232 @@
+# Plantas do Compêndio (43). Fonte: Red Dead Wiki (Fandom), "Plant Gathering in
+# Redemption 2" e "Plantas em Redemption 2" (PT-BR), licença CC BY-SA 3.0.
+
+category: plant
+source:
+  url: https://reddead.fandom.com/wiki/Plant_Gathering_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: plants
+  name_en: Plants
+  name_pt: Plantas
+- slug: berries
+  name_en: Berries
+  name_pt: Frutas Silvestres
+- slug: mushrooms
+  name_en: Mushrooms
+  name_pt: Cogumelos
+- slug: seasoning-herbs
+  name_en: Seasoning Herbs
+  name_pt: Ervas para Temperos
+- slug: orchids
+  name_en: Orchids
+  name_pt: Orquídeas
+items:
+- slug: alaskan-ginseng
+  name_en: Alaskan Ginseng
+  name_pt: Ginseng do Alasca
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Alaskan_Ginseng
+- slug: american-ginseng
+  name_en: American Ginseng
+  name_pt: Ginseng Americano
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/American_Ginseng
+- slug: burdock-root
+  name_en: Burdock Root
+  name_pt: Bardana
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Burdock_Root
+- slug: blackcurrant
+  name_en: Blackcurrant
+  name_pt: Cassis
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Blackcurrant
+- slug: common-bulrush
+  name_en: Common Bulrush
+  name_pt: Taboa Comum
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Common_Bulrush
+- slug: desert-sage
+  name_en: Desert Sage
+  name_pt: Sálvia do Deserto
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Desert_Sage
+- slug: english-mace
+  name_en: English Mace
+  name_pt: Agerato
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/English_Mace
+- slug: golden-currant
+  name_en: Golden Currant
+  name_pt: Cassis Dourado
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Golden_Currant_(RDR_2)
+- slug: hummingbird-sage
+  name_en: Hummingbird Sage
+  name_pt: Sálvia Beija-Flor
+  group: plants
+- slug: indian-tobacco
+  name_en: Indian Tobacco
+  name_pt: Tabaco-Indiano
+  group: plants
+- slug: milkweed
+  name_en: Milkweed
+  name_pt: Asclépia
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Milkweed
+- slug: oleander-sage
+  name_en: Oleander Sage
+  name_pt: Sálvia Oleandro
+  group: plants
+- slug: prairie-poppy
+  name_en: Prairie Poppy
+  name_pt: Papoula da Pradaria
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Prairie_Poppy
+- slug: red-sage
+  name_en: Red Sage
+  name_pt: Sálvia Vermelha
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Red_Sage
+- slug: vanilla-flower
+  name_en: Vanilla Flower
+  name_pt: Flor-de-Baunilha
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Vanilla_Flower
+- slug: violet-snowdrop
+  name_en: Violet Snowdrop
+  name_pt: Gotas-de-Leite Violetas
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Violet_Snowdrop_(RDR_2)
+- slug: wild-carrot
+  name_en: Wild Carrot
+  name_pt: Cenoura Selvagem
+  group: plants
+- slug: wild-feverfew
+  name_en: Wild Feverfew
+  name_pt: Quinina Silvestre
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Wild_Feverfew
+- slug: yarrow
+  name_en: Yarrow
+  name_pt: Mil-Folhas
+  group: plants
+  source_url: https://reddead.fandom.com/wiki/Yarrow
+- slug: blackberry
+  name_en: Blackberry
+  name_pt: Amora
+  group: berries
+  source_url: https://reddead.fandom.com/wiki/Blackberry
+- slug: red-raspberry
+  name_en: Red Raspberry
+  name_pt: Framboesa Vermelha
+  group: berries
+  source_url: https://reddead.fandom.com/wiki/Red_Raspberry
+- slug: evergreen-huckleberry
+  name_en: Evergreen Huckleberry
+  name_pt: Huckleberry da Califórnia
+  group: berries
+  source_url: https://reddead.fandom.com/wiki/Evergreen_Huckleberry
+- slug: wintergreen-berry
+  name_en: Wintergreen Berry
+  name_pt: Gualtéria
+  group: berries
+  source_url: https://reddead.fandom.com/wiki/Wintergreen_Berry
+- slug: bay-bolete
+  name_en: Bay Bolete
+  name_pt: Boleto Baio
+  group: mushrooms
+  source_url: https://reddead.fandom.com/wiki/Bay_Bolete
+- slug: parasol-mushroom
+  name_en: Parasol Mushroom
+  name_pt: Cogumelo Guarda-Sol
+  group: mushrooms
+  source_url: https://reddead.fandom.com/wiki/Parasol_Mushroom
+- slug: chanterelles
+  name_en: Chanterelles
+  name_pt: Cantarelo
+  group: mushrooms
+  source_url: https://reddead.fandom.com/wiki/Chanterelles
+- slug: rams-head
+  name_en: Ram's Head
+  name_pt: Maitake
+  group: mushrooms
+  source_url: https://reddead.fandom.com/wiki/Ram's_Head
+- slug: creeping-thyme
+  name_en: Creeping Thyme
+  name_pt: Tomilho
+  group: seasoning-herbs
+- slug: oregano
+  name_en: Oregano
+  name_pt: Orégano
+  group: seasoning-herbs
+- slug: wild-mint
+  name_en: Wild Mint
+  name_pt: Menta-Silvestre
+  group: seasoning-herbs
+- slug: acunas-star-orchid
+  name_en: Acuna's Star Orchid
+  name_pt: Orquídea Cometa
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Acuna's_Star_Orchid
+- slug: cigar-orchid
+  name_en: Cigar Orchid
+  name_pt: Bisturi-do-Mato
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Cigar_Orchid
+- slug: clamshell-orchid
+  name_en: Clamshell Orchid
+  name_pt: Orquídea-Polvo
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Clamshell_Orchid
+- slug: dragons-mouth-orchid
+  name_en: Dragon's Mouth Orchid
+  name_pt: Orquídea Boca-de-Dragão
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Dragon's_Mouth_Orchid
+- slug: ghost-orchid
+  name_en: Ghost Orchid
+  name_pt: Orquídea Fantasma
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Ghost_Orchid
+- slug: lady-of-the-night-orchid
+  name_en: Lady of the Night Orchid
+  name_pt: Orquídea Dama-da-Noite
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Lady_of_the_Night_Orchid
+- slug: lady-slipper-orchid
+  name_en: Lady Slipper Orchid
+  name_pt: Orquídea Sapatinhos-de-Vênus
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Lady_Slipper_Orchid
+- slug: moccasin-orchid
+  name_en: Moccasin Orchid
+  name_pt: Orquídea Sapatinho
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Moccasin_Orchid
+- slug: night-scented-orchid
+  name_en: Night Scented Orchid
+  name_pt: Orquídea Cheiro-da-Noite
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Night_scented_Orchid
+- slug: queens-orchid
+  name_en: Queen's Orchid
+  name_pt: Orquídea Rainha
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Queen's_Orchid
+- slug: rat-tail-orchid
+  name_en: Rat Tail Orchid
+  name_pt: Orquídea Cauda-de-Rato
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Rat_Tail_Orchid
+- slug: sparrow-egg-orchid
+  name_en: Sparrow Egg Orchid
+  name_pt: Orquídea Ovo-de-Pardal
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Sparrow_Egg_Orchid
+- slug: spider-orchid
+  name_en: Spider Orchid
+  name_pt: Caladenia
+  group: orchids
+  source_url: https://reddead.fandom.com/wiki/Spider_Orchid
