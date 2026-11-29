@@ -1,0 +1,829 @@
+# Cartas de cigarro (12 coleções x 12 cartas = 144). Para os 100% basta uma coleção
+# completa. Fonte: Red Dead Wiki (Fandom), "Cigarette Cards" e a página de cada
+# coleção, licença CC BY-SA 3.0. Sem versão PT-BR na wiki (nomes ficam em inglês).
+
+category: cigarette_card
+source:
+  url: https://reddead.fandom.com/wiki/Cigarette_Cards
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: prominent-americans
+  name_en: Prominent Americans
+  source_url: https://reddead.fandom.com/wiki/Prominent_Americans_Card_Set
+- slug: world-champions
+  name_en: World Champions
+  source_url: https://reddead.fandom.com/wiki/World_Champions_Card_Set
+- slug: famous-gunslingers
+  name_en: Famous Gunslingers
+  source_url: https://reddead.fandom.com/wiki/Famous_Gunslingers_Card_Set
+- slug: artists-writers-and-poets
+  name_en: Artists, Writers, & Poets
+  source_url: https://reddead.fandom.com/wiki/Artists,_Writers,_%26_Poets_Card_Set
+- slug: vistas-of-america
+  name_en: Vistas of America
+  source_url: https://reddead.fandom.com/wiki/Vistas_of_America_Card_Set
+- slug: gems-of-beauty
+  name_en: Gems of Beauty
+  source_url: https://reddead.fandom.com/wiki/Gems_of_Beauty_Card_Set
+- slug: flora-of-america
+  name_en: Flora of America
+  source_url: https://reddead.fandom.com/wiki/Flora_of_America_Card_Set
+- slug: fauna-of-america
+  name_en: Fauna of America
+  source_url: https://reddead.fandom.com/wiki/Fauna_of_America_Card_Set
+- slug: stars-of-the-stage
+  name_en: Stars of the Stage
+  source_url: https://reddead.fandom.com/wiki/Stars_of_the_Stage_Card_Set
+- slug: marvels-of-travel
+  name_en: Marvels of Travel
+  source_url: https://reddead.fandom.com/wiki/Marvels_of_Travel_Card_Set
+- slug: amazing-inventions
+  name_en: Amazing Inventions
+  source_url: https://reddead.fandom.com/wiki/Amazing_Inventions_Card_Set
+- slug: horses
+  name_en: Horses
+  source_url: https://reddead.fandom.com/wiki/Horses_Card_Set
+items:
+- slug: prominent-americans-president-fisher
+  name_en: President Fisher
+  group: prominent-americans
+  region: Lemoyne - Southfield Flats
+  description_en: Southwest of the larger pond is the Jansen Mills building. On a barrel at the top of
+    the loading ramp is the card.
+- slug: prominent-americans-president-hardin
+  name_en: President Hardin
+  group: prominent-americans
+  region: Lemoyne - Lagras
+  description_en: Southwest of the Bait & Tackle Shop is a railing near the shack. Opposite two wagon
+    wheels is the card.
+- slug: prominent-americans-lillian-powell
+  name_en: Lillian Powell
+  group: prominent-americans
+  region: Lemoyne - Pleasance
+  description_en: To the northwest of the schoolhouse is a shack. On the northeast side of the shack in
+    the bushes in a crate is the card.
+- slug: prominent-americans-leviticus-cornwall
+  name_en: Leviticus Cornwall
+  group: prominent-americans
+  region: New Hanover - Valentine
+  description_en: On top of an upturned barrel in the front porch of the wooden house, southwest of the
+    show tent
+- slug: prominent-americans-jd-mcknight
+  name_en: JD McKnight
+  group: prominent-americans
+  region: Lemoyne - Rhodes
+  description_en: On a table inside the gazebo to the east of the Saloon.
+- slug: prominent-americans-luther-covington
+  name_en: Luther Covington
+  group: prominent-americans
+  region: Lemoyne - Saint Denis
+  description_en: On a crate on the southwestern docks.
+- slug: prominent-americans-harvey-griggs
+  name_en: Harvey Griggs
+  group: prominent-americans
+  region: Lemoyne - Saint Denis
+  description_en: On a workbench inside the freight hall - where railroad tracks all converge. It is a
+    brick building, and the words "Slow to Stop" are painted on the wall. The card is on the left when
+    entering. Only after acquiring "Smoking and Other Hobbies".
+- slug: prominent-americans-henrietta-beatrice-woods
+  name_en: Henrietta Beatrice Woods
+  group: prominent-americans
+  region: Lemoyne - Saint Denis
+  description_en: North of the gazebo on the north east edge of town. Follow the road that runs west along
+    the graveyard, the card can be found on a front porch table of a red house on the east side of the
+    road after the first intersection north of Saint Denis.
+- slug: prominent-americans-general-quincy-harris
+  name_en: General Quincy Harris
+  group: prominent-americans
+  region: New Hanover - Cornwall Kerosene & Tar
+  description_en: At the base of the oil well tower to the northeast.
+- slug: prominent-americans-general-cornelius-palmer
+  name_en: General Cornelius Palmer
+  group: prominent-americans
+  region: Lemoyne - Hill Haven Ranch
+  description_en: On the table at the shed to the northwest.
+- slug: prominent-americans-senator-thaddeus-waxman
+  name_en: Senator Thaddeus Waxman
+  group: prominent-americans
+  region: Lemoyne - Pleasance
+  description_en: A cabin can be found west of the shack, northwest of the schoolhouse. On the mantle
+    within is the card.
+- slug: prominent-americans-president-alfred-macalister
+  name_en: President Alfred MacAlister
+  group: prominent-americans
+  region: Lemoyne - Crawdad Willies
+  description_en: On the southeast windowsill of the shack.
+- slug: world-champions-greco-roman-wrestler-percy-wood
+  name_en: Greco Roman Wrestler - Percy Wood
+  group: world-champions
+  region: New Hanover - Huron Glen
+  description_en: On the well outside the shack.
+- slug: world-champions-billiards-edwin-a-rowe
+  name_en: Billiards - Edwin A. Rowe
+  group: world-champions
+  region: Ambarino - Clawson's Rest
+  description_en: On a windowsill inside the shack.
+- slug: world-champions-pugilist-theobaud-getzin
+  name_en: Pugilist - Theobaud Getzin
+  group: world-champions
+  region: New Hanover - Emerald Ranch
+  description_en: On the shelf on the front porch of the abandoned saloon in the north-central part of
+    the ranch.
+- slug: world-champions-oarsman-h-t-slocum
+  name_en: Oarsman - H.T. Slocum
+  group: world-champions
+  region: Lemoyne - Canebreak Manor
+  description_en: Under the shack on a crate.
+- slug: world-champions-cyclist-r-s-harradon
+  name_en: Cyclist - R.S. Harradon
+  group: world-champions
+  region: New Hanover - MacLean's House
+  description_en: On a table to the northwest side of the shack.
+- slug: world-champions-walker-e-d-ewing
+  name_en: Walker - E.D. Ewing
+  group: world-champions
+  region: Lemoyne - Horse Shop
+  description_en: To the north is the Old Trail Rise Shack. In the basement on a shelf is the card.
+- slug: world-champions-lawn-tennis-patsey-hill
+  name_en: Lawn Tennis - Patsey Hill
+  group: world-champions
+  region: Lemoyne - Saint Denis
+  description_en: On the back porch of a shack on Pandella Street.
+- slug: world-champions-weightlifter-william-sleicher
+  name_en: Weightlifter - William Sleicher
+  group: world-champions
+  region: New Hanover - Cornwall Kerosene & Tar
+  description_en: At a house in the center of the location. Go south from the railroad, past the stack
+    of logs, and down a small cliff. On a table is the card.
+- slug: world-champions-pigeon-shooting-edwin-singerly
+  name_en: Pigeon Shooting - Edwin Singerly
+  group: world-champions
+  region: New Hanover - Annesburg
+  description_en: On the floor in the top of the tower.
+- slug: world-champions-skater-felix-hawley
+  name_en: Skater - Felix Hawley
+  group: world-champions
+  region: Ambarino - Barrow Lagoon
+  description_en: On the table inside the cabin to the northwest on the shore.
+- slug: world-champions-hammer-thrower-capt-jack-page
+  name_en: Hammer Thrower - Capt. Jack Page
+  group: world-champions
+  region: Ambarino - Clawson's Rest
+  description_en: On a windowsill inside the shack.
+- slug: world-champions-swinger-axel-mccormack
+  name_en: Swinger - Axel McCormack
+  group: world-champions
+  region: Lemoyne - Saint Denis
+  description_en: On a crate in the courtyard in the back of the Bastille Saloon. Only after acquiring
+    "Smoking and Other Hobbies".
+- slug: famous-gunslingers-frank-heck
+  name_en: Frank Heck
+  group: famous-gunslingers
+  region: New Hanover - Valentine
+  description_en: On a gravestone to the northeast.
+- slug: famous-gunslingers-otis-miller-boys
+  name_en: Otis Miller Boys
+  group: famous-gunslingers
+  region: New Hanover - Six Point Cabin
+  description_en: Southeast of the rope bridge at the Grizzlies West/Cumberland Forest is Six Point Cabin.
+    Can be found in the back of the blue wagon slightly to the east.
+- slug: famous-gunslingers-jack-hall-gang
+  name_en: Jack Hall Gang
+  group: famous-gunslingers
+  region: Ambarino - Chez Porter
+  description_en: On the windowsill inside the western shack.
+- slug: famous-gunslingers-butcher-brothers
+  name_en: Butcher Brothers
+  group: famous-gunslingers
+  region: New Hanover - Butcher Creek
+  description_en: On a barrel on the front porch of the southeastern-most house. The house is red, but
+    very dirty, and there are many animal skins hanging on one side of it.
+- slug: famous-gunslingers-flaco-hernandez
+  name_en: Flaco Hernandez
+  group: famous-gunslingers
+  region: Lemoyne - Rhodes
+  description_en: South of the Butcher is the bank. The card can be found on the edge of the roof, accessible
+    by ladder around back.
+- slug: famous-gunslingers-slim-grant
+  name_en: Slim Grant
+  group: famous-gunslingers
+  region: Ambarino - Fairvale Shanty
+  description_en: On a barrel.
+- slug: famous-gunslingers-landon-ricketts
+  name_en: Landon Ricketts
+  group: famous-gunslingers
+  region: New Austin - Armadillo
+  description_en: Behind the house that faces the undertaker. On a barrel next to a discarded green shelf.
+- slug: famous-gunslingers-black-belle
+  name_en: Black Belle
+  group: famous-gunslingers
+  region: West Elizabeth - Blackwater
+  description_en: On a barrel at the river boat company. Facing the pier, look to your right, walk past
+    a parkbench and some crates.
+- slug: famous-gunslingers-billy-midnight
+  name_en: Billy Midnight
+  group: famous-gunslingers
+  region: New Austin - Tumbleweed
+  description_en: On the platform of the windmill to the east.
+- slug: famous-gunslingers-emmet-granger
+  name_en: Emmet Granger
+  group: famous-gunslingers
+  region: New Hanover & Lemoyne - Fort Wallace & Bluewater Marsh
+  description_en: On the table in the lean-to on the western side of the Fort. Can only be obtained from
+    "The King's Son" until the start of "Our Best Selves". On a table inside the abandoned house of Canebreak
+    Manor
+- slug: famous-gunslingers-jim-boy-calloway
+  name_en: Jim "Boy" Calloway
+  group: famous-gunslingers
+  region: Lemoyne - Saint Denis
+  description_en: In a mausoleum in the northwest quarter of the cemetery. On the map it is "hollow".
+    The mausoleum has a wrought iron gate, and has small pointy trees around it.
+- slug: famous-gunslingers-bart-love
+  name_en: Bart Love
+  group: famous-gunslingers
+  region: West Elizabeth - Hanging Dog Ranch
+  description_en: On a combined wall-shelf next to the couch inside the house.
+- slug: artists-writers-and-poets-edith-corinne
+  name_en: Edith Corinne
+  group: artists-writers-and-poets
+  region: Lemoyne - Braithwaite Manor
+  description_en: In the center of the town is a clothesline with a table near it. Under the table is
+    the card.
+- slug: artists-writers-and-poets-elsie-rose
+  name_en: Elsie Rose
+  group: artists-writers-and-poets
+  region: West Elizabeth - Strawberry
+  description_en: On the table at the top of the hotel's stairwell.
+- slug: artists-writers-and-poets-w-g-hoyt
+  name_en: W.G. Hoyt
+  group: artists-writers-and-poets
+  region: New Hanover - Hani's Bethel
+  description_en: On a table inside the cabin.
+- slug: artists-writers-and-poets-aldous-bramley
+  name_en: Aldous Bramley
+  group: artists-writers-and-poets
+  region: West Elizabeth - Blackwater
+  description_en: Follow the telegraph wire out of Blackwater by the South road. The blue-grey house with
+    a white porch on the west side of the road is the target. The card is on the front porch between the
+    two chairs.
+- slug: artists-writers-and-poets-preston-t-stephenson
+  name_en: Preston T. Stephenson
+  group: artists-writers-and-poets
+  region: New Hanover - Annesburg
+  description_en: In the office to the west of the railroad tracks.
+- slug: artists-writers-and-poets-evelyn-miller
+  name_en: Evelyn Miller
+  group: artists-writers-and-poets
+  region: West Elizabeth - Blackwater
+  description_en: Northwest of the warehouse, sitting on a table next to the clothesline.
+- slug: artists-writers-and-poets-slick-hutton
+  name_en: Slick Hutton
+  group: artists-writers-and-poets
+  region: New Hanover - Van Horn Mansion
+  description_en: To the south-southwest of Van Horn Trading Post is the Van Horn Mansion. On a crate
+    on the northeast end of the balcony is the card.
+- slug: artists-writers-and-poets-laurence-carson
+  name_en: Laurence Carson
+  group: artists-writers-and-poets
+  region: Lemoyne - Saint Denis
+  description_en: In an alley opposite the Trapper is a table behind a wooden wall. On the table is the
+    card. The wood wall is in front of a red brick wall. The table is at the end between these walls.
+- slug: artists-writers-and-poets-miss-maud-delancey
+  name_en: Miss Maud Delancey
+  group: artists-writers-and-poets
+  region: Lemoyne - Houseboat
+  description_en: On a table inside.
+- slug: artists-writers-and-poets-charles-chatenay
+  name_en: Charles Châtenay
+  group: artists-writers-and-poets
+  region: New Hanover - Valentine
+  description_en: On a small table on the front porch of Chadwick Farm just to the northwest of Valentine.
+    The halfway house of Mary Linton's first mission.
+- slug: artists-writers-and-poets-george-dixie
+  name_en: George Dixie
+  group: artists-writers-and-poets
+  region: New Hanover - Heartland Overflow
+  description_en: On one of the beds in the main house of Guthrie Farm.
+- slug: artists-writers-and-poets-richard-mccullough
+  name_en: Richard McCullough
+  group: artists-writers-and-poets
+  region: Lemoyne - Saint Denis
+  description_en: North up Rue de la Diligent and past the cemetery, a gazebo can be found on the western
+    side of the road. On a table to the southeast is the card.
+- slug: vistas-of-america-new-york
+  name_en: New York
+  group: vistas-of-america
+  region: Lemoyne - Caliga Hall
+  description_en: To the south is a row of buildings. The second from the left, when looking at the map,
+    has the card on the front porch.
+- slug: vistas-of-america-saint-denis
+  name_en: Saint Denis
+  group: vistas-of-america
+  region: Lemoyne - Saint Denis
+  description_en: On a small green luggage cart with red wheels near the Post Office benches.
+- slug: vistas-of-america-blackwater
+  name_en: Blackwater
+  group: vistas-of-america
+  region: West Elizabeth - Blackwater
+  description_en: Behind the Blackwater Grand Theatre is a ladder that leads to the roof. On top of one
+    of the chimneys.
+- slug: vistas-of-america-armadillo
+  name_en: Armadillo
+  group: vistas-of-america
+  region: New Austin - Armadillo
+  description_en: On a barrel inside the pig pen on the west side of town.
+- slug: vistas-of-america-rio-bravo
+  name_en: Rio Bravo
+  group: vistas-of-america
+  region: New Hanover - Flatneck Station
+  description_en: On the windmill tower's top platform.
+- slug: vistas-of-america-the-grizzlies
+  name_en: The Grizzlies
+  group: vistas-of-america
+  region: New Austin - Armadillo
+  description_en: Inside the shack at Venter's Place. On the table. This can only be acquired after accepting
+    the "Smoking and Other Hobbies" mission.
+- slug: vistas-of-america-san-francisco
+  name_en: San Francisco
+  group: vistas-of-america
+  region: New Hanover - Fort Brennand
+  description_en: At the southeast tower, up the ladder, on the windowsill.
+- slug: vistas-of-america-tall-trees
+  name_en: Tall Trees
+  group: vistas-of-america
+  region: New Hanover - Flatneck Station
+  description_en: Behind the train station on a barrel between a stack of firewood and a cotton bale.
+- slug: vistas-of-america-valentine
+  name_en: Valentine
+  group: vistas-of-america
+  region: New Hanover - Valentine
+  description_en: On a table inside the train station.
+- slug: vistas-of-america-chicago
+  name_en: Chicago
+  group: vistas-of-america
+  region: New Hanover - Emerald Ranch
+  description_en: On the windmill tower platform.
+- slug: vistas-of-america-rhodes
+  name_en: Rhodes
+  group: vistas-of-america
+  region: Lemoyne - Rhodes
+  description_en: In the cemetery on the gravestone of William Willie Bowles. East side of the church,
+    in the back.
+- slug: vistas-of-america-annesburg
+  name_en: Annesburg
+  group: vistas-of-america
+  region: New Hanover - Annesburg
+  description_en: On the minecart tracks to the west is a barrel, on top of the barrel.
+- slug: gems-of-beauty-leila-stetson
+  name_en: Leila Stetson
+  group: gems-of-beauty
+  region: New Hanover - Carmody Dell
+  description_en: In the house, on the windowsill next to the fireplace.
+- slug: gems-of-beauty-isabelle-barlow
+  name_en: Isabelle Barlow
+  group: gems-of-beauty
+  region: New Hanover - Doverhill
+  description_en: Due south is the Abandoned Trading Post. On a wall shelf inside.
+- slug: gems-of-beauty-hattie-langtry
+  name_en: Hattie Langtry
+  group: gems-of-beauty
+  region: New Hanover - Doverhill
+  description_en: Southeast of the trading post is the Meteor House. Inside, on a side table.
+- slug: gems-of-beauty-isabelle-standish
+  name_en: Isabelle Standish
+  group: gems-of-beauty
+  region: New Hanover - Annesburg
+  description_en: Southwest in the mine. It is on the table in the chamber to the left of the entrance.
+- slug: gems-of-beauty-maud-engel
+  name_en: Maud Engel
+  group: gems-of-beauty
+  region: New Hanover - Cornwall Kerosene & Tar
+  description_en: At a house in the center of the location. Go south from the railroad, past the stack
+    of logs, and down a small cliff. On a table is the card.
+- slug: gems-of-beauty-sadie-russell
+  name_en: Sadie Russell
+  group: gems-of-beauty
+  region: West Elizabeth - Blackwater
+  description_en: On a barrel in the chicken coop, near the Barber.
+- slug: gems-of-beauty-geraldine-emerson
+  name_en: Geraldine Emerson
+  group: gems-of-beauty
+  region: West Elizabeth - Hanging Dog Ranch
+  description_en: On a crate in the upper floor of the barn.
+- slug: gems-of-beauty-agnes-guyon
+  name_en: Agnes Guyon
+  group: gems-of-beauty
+  region: Ambarino - Millesani Claim
+  description_en: On a crate inside the shack.
+- slug: gems-of-beauty-jennie-willetts
+  name_en: Jennie Willetts
+  group: gems-of-beauty
+  region: New Hanover - Van Horn Trading Post
+  description_en: Just west from the Post Office in town, across the main road, on the barrel in the backyard
+    of the "Horse Shoeing" building.
+- slug: gems-of-beauty-ilga-ulmer
+  name_en: Ilga Ulmer
+  group: gems-of-beauty
+  region: Lemoyne - Saint Denis
+  description_en: On the old desk in the alley near the Doctor. Only after acquiring "Smoking and Other
+    Hobbies".
+- slug: gems-of-beauty-fay-delaro
+  name_en: Fay Delaro
+  group: gems-of-beauty
+  region: New Hanover - Valentine
+  description_en: Upstairs in the southern most barn of the Auction Yard.
+- slug: gems-of-beauty-pauline-henderson
+  name_en: Pauline Henderson
+  group: gems-of-beauty
+  region: New Hanover - Bacchus Station
+  description_en: On a crate at the north end of the station.
+- slug: flora-of-america-golden-currant
+  name_en: Golden Currant
+  group: flora-of-america
+  region: Lemoyne - Lakay
+  description_en: Roughly due north of the large house in the south is a shack. On the shelf inside is
+    the card.
+- slug: flora-of-america-hummingbird-sage
+  name_en: Hummingbird Sage
+  group: flora-of-america
+  region: New Hanover - Van Horn Trading Post
+  description_en: On the table to the west side of the shack northwest of the train station. The shack
+    in question is out in the forest a bit. Check the map.
+- slug: flora-of-america-oleander-sage
+  name_en: Oleander Sage
+  group: flora-of-america
+  region: Lemoyne - Saint Denis
+  description_en: On the map, between the E and the N in Saint Denis. Outdoors, on an upstairs railing
+    that is covered in vines. The card in behind the vines.
+- slug: flora-of-america-yarrow
+  name_en: Yarrow
+  group: flora-of-america
+  region: Lemoyne - Lakay
+  description_en: 'A group of buildings lies to the southeast, almost to the border of Saint Denis. On
+    the south windowsill inside is the card. A word of caution: A Stranger may appear on the porch of
+    this house and invite you in for food. If you accept his invitation and enter his house, he will knock
+    the player out from behind, rob him, and dump him in the swamps.'
+- slug: flora-of-america-indian-tobacco
+  name_en: Indian Tobacco
+  group: flora-of-america
+  region: Lemoyne - Lakay
+  description_en: A group of buildings lies to the southeast, almost to the border of Saint Denis. On
+    a crate west of the cabin is the card.
+- slug: flora-of-america-black-mangrove
+  name_en: Black Mangrove
+  group: flora-of-america
+  region: New Hanover - Emerald Ranch
+  description_en: Under a bench at the train station.
+- slug: flora-of-america-longleaf-pine
+  name_en: Longleaf Pine
+  group: flora-of-america
+  region: New Hanover - Annesburg
+  description_en: In the southwestern end of the mine is a shaft. At the top of the first ladder on top
+    of a crate.
+- slug: flora-of-america-desert-fan-palm
+  name_en: Desert Fan Palm
+  group: flora-of-america
+  region: New Austin - Tumbleweed
+  description_en: On a table on the front porch of the mansion in the west.
+- slug: flora-of-america-coastal-redwood
+  name_en: Coastal Redwood
+  group: flora-of-america
+  region: West Elizabeth - Strawberry
+  description_en: On the table in back of the house to the southeast. Only acquired after accepting the
+    mission "Smoking and Other Hobbies".
+- slug: flora-of-america-horse-crippler-cactus
+  name_en: Horse Crippler Cactus
+  group: flora-of-america
+  region: Lemoyne - Caliga Hall
+  description_en: On the workbench in the lean-to near the northwest pier.
+- slug: flora-of-america-blazing-star
+  name_en: Blazing Star
+  group: flora-of-america
+  region: West Elizabeth - Vetter's Echo
+  description_en: In the cabin on the railing in front of the door.
+- slug: flora-of-america-carolina-lupine
+  name_en: Carolina Lupine
+  group: flora-of-america
+  region: New Austin - Tumbleweed
+  description_en: On the roof of the sheriff's office, behind the sign.
+- slug: fauna-of-america-black-widow-spider
+  name_en: Black Widow Spider
+  group: fauna-of-america
+  region: West Elizabeth - Vetter's Echo
+  description_en: In the cabin on the desk.
+- slug: fauna-of-america-bloodhound
+  name_en: Bloodhound
+  group: fauna-of-america
+  region: Lemoyne - Bolger Glade
+  description_en: In the ruins of a house. Just North of the "B" of "Bolger Glade" on the map.
+- slug: fauna-of-america-bluejay
+  name_en: Bluejay
+  group: fauna-of-america
+  region: New Hanover - Clingman
+  description_en: Atop the tree platform southeast of the tower.
+- slug: fauna-of-america-catfish
+  name_en: Catfish
+  group: fauna-of-america
+  region: Lemoyne - Saint Denis
+  description_en: On a barrel on the small docks behind Bronte's house is the Cigarette Card. North West
+    part of the city.
+- slug: fauna-of-america-coral-snake
+  name_en: Coral Snake
+  group: fauna-of-america
+  region: Lemoyne - Lakay
+  description_en: On a table inside the largest house to the south.
+- slug: fauna-of-america-grouper
+  name_en: Grouper
+  group: fauna-of-america
+  region: Lemoyne - Lagras
+  description_en: On the back of the fishing boat at the western dock. Note this can only be obtained
+    after accepting the "Smoking and Other Hobbies" mission.
+- slug: fauna-of-america-large-mouth-bass
+  name_en: Large Mouth Bass
+  group: fauna-of-america
+  region: New Hanover - Gill Landing
+  description_en: Under the sofa inside.
+- slug: fauna-of-america-panther
+  name_en: Panther
+  group: fauna-of-america
+  region: New Hanover - Fort Brennand
+  description_en: Inside the hut.
+- slug: fauna-of-america-parrot
+  name_en: Parrot
+  group: fauna-of-america
+  region: Lemoyne - Macomb's End
+  description_en: On a crate on the pier.
+- slug: fauna-of-america-pheasant
+  name_en: Pheasant
+  group: fauna-of-america
+  region: New Hanover - Clingman
+  description_en: Atop the tree platform southeast of the tower.
+- slug: fauna-of-america-snapping-turtle
+  name_en: Snapping Turtle
+  group: fauna-of-america
+  region: New Hanover - Firwood Rise
+  description_en: Inside the house in a small crate under the dresser.
+- slug: fauna-of-america-turkey
+  name_en: Turkey
+  group: fauna-of-america
+  region: New Hanover - Van Horn Trading Post
+  description_en: On the mantle upstairs in the burned-out sheriff's office.
+- slug: stars-of-the-stage-laurence-dunn
+  name_en: Laurence Dunn
+  group: stars-of-the-stage
+  region: Lemoyne - Robard Farm
+  description_en: On the mantle inside the farmhouse.
+- slug: stars-of-the-stage-louis-durand
+  name_en: Louis Durand
+  group: stars-of-the-stage
+  region: New Hanover - Van Horn Trading Post
+  description_en: Due west of the saloon is an abandoned house across the railroad tracks and a trail.
+    On the east porch is the card.
+- slug: stars-of-the-stage-jesse-raymond
+  name_en: Jesse Raymond
+  group: stars-of-the-stage
+  region: New Austin - Tumbleweed
+  description_en: On the mantle inside the burned-out house to the north.
+- slug: stars-of-the-stage-augusta-tremlow
+  name_en: Augusta Tremlow
+  group: stars-of-the-stage
+  region: West Elizabeth - Hanging Dog Ranch
+  description_en: On the top platform for the windmill.
+- slug: stars-of-the-stage-mabel-potter
+  name_en: Mabel Potter
+  group: stars-of-the-stage
+  region: Lemoyne - Saint Denis
+  description_en: In the Théâtre Râleur's west corridor.
+- slug: stars-of-the-stage-robin-koninsky
+  name_en: Robin Koninsky
+  group: stars-of-the-stage
+  region: Lemoyne - Saint Denis
+  description_en: On a table on the Théâtre Râleur's stage. You have to get on to the stage and then walk
+    off stage to the left beind the curtains. The Curtains will be a little open if you can get it. Note
+    that this can only be obtained after watching all five shows at the threatre, the last of which unlocks
+    after the "Fatherhood and Other Dreams" mission in Chapter 4.
+- slug: stars-of-the-stage-isadore-reid
+  name_en: Isadore Reid
+  group: stars-of-the-stage
+  region: New Hanover - Valentine
+  description_en: In the cluster of structures to the southwest are two adjacent wagons. Found in the
+    back of one.
+- slug: stars-of-the-stage-irene-grubb
+  name_en: Irene Grubb
+  group: stars-of-the-stage
+  region: New Austin - MacFarlane's Ranch
+  description_en: On a bench on the train platform.
+- slug: stars-of-the-stage-nettie-palmer
+  name_en: Nettie Palmer
+  group: stars-of-the-stage
+  region: New Hanover - Valentine
+  description_en: At the Traveling Magic Lantern Show, inside the show tent.
+- slug: stars-of-the-stage-jim-cobb
+  name_en: Jim Cobb
+  group: stars-of-the-stage
+  region: Lemoyne - Eris Field
+  description_en: On the front porch of the abandoned house sitting on the west bench.
+- slug: stars-of-the-stage-mittie-comstock
+  name_en: Mittie Comstock
+  group: stars-of-the-stage
+  region: New Hanover - Larned Sod
+  description_en: At the house, the card can be found on a barrel in front of the door.
+- slug: stars-of-the-stage-robert-elliot-patchen
+  name_en: Robert Elliot Patchen
+  group: stars-of-the-stage
+  region: Lemoyne - Rhodes
+  description_en: East of the Fence in the northern part of town is a yellow hut. On a crate next to the
+    hut. Note that this can only be acquired after accepting the "Smoking and other Hobbies" mission.
+- slug: marvels-of-travel-packet-ship
+  name_en: Packet Ship
+  group: marvels-of-travel
+  region: New Hanover - Annesburg
+  description_en: On a crate on the pier.
+- slug: marvels-of-travel-schooner
+  name_en: Schooner
+  group: marvels-of-travel
+  region: New Hanover - Van Horn Trading Post
+  description_en: To the southeast, a schooner is docked at the pier. Under the hammock at the top of
+    the boat is the card.
+- slug: marvels-of-travel-camel-caravan
+  name_en: Camel Caravan
+  group: marvels-of-travel
+  region: Lemoyne - Rhodes
+  description_en: On a table next to the clothesline east of the Gunsmith.
+- slug: marvels-of-travel-elephant-carriage
+  name_en: Elephant Carriage
+  group: marvels-of-travel
+  region: West Elizabeth - Strawberry
+  description_en: At the top of the staircase around the back of the Trackers Hotel.
+- slug: marvels-of-travel-goat-carriage
+  name_en: Goat Carriage
+  group: marvels-of-travel
+  region: New Hanover - Emerald Ranch
+  description_en: On the workbench within the stables to the northwest.
+- slug: marvels-of-travel-hot-air-balloon
+  name_en: Hot Air Balloon
+  group: marvels-of-travel
+  region: Lemoyne - Saint Denis
+  description_en: On a shelf in the back of Doyle's Tavern, to the east.
+- slug: marvels-of-travel-u-s-frigate
+  name_en: U.S. Frigate
+  group: marvels-of-travel
+  region: Lemoyne - Braithwaite Manor
+  description_en: Inside the boathouse on a workbench next to a boat
+- slug: marvels-of-travel-the-showboat
+  name_en: The Showboat
+  group: marvels-of-travel
+  region: Lemoyne - Saint Denis
+  description_en: On the docks south of the Newspaper Seller. Only after acquiring "Smoking and other
+    Hobbies".
+- slug: marvels-of-travel-balener-whaling-vessel
+  name_en: Balener Whaling Vessel
+  group: marvels-of-travel
+  region: Lemoyne - Saint Denis
+  description_en: A blue booth can be found on one of the docks north of the Maria Isabella. On the windowsill
+    inside is the card.
+- slug: marvels-of-travel-stagecoach
+  name_en: Stagecoach
+  group: marvels-of-travel
+  region: New Hanover - Riggs Station
+  description_en: On a bench at the train platform.
+- slug: marvels-of-travel-steam-locomotive
+  name_en: Steam Locomotive
+  group: marvels-of-travel
+  region: Lemoyne - Clemens Point
+  description_en: To the north of Clemens point is a ruined and unnmamed building, the Cigarette Card
+    for the Steam Locomotive is inside that building.
+- slug: marvels-of-travel-velocipede
+  name_en: Velocipede
+  group: marvels-of-travel
+  region: Lemoyne - Saint Denis
+  description_en: In the northwest part of town, the card can be found on the table of a front porch.
+- slug: amazing-inventions-steam-locomotive-1814-george-stephenson
+  name_en: Steam Locomotive 1814 - George Stephenson
+  group: amazing-inventions
+  region: Lemoyne - Abandoned Church
+  description_en: Due east of Bolger Glade lies an abandoned church. On the upper landing, which requires
+    sprinting and jumping, is a bird's nest containing the card.
+- slug: amazing-inventions-camera-1814-joseph-nicephore-niepce
+  name_en: Camera 1814 - Joseph Nicephore Niepce
+  group: amazing-inventions
+  region: Lemoyne - Saint Denis
+  description_en: Found in the building just south of the Photo Studio on the balcony.
+- slug: amazing-inventions-electrical-execution-apparatus-1888-h-p-brown-a-kennelly
+  name_en: Electrical Execution Apparatus 1888 - H.P. Brown A. Kennelly
+  group: amazing-inventions
+  region: West Elizabeth - Hanging Dog Ranch
+  description_en: Under the upstairs bunk bed in the house.
+- slug: amazing-inventions-typewriter-1829-w-a-burt
+  name_en: Typewriter 1829 - W.A. Burt
+  group: amazing-inventions
+  region: West Elizabeth - Blackwater
+  description_en: West of the Post Office, on a barrel next to the west wall of the large barn.
+- slug: amazing-inventions-revolver-1836-daniel-buck
+  name_en: Revolver 1836 - Daniel Buck
+  group: amazing-inventions
+  region: New Hanover - Annesburg
+  description_en: In back of the gunsmith on a table. Note this can only be acquired after accepting the
+    "Smoking and Other Hobbies" mission.
+- slug: amazing-inventions-telegraph-1837-samuel-morse
+  name_en: Telegraph 1837 - Samuel Morse
+  group: amazing-inventions
+  region: New Hanover - Van Horn Trading Post
+  description_en: On a bench of the stagecoach near the abandoned train station to the northwest.
+- slug: amazing-inventions-manned-glider-1893-charles-kinnear
+  name_en: Manned Glider 1893 - Charles Kinnear
+  group: amazing-inventions
+  region: Lemoyne - Caliga Hall
+  description_en: On a workbench in the middle of the barn, centrally located in the area.
+- slug: amazing-inventions-dynamite-1866-alfred-nobel
+  name_en: Dynamite 1866 - Alfred Nobel
+  group: amazing-inventions
+  region: Lemoyne - Shady Belle
+  description_en: On the back porch of the mansion, on the railing. (It's possible the card may not appear
+    in chapter 6)
+- slug: amazing-inventions-cylinder-phonograph-1877-thomas-edison
+  name_en: Cylinder Phonograph 1877 - Thomas Edison
+  group: amazing-inventions
+  region: New Hanover - Valentine
+  description_en: At Smithfield's Saloon, on the windowsill facing the street,next to the piano.
+- slug: amazing-inventions-player-piano-1829-edward-leveaux
+  name_en: Player Piano 1829 - Edward Leveaux
+  group: amazing-inventions
+  region: Lemoyne - Saint Denis
+  description_en: On the piano inside the Bastille Saloon.
+- slug: amazing-inventions-electric-light-bulb-1876-thomas-edison
+  name_en: Electric Light Bulb 1876 - Thomas Edison
+  group: amazing-inventions
+  region: New Hanover - Doverhill
+  description_en: On a crate near the back door of the facility.
+- slug: amazing-inventions-fountain-pen-1884-lewis-waterman
+  name_en: Fountain Pen 1884 - Lewis Waterman
+  group: amazing-inventions
+  region: Lemoyne - Pleasance
+  description_en: On a desk in the abandoned schoolhouse.
+- slug: horses-american-paint
+  name_en: American Paint
+  group: horses
+  region: Lemoyne - Rhodes
+  description_en: Beneath the cotton mill on a crate to the east. Note that this can only be acquired
+    after accepting the "Smoking and Other Hobbies" mission.
+- slug: horses-appaloosa
+  name_en: Appaloosa
+  group: horses
+  region: Lemoyne - Saint Denis
+  description_en: On the south-central docks, sitting on a barrel.
+- slug: horses-andalusian
+  name_en: Andalusian
+  group: horses
+  region: West Elizabeth - Painted Sky
+  description_en: On a shelf inside the stable.
+- slug: horses-american-standardbred
+  name_en: American Standardbred
+  group: horses
+  region: Lemoyne - Catfish Jacksons
+  description_en: Along the southern end of the road loop is a house, Catfish Jacksons. Within the boy's
+    bedroom on the table.
+- slug: horses-nokota
+  name_en: Nokota
+  group: horses
+  region: Lemoyne - Rhodes
+  description_en: On a workbench inside the stable, south of the gunsmith.
+- slug: horses-ardennes
+  name_en: Ardennes
+  group: horses
+  region: West Elizabeth - Wallace Station
+  description_en: On the train platform's middle shelf.
+- slug: horses-dutch-warmblood
+  name_en: Dutch Warmblood
+  group: horses
+  region: New Hanover - Downes Ranch
+  description_en: On the mantelpiece next to the bunk-bed in the cottage.
+- slug: horses-turkoman
+  name_en: Turkoman
+  group: horses
+  region: New Hanover - Fort Wallace
+  description_en: On a crate at the base of the northwest tower. Can only be obtained from "The King's
+    Son" until the start of "Our Best Selves".
+- slug: horses-hungarian-half-bred
+  name_en: Hungarian Half-bred
+  group: horses
+  region: New Austin - Armadillo
+  description_en: Through a hole in the blacksmith's front door and on the floor. The blacksmith is in
+    the north end of town.
+- slug: horses-mustang
+  name_en: Mustang
+  group: horses
+  region: New Hanover - Downes Ranch
+  description_en: Upper floor of the barn.
+- slug: horses-thoroughbred
+  name_en: Thoroughbred
+  group: horses
+  region: Lemoyne - Rhodes
+  description_en: A wagon can be found northwest of the Post Office along the railroad tracks. Next to
+    the cotton bales is the card.
+- slug: horses-missouri-fox-trotter
+  name_en: Missouri Fox Trotter
+  group: horses
+  region: Lemoyne - Catfish Jacksons
+  description_en: Along the southern end of the road loop is a house, Catfish Jacksons. Within the boy's
+    bedroom on the table.
