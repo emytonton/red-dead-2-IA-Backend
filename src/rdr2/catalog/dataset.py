@@ -12,11 +12,21 @@ from pydantic import BaseModel, ConfigDict, Field, HttpUrl, StringConstraints, m
 
 Slug = Annotated[str, StringConstraints(pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$", max_length=80)]
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
+Text = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=1000)]
 
 
 class Category(StrEnum):
     MISSION = "mission"
+    STRANGER_MISSION = "stranger_mission"
     ANIMAL = "animal"
+    FISH = "fish"
+    PLANT = "plant"
+    CHALLENGE = "challenge"
+    CIGARETTE_CARD = "cigarette_card"
+    DREAMCATCHER = "dreamcatcher"
+    DINOSAUR_BONE = "dinosaur_bone"
+    ROCK_CARVING = "rock_carving"
+    COMPLETION_REQUIREMENT = "completion_requirement"
 
 
 class Chapter(StrEnum):
@@ -38,7 +48,7 @@ class Tag(StrEnum):
     CUTSCENE = "cutscene"
     """Entrada que é só uma cena, sem jogabilidade."""
     LEGENDARY = "legendary"
-    """Variedade lendária de um animal."""
+    """Variedade lendária de um animal ou peixe."""
 
 
 class _Model(BaseModel):
@@ -64,8 +74,16 @@ class Item(_Model):
     name_en: Name
     name_pt: Name | None = None
     group: Slug | None = None
+    description_en: Text | None = None
+    description_pt: Text | None = None
+    region: Name | None = None
+    """Estado e/ou área do mapa onde o item fica."""
     chapter: Chapter | None = None
     order: int | None = Field(default=None, ge=1)
+    parts: int | None = Field(default=None, ge=1)
+    """Quantidade de partes (ex.: missões de estranho em vários encontros)."""
+    target: int | None = Field(default=None, ge=1)
+    """Quantidade exigida (ex.: requisito de 100% "descubra 50 espécies")."""
     tags: frozenset[Tag] = frozenset()
     source_url: HttpUrl | None = None
 
@@ -74,11 +92,30 @@ class CategoryRules(_Model):
     requires_chapter: bool = False
     requires_order: bool = False
     requires_group: bool = False
+    requires_name_pt: bool = False
 
 
 CATEGORY_RULES: dict[Category, CategoryRules] = {
-    Category.MISSION: CategoryRules(requires_chapter=True, requires_order=True),
-    Category.ANIMAL: CategoryRules(requires_group=True),
+    Category.MISSION: CategoryRules(
+        requires_chapter=True, requires_order=True, requires_name_pt=True
+    ),
+    Category.STRANGER_MISSION: CategoryRules(requires_name_pt=True),
+    Category.ANIMAL: CategoryRules(requires_group=True, requires_name_pt=True),
+    # Os peixes lendários não têm nome PT-BR na wiki.
+    Category.FISH: CategoryRules(requires_group=True),
+    Category.PLANT: CategoryRules(requires_group=True, requires_name_pt=True),
+    Category.CHALLENGE: CategoryRules(
+        requires_group=True, requires_order=True, requires_name_pt=True
+    ),
+    Category.CIGARETTE_CARD: CategoryRules(requires_group=True),
+    Category.DREAMCATCHER: CategoryRules(requires_order=True, requires_name_pt=True),
+    Category.DINOSAUR_BONE: CategoryRules(
+        requires_group=True, requires_order=True, requires_name_pt=True
+    ),
+    Category.ROCK_CARVING: CategoryRules(requires_order=True, requires_name_pt=True),
+    Category.COMPLETION_REQUIREMENT: CategoryRules(
+        requires_group=True, requires_order=True, requires_name_pt=True
+    ),
 }
 
 
@@ -110,12 +147,18 @@ class DatasetFile(_Model):
                 errors.append(f"{item.slug}: 'order' é obrigatório em {self.category}")
             if rules.requires_group and item.group is None:
                 errors.append(f"{item.slug}: 'group' é obrigatório em {self.category}")
+            if rules.requires_name_pt and item.name_pt is None:
+                errors.append(f"{item.slug}: 'name_pt' é obrigatório em {self.category}")
             if item.group is not None and item.group not in group_slugs:
                 errors.append(f"{item.slug}: grupo desconhecido '{item.group}'")
 
-        orders = [f"{item.chapter}:{item.order}" for item in self.items if item.order is not None]
+        orders = [
+            f"{item.chapter or '-'}:{item.group or '-'}:{item.order}"
+            for item in self.items
+            if item.order is not None
+        ]
         if dup := _duplicates(orders):
-            errors.append(f"'order' repetido no mesmo capítulo: {dup}")
+            errors.append(f"'order' repetido no mesmo capítulo/grupo: {dup}")
 
         if errors:
             raise ValueError("; ".join(errors))
