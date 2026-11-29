@@ -1,0 +1,52 @@
+# Esconderijos de gangue do Modo História (9). Para os 100% é preciso limpar 6.
+# Fonte: Red Dead Wiki, "Gang Hideouts", CC BY-SA 3.0. Nomes PT-BR só onde a wiki tem página.
+
+category: gang_hideout
+source:
+  url: https://reddead.fandom.com/wiki/Gang_Hideouts
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: beaver-hollow
+  name_en: Beaver Hollow
+  description_en: 'Gang: Murfree Brood. Acts as the Van der Linde gang''s camp in Chapter 6.'
+  source_url: https://reddead.fandom.com/wiki/Beaver_Hollow
+- slug: fort-mercer
+  name_en: Fort Mercer
+  name_pt: Forte Mercer
+  description_en: 'Gang: Del Lobo Gang. Accessible only during the epilogue.'
+  source_url: https://reddead.fandom.com/wiki/Fort_Mercer
+- slug: gaptooth-breach
+  name_en: Gaptooth Breach
+  name_pt: Fenda de Gaptooth
+  description_en: 'Gang: Del Lobo Gang. Originally PC exclusive, added to consoles in patch 1.15. Accessible
+    only during the epilogue.'
+  source_url: https://reddead.fandom.com/wiki/Gaptooth_Breach
+- slug: hanging-dog-ranch
+  name_en: Hanging Dog Ranch
+  description_en: 'Gang: O''Driscoll Boys (Main story) Laramie Gang (Epilogue).'
+  source_url: https://reddead.fandom.com/wiki/Hanging_Dog_Ranch
+- slug: shady-belle
+  name_en: Shady Belle
+  description_en: 'Gang: Lemoyne Raiders. Acts as the Van der Linde gang''s camp in Chapter 4.'
+  source_url: https://reddead.fandom.com/wiki/Shady_Belle
+- slug: six-point-cabin
+  name_en: Six Point Cabin
+  description_en: 'Gang: O''Driscoll Boys. Stops repopulating after the mission "Mrs. Sadie Adler, Widow
+    II".'
+  source_url: https://reddead.fandom.com/wiki/Six_Point_Cabin
+- slug: solomons-folly
+  name_en: Solomon's Folly
+  name_pt: Ruínas de Solomon
+  description_en: 'Gang: Del Lobo Gang. Originally PC exclusive, added to consoles in patch 1.15. Accessible
+    only during the epilogue.'
+  source_url: https://reddead.fandom.com/wiki/Solomon's_Folly
+- slug: thieves-landing
+  name_en: Thieves' Landing
+  description_en: 'Gang: Del Lobo Gang. Accessible only during the epilogue.'
+  source_url: https://reddead.fandom.com/wiki/Thieves'_Landing
+- slug: twin-rocks
+  name_en: Twin Rocks
+  description_en: 'Gang: Del Lobo Gang. Special/Ultimate edition content. Accessible only during the epilogue.'
+  tags:
+  - exclusive
+  source_url: https://reddead.fandom.com/wiki/Twin_Rocks
