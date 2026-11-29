@@ -1,0 +1,251 @@
+# Ossos de dinossauro (30; ligados à missão "A Test of Faith"), numerados por estado
+# como na wiki. Fonte: Red Dead Wiki (Fandom), "Dinosaur Bones", licença CC BY-SA 3.0.
+# Descrições de local só em inglês (sem versão PT-BR na wiki).
+
+category: dinosaur_bone
+source:
+  url: https://reddead.fandom.com/wiki/Dinosaur_Bones
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: ambarino
+  name_en: Ambarino
+  name_pt: Ambarino
+- slug: lemoyne
+  name_en: Lemoyne
+  name_pt: Lemoyne
+- slug: new-hanover
+  name_en: New Hanover
+  name_pt: New Hanover
+- slug: west-elizabeth
+  name_en: West Elizabeth
+  name_pt: West Elizabeth
+- slug: new-austin
+  name_en: New Austin
+  name_pt: New Austin
+items:
+- slug: dinosaur-bone-ambarino-1
+  name_en: 'Dinosaur Bone: Ambarino 1'
+  name_pt: 'Osso de Dinossauro: Ambarino 1'
+  region: Ambarino - Grizzlies West - Valentine
+  description_en: North of the "L" in Valentine, on the north side of the Dakota River on a rock cliff.
+  group: ambarino
+  order: 1
+- slug: dinosaur-bone-ambarino-2
+  name_en: 'Dinosaur Bone: Ambarino 2'
+  name_pt: 'Osso de Dinossauro: Ambarino 2'
+  region: Ambarino - Grizzlies East - Cumberland Forest
+  description_en: Slightly west of the bottom of the "I" in "Ambarino" caught in the red rocky outcrop
+    near the top of the hill, hidden by grey rocks.
+  group: ambarino
+  order: 2
+- slug: dinosaur-bone-ambarino-3
+  name_en: 'Dinosaur Bone: Ambarino 3'
+  name_pt: 'Osso de Dinossauro: Ambarino 3'
+  region: Ambarino - Grizzlies East - Cumberland Forest
+  description_en: South of Cotorra Springs on a small ledge just below the top of the cliff.
+  group: ambarino
+  order: 3
+- slug: dinosaur-bone-ambarino-4
+  name_en: 'Dinosaur Bone: Ambarino 4'
+  name_pt: 'Osso de Dinossauro: Ambarino 4'
+  region: Ambarino - Grizzlies East
+  description_en: North of the "O" in "Ambarino". South of the Fairvale Shanty, after crossing the road,
+    on a grassy hill.
+  group: ambarino
+  order: 4
+- slug: dinosaur-bone-ambarino-5
+  name_en: 'Dinosaur Bone: Ambarino 5'
+  name_pt: 'Osso de Dinossauro: Ambarino 5'
+  region: Ambarino - Grizzlies East
+  description_en: Slightly southwest of the "S" in "East" in Grizzlies East on the peak.
+  group: ambarino
+  order: 5
+- slug: dinosaur-bone-lemoyne-1
+  name_en: 'Dinosaur Bone: Lemoyne 1'
+  name_pt: 'Osso de Dinossauro: Lemoyne 1'
+  region: Lemoyne - North Scarlett Meadows
+  description_en: West side of Dewberry Creek, due west of the "rr" in Dewberry.
+  group: lemoyne
+  order: 1
+- slug: dinosaur-bone-lemoyne-2
+  name_en: 'Dinosaur Bone: Lemoyne 2'
+  name_pt: 'Osso de Dinossauro: Lemoyne 2'
+  region: Lemoyne - North Scarlett Meadows
+  description_en: South of the "L" in Lemoyne.
+  group: lemoyne
+  order: 2
+- slug: dinosaur-bone-new-hanover-1
+  name_en: 'Dinosaur Bone: New Hanover 1'
+  name_pt: 'Osso de Dinossauro: New Hanover 1'
+  region: New Hanover - Valentine
+  description_en: Northwest of Valentine at the Dakota River at the top of a cliff, close to the edge.
+  group: new-hanover
+  order: 1
+- slug: dinosaur-bone-new-hanover-2
+  name_en: 'Dinosaur Bone: New Hanover 2'
+  name_pt: 'Osso de Dinossauro: New Hanover 2'
+  region: New Hanover - Valentine
+  description_en: South of the Cumberland Falls between the two parallel roadways at the base of the rock
+    cliff wall.
+  group: new-hanover
+  order: 2
+- slug: dinosaur-bone-new-hanover-3
+  name_en: 'Dinosaur Bone: New Hanover 3'
+  name_pt: 'Osso de Dinossauro: New Hanover 3'
+  region: New Hanover - Emerald Station
+  description_en: North of the "O" from the word "Hanover" in the South of the cabin.
+  group: new-hanover
+  order: 3
+- slug: dinosaur-bone-new-hanover-4
+  name_en: 'Dinosaur Bone: New Hanover 4'
+  name_pt: 'Osso de Dinossauro: New Hanover 4'
+  region: New Hanover - Cumberland Forest
+  description_en: South of the "C" of "Cumberland Forest" at the top of a cliff.
+  group: new-hanover
+  order: 4
+- slug: dinosaur-bone-new-hanover-5
+  name_en: 'Dinosaur Bone: New Hanover 5'
+  name_pt: 'Osso de Dinossauro: New Hanover 5'
+  region: New Hanover - Cumberland Forest
+  description_en: Next to a stone spike at the top of the rock cliff of the mountain southwest of Bacchus
+    Station, near the S of "Station" on the map. Fort Wallace will be visible near the rock.
+  group: new-hanover
+  order: 5
+- slug: dinosaur-bone-new-hanover-6
+  name_en: 'Dinosaur Bone: New Hanover 6'
+  name_pt: 'Osso de Dinossauro: New Hanover 6'
+  region: New Hanover - Annesburg
+  description_en: On a small rocky plateau in the South of the railway bridge between Roanoke Ridge and
+    Grizzlies East. On the border between Ambarino and Annesburg (New Hanover).
+  group: new-hanover
+  order: 6
+- slug: dinosaur-bone-new-hanover-7
+  name_en: 'Dinosaur Bone: New Hanover 7'
+  name_pt: 'Osso de Dinossauro: New Hanover 7'
+  region: New Hanover - Annesburg
+  description_en: On a cliff that overlooks the path from Annesburg heading towards the Brandywine Drop
+    waterfall.
+  group: new-hanover
+  order: 7
+- slug: dinosaur-bone-new-hanover-8
+  name_en: 'Dinosaur Bone: New Hanover 8'
+  name_pt: 'Osso de Dinossauro: New Hanover 8'
+  region: New Hanover - Annesburg
+  description_en: East to the 'I' in "Kamassa River". On the intermediate level of the cliffs on the west
+    side of Kamassa River in the North of the Elysian Pool.
+  group: new-hanover
+  order: 8
+- slug: dinosaur-bone-new-hanover-9
+  name_en: 'Dinosaur Bone: New Hanover 9'
+  name_pt: 'Osso de Dinossauro: New Hanover 9'
+  region: New Hanover - Annesburg
+  description_en: Between the the "R" of "Hanover" and Van Horn Trading Post. Going south from the Roadside
+    Brothel, after crossing the road, at the edge of a clearing.
+  group: new-hanover
+  order: 9
+- slug: dinosaur-bone-new-hanover-10
+  name_en: 'Dinosaur Bone: New Hanover 10'
+  name_pt: 'Osso de Dinossauro: New Hanover 10'
+  region: New Hanover - The Heartlands
+  description_en: South between the "A" and "R" of "The Heartlands". At the bottom of the well underneath
+    the Oil Derrick.
+  group: new-hanover
+  order: 10
+- slug: dinosaur-bone-new-hanover-11
+  name_en: 'Dinosaur Bone: New Hanover 11'
+  name_pt: 'Osso de Dinossauro: New Hanover 11'
+  region: New Hanover - The Heartlands
+  description_en: Follow the bed of the dried-up river adjacent to the oil derrick, going south to the
+    top of the hill, at the rock formation.
+  group: new-hanover
+  order: 11
+- slug: dinosaur-bone-new-hanover-12
+  name_en: 'Dinosaur Bone: New Hanover 12'
+  name_pt: 'Osso de Dinossauro: New Hanover 12'
+  region: New Hanover - The Heartlands
+  description_en: Slightly East of the second "T" of the Trading Post, North of a small railway bridge.
+  group: new-hanover
+  order: 12
+- slug: dinosaur-bone-west-elizabeth-1
+  name_en: 'Dinosaur Bone: West Elizabeth 1'
+  name_pt: 'Osso de Dinossauro: West Elizabeth 1'
+  region: West Elizabeth - Wallace Station
+  description_en: Inside a cave northwest of Wallace Station.
+  group: west-elizabeth
+  order: 1
+- slug: dinosaur-bone-west-elizabeth-2
+  name_en: 'Dinosaur Bone: West Elizabeth 2'
+  name_pt: 'Osso de Dinossauro: West Elizabeth 2'
+  region: West Elizabeth - Big Valley
+  description_en: Between the "W" and "E" of the word "West" on the path.
+  group: west-elizabeth
+  order: 2
+- slug: dinosaur-bone-west-elizabeth-3
+  name_en: 'Dinosaur Bone: West Elizabeth 3'
+  name_pt: 'Osso de Dinossauro: West Elizabeth 3'
+  region: West Elizabeth - Big Valley
+  description_en: On rocky terrain, about halfway up of west path to Mount Shann peak, where the path
+    winds in an approximate "S" shape (under "m" from Beryl's Dream).
+  group: west-elizabeth
+  order: 3
+- slug: dinosaur-bone-new-austin-1
+  name_en: 'Dinosaur Bone: New Austin 1'
+  name_pt: 'Osso de Dinossauro: New Austin 1'
+  region: New Austin - Hennigan's Stead
+  description_en: In the canyon pocket to the left of the northwest curve of Pike's Basin. South of the
+    first "N" in "Hennigan".
+  group: new-austin
+  order: 1
+- slug: dinosaur-bone-new-austin-2
+  name_en: 'Dinosaur Bone: New Austin 2'
+  name_pt: 'Osso de Dinossauro: New Austin 2'
+  region: New Austin - Hennigan's Stead
+  description_en: Above the river shore, to the North of the small islet in the San Luis River, above
+    the "San" in "San Luis River".
+  group: new-austin
+  order: 2
+- slug: dinosaur-bone-new-austin-3
+  name_en: 'Dinosaur Bone: New Austin 3'
+  name_pt: 'Osso de Dinossauro: New Austin 3'
+  region: New Austin - Cholla Springs
+  description_en: North of Cholla Springs inside a small rock wall at the base of a hill (close to Rattlesnake
+    Hollow).
+  group: new-austin
+  order: 3
+- slug: dinosaur-bone-new-austin-4
+  name_en: 'Dinosaur Bone: New Austin 4'
+  name_pt: 'Osso de Dinossauro: New Austin 4'
+  region: New Austin - Cholla Springs
+  description_en: On a small hill southwest of Jorge's Gap, partly hidden by bushes.
+  group: new-austin
+  order: 4
+- slug: dinosaur-bone-new-austin-5
+  name_en: 'Dinosaur Bone: New Austin 5'
+  name_pt: 'Osso de Dinossauro: New Austin 5'
+  region: New Austin - Rio Bravo
+  description_en: South of the "B" of "Rio Bravo" on the big rock plateau overlooking Fort Mercer.
+  group: new-austin
+  order: 5
+- slug: dinosaur-bone-new-austin-6
+  name_en: 'Dinosaur Bone: New Austin 6'
+  name_pt: 'Osso de Dinossauro: New Austin 6'
+  region: New Austin - Rio Bravo
+  description_en: On a small slope near the eastern trip of Del Lobo Rock.
+  group: new-austin
+  order: 6
+- slug: dinosaur-bone-new-austin-7
+  name_en: 'Dinosaur Bone: New Austin 7'
+  name_pt: 'Osso de Dinossauro: New Austin 7'
+  region: New Austin - Gaptooth Ridge
+  description_en: Slightly west to the "G" of "Ridge" from Gaptooth Ridge at the top of a cliff overlooking
+    the canyon.
+  group: new-austin
+  order: 7
+- slug: dinosaur-bone-new-austin-8
+  name_en: 'Dinosaur Bone: New Austin 8'
+  name_pt: 'Osso de Dinossauro: New Austin 8'
+  region: New Austin - Gaptooth Ridge
+  description_en: South of the "L" of Tumbleweed at the southeast edge of the plateau overlooking the
+    town.
+  group: new-austin
+  order: 8
