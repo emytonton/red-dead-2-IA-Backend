@@ -1,0 +1,190 @@
+# Caça a recompensas do Modo História: cartazes dos xerifes por cidade, mais os alvos
+# capturados durante missões. Para os 100% bastam 5 missões de caça a recompensas.
+# Blackwater e Tumbleweed só com o John (epílogo).
+# Fonte: Red Dead Wiki, "Bounty Hunting", CC BY-SA 3.0; nomes conferidos em gtabase.com.
+
+category: bounty
+source:
+  url: https://reddead.fandom.com/wiki/Bounty_Hunting
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: valentine
+  name_en: Valentine
+  name_pt: Valentine
+- slug: strawberry
+  name_en: Strawberry
+  name_pt: Strawberry
+- slug: rhodes
+  name_en: Rhodes
+  name_pt: Rhodes
+- slug: saint-denis
+  name_en: Saint Denis
+  name_pt: Saint Denis
+- slug: blackwater
+  name_en: Blackwater
+  name_pt: Blackwater
+- slug: tumbleweed
+  name_en: Tumbleweed
+  name_pt: Tumbleweed
+- slug: mission-specific
+  name_en: Mission-Specific
+  name_pt: Durante missões
+items:
+- slug: ellie-anne-swan
+  name_en: Ellie Anne Swan
+  group: valentine
+  region: Valentine
+  description_en: 'Alive, $25. Unlocked by: Chapter 2 "Good, Honest, Snake Oil".'
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Ellie_Anne_Swan
+- slug: joshua-brown
+  name_en: Joshua Brown
+  group: strawberry
+  region: Strawberry
+  description_en: 'Alive, $40. Unlocked by: Chapter 2 "Blessed are the Meek?".'
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Joshua_Brown
+- slug: bart-cavanaugh
+  name_en: Bart Cavanaugh
+  group: strawberry
+  region: Strawberry
+  description_en: 'Gang: Laramie. Dead or Alive, $60. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Bart_Cavanaugh
+- slug: mark-johnson
+  name_en: Mark Johnson
+  group: rhodes
+  region: Rhodes
+  description_en: 'Alive, $25. Unlocked by: Chapter 4 "The Joys of Civilization".'
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Mark_Johnson
+- slug: robbie-laidlaw
+  name_en: Robbie Laidlaw
+  group: rhodes
+  region: Rhodes
+  description_en: 'Alive, $35. Unlocked by: Chapter 4 "The Joys of Civilization".'
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Robbie_Laidlaw
+- slug: camille-de-millemont
+  name_en: Camille de Millemont
+  group: rhodes
+  region: Rhodes
+  description_en: 'Gang: Lemoyne Raiders. Dead or Alive, $55. Unlocked by: Chapter 4 "The Joys of Civilization".'
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Camille_de_Millemont
+- slug: anthony-foreman
+  name_en: Anthony Foreman
+  group: saint-denis
+  region: Saint Denis
+  description_en: 'Gang: Foreman Brothers. Alive, $85. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Anthony_Foreman
+- slug: lindsey-wofford
+  name_en: Lindsey Wofford
+  group: saint-denis
+  region: Saint Denis
+  description_en: 'Gang: Lemoyne Raiders. Dead or Alive, $100. Unlocked by: Chapter 2 "Good, Honest, Snake
+    Oil".'
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Lindsey_Wofford
+- slug: elias-green
+  name_en: Elias Green
+  group: blackwater
+  region: Blackwater
+  description_en: 'Gang: Skinner Brothers. Dead or Alive, $90. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Elias_Green
+- slug: otis-skinner
+  name_en: Otis Skinner
+  group: blackwater
+  region: Blackwater
+  description_en: 'Gang: Skinner Brothers. Dead or Alive, $75. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Otis_Skinner
+- slug: herman-zizendorf
+  name_en: Herman Zizendorf
+  group: blackwater
+  region: Blackwater
+  description_en: 'Alive, $30. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Herman_Zizendorf
+- slug: esteban-cortez
+  name_en: Esteban Cortez
+  group: tumbleweed
+  region: Tumbleweed
+  description_en: 'Gang: Del Lobo. Dead or Alive, $65. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Esteban_Cortez
+- slug: joaquin-arroyo
+  name_en: Joaquín Arroyo
+  group: tumbleweed
+  region: Tumbleweed
+  description_en: 'Gang: Del Lobo. Alive, $60. Unlocked by: Epilogue 1 "Gainful Employment".'
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/Joaqu%C3%ADn_Arroyo
+- slug: benedict-allbright
+  name_en: Benedict Allbright
+  group: mission-specific
+  description_en: Captured during the mission "Good, Honest, Snake Oil".
+  order: 1
+  tags:
+  - mission_specific
+  source_url: https://reddead.fandom.com/wiki/Benedict_Allbright
+- slug: marshall-thurwell
+  name_en: Marshall Thurwell
+  group: mission-specific
+  description_en: Captured during the mission "A Really Big Bastard".
+  order: 2
+  tags:
+  - mission_specific
+  source_url: https://reddead.fandom.com/wiki/Marshall_Thurwell
+- slug: nathan-kirk
+  name_en: Nathan Kirk
+  group: mission-specific
+  description_en: Captured during the mission "Gainful Employment".
+  order: 3
+  tags:
+  - mission_specific
+  source_url: https://reddead.fandom.com/wiki/Nathan_Kirk
+- slug: ramon-cortez
+  name_en: Ramón Cortez
+  group: mission-specific
+  description_en: Captured during the mission "A Quick Favor for an Old Friend".
+  order: 4
+  tags:
+  - mission_specific
+  source_url: https://reddead.fandom.com/wiki/Ram%C3%B3n_Cortez
+- slug: shane-finley
+  name_en: Shane Finley
+  group: mission-specific
+  description_en: Captured during the mission "An Honest Day's Labors".
+  order: 5
+  tags:
+  - mission_specific
+  source_url: https://reddead.fandom.com/wiki/Shane_Finley
+- slug: wilson-j-mcdaniels
+  name_en: Wilson J. McDaniels
+  group: mission-specific
+  description_en: Captured during the mission "The Mercies of Knowledge".
+  order: 6
+  tags:
+  - mission_specific
+  source_url: https://reddead.fandom.com/wiki/Wilson_J._McDaniels
+- slug: sampson-black
+  name_en: Sampson Black
+  group: mission-specific
+  description_en: Captured during the mission "The Ties That Bind Us".
+  order: 7
+  tags:
+  - mission_specific
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Sampson_Black
+- slug: wendell-white
+  name_en: Wendell White
+  group: mission-specific
+  description_en: Captured during the mission "The Ties That Bind Us".
+  order: 8
+  tags:
+  - mission_specific
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Wendell_White
