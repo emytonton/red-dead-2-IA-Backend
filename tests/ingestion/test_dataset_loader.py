@@ -10,7 +10,7 @@ MISSIONS = """
 category: mission
 source: {url: "https://example.org/wiki", license: CC BY-SA 3.0}
 items:
-  - {slug: first, name_en: First, chapter: chapter-1, order: 1}
+  - {slug: first, name_en: First, name_pt: Primeira, chapter: chapter-1, order: 1}
 """
 
 
