@@ -1,0 +1,71 @@
+# Entalhes em rocha (10; ligados à missão "Geology for Beginners").
+# Fonte: Red Dead Wiki (Fandom), "Rock Carvings", licença CC BY-SA 3.0.
+# Descrições de local só em inglês (sem versão PT-BR na wiki).
+
+category: rock_carving
+source:
+  url: https://reddead.fandom.com/wiki/Rock_Carvings
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: rock-carving-1
+  name_en: Rock Carving 1
+  name_pt: Entalhe em Rocha 1
+  region: Ambarino - Grizzlies West
+  description_en: At the end of the road on Mount Hagen.
+  order: 1
+- slug: rock-carving-2
+  name_en: Rock Carving 2
+  name_pt: Entalhe em Rocha 2
+  region: Ambarino - Grizzlies West
+  description_en: At Whinyard Strait, on a rock facing the river. East of the "H" of "Whinyard".
+  order: 2
+- slug: rock-carving-3
+  name_en: Rock Carving 3
+  name_pt: Entalhe em Rocha 3
+  region: New Hanover - Bacchus Station
+  description_en: South of the "B" of "Bacchus" and west of the "S" of "Station". On top of a mountain
+    at Bacchus Station, approach the mountains from the south and look for a passage down between the
+    trees.
+  order: 3
+- slug: rock-carving-4
+  name_en: Rock Carving 4
+  name_pt: Entalhe em Rocha 4
+  region: New Hanover - Cumberland Forest
+  description_en: West of Cumberland Forest, on a cliff facing west over the Dakota River.
+  order: 4
+- slug: rock-carving-5
+  name_en: Rock Carving 5
+  name_pt: Entalhe em Rocha 5
+  region: West Elisabeth - Strawberry
+  description_en: On the western edge of Owanjila Lake. Almost opposite to the Owanjila Dam.
+  order: 5
+- slug: rock-carving-6
+  name_en: Rock Carving 6
+  name_pt: Entalhe em Rocha 6
+  region: West Elisabeth - Strawberry
+  description_en: North of Strawberry on a mountain facing a valley on the right top of the "T" in 'West'.
+  order: 6
+- slug: rock-carving-7
+  name_en: Rock Carving 7
+  name_pt: Entalhe em Rocha 7
+  region: New Hanover - Flatneck Station
+  description_en: Near the top of the mountain northwest of Flatneck Station.
+  order: 7
+- slug: rock-carving-8
+  name_en: Rock Carving 8
+  name_pt: Entalhe em Rocha 8
+  region: Ambarino - Grizzlies East
+  description_en: South of Moonstone Pond, on a rock on the plateau.
+  order: 8
+- slug: rock-carving-9
+  name_en: Rock Carving 9
+  name_pt: Entalhe em Rocha 9
+  region: New Hanover - Brandywine Drop
+  description_en: In Roanoke Ridge on a rock facing the road to the west of the "N" in Roanoke.
+  order: 9
+- slug: rock-carving-10
+  name_en: Rock Carving 10
+  name_pt: Entalhe em Rocha 10
+  region: New Hanover - Elysian Pool
+  description_en: On the east side of the Elysian Pool near the road, just north of the bridge.
+  order: 10
