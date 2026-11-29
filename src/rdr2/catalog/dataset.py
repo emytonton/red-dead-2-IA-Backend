@@ -26,6 +26,14 @@ class Category(StrEnum):
     DREAMCATCHER = "dreamcatcher"
     DINOSAUR_BONE = "dinosaur_bone"
     ROCK_CARVING = "rock_carving"
+    HORSE = "horse"
+    WEAPON = "weapon"
+    EQUIPMENT = "equipment"
+    GANG = "gang"
+    GANG_HIDEOUT = "gang_hideout"
+    BOUNTY = "bounty"
+    TREASURE_HUNT = "treasure_hunt"
+    POINT_OF_INTEREST = "point_of_interest"
     COMPLETION_REQUIREMENT = "completion_requirement"
 
 
@@ -49,6 +57,12 @@ class Tag(StrEnum):
     """Entrada que é só uma cena, sem jogabilidade."""
     LEGENDARY = "legendary"
     """Variedade lendária de um animal ou peixe."""
+    MISSION_SPECIFIC = "mission_specific"
+    """Só acontece durante uma missão específica."""
+    EXCLUSIVE = "exclusive"
+    """Conteúdo de edição especial/pré-venda."""
+    UNVERIFIED = "unverified"
+    """Fontes divergem; conferir no jogo."""
 
 
 class _Model(BaseModel):
@@ -113,6 +127,15 @@ CATEGORY_RULES: dict[Category, CategoryRules] = {
         requires_group=True, requires_order=True, requires_name_pt=True
     ),
     Category.ROCK_CARVING: CategoryRules(requires_order=True, requires_name_pt=True),
+    # Sem fonte PT-BR para estas listas; nomes próprios ficam no original.
+    Category.HORSE: CategoryRules(),
+    Category.WEAPON: CategoryRules(requires_group=True),
+    Category.EQUIPMENT: CategoryRules(requires_group=True),
+    Category.GANG: CategoryRules(),
+    Category.GANG_HIDEOUT: CategoryRules(),
+    Category.BOUNTY: CategoryRules(requires_group=True, requires_order=True),
+    Category.TREASURE_HUNT: CategoryRules(),
+    Category.POINT_OF_INTEREST: CategoryRules(requires_group=True),
     Category.COMPLETION_REQUIREMENT: CategoryRules(
         requires_group=True, requires_order=True, requires_name_pt=True
     ),
