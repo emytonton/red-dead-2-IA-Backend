@@ -30,6 +30,13 @@ def test_every_category_has_items() -> None:
         (Category.DREAMCATCHER, 20),
         (Category.DINOSAUR_BONE, 30),
         (Category.ROCK_CARVING, 10),
+        (Category.HORSE, 19),
+        (Category.EQUIPMENT, 74),
+        (Category.GANG, 6),
+        (Category.GANG_HIDEOUT, 9),
+        (Category.BOUNTY, 21),
+        (Category.TREASURE_HUNT, 8),
+        (Category.POINT_OF_INTEREST, 50),
     ],
 )
 def test_fixed_size_categories(category: Category, expected: int) -> None:
@@ -53,3 +60,8 @@ def test_legendary_counts() -> None:
 
     assert legendary(Category.ANIMAL) == 16
     assert legendary(Category.FISH) == 15
+
+
+def test_weapons_follow_compendium_list() -> None:
+    weapons = dataset().items(Category.WEAPON)
+    assert sum(Tag.UNVERIFIED not in weapon.tags for weapon in weapons) == 60
