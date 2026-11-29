@@ -1,0 +1,341 @@
+# Armas do Compêndio. Para os 100% o jogo pede 48.
+# As 60 primeiras seguem a lista do compêndio da PowerPyx (2018; gtabase cita 59). As marcadas
+# 'unverified' estão na tabela da Red Dead Wiki, mas não na lista de 2018 (provavelmente vieram
+# em atualizações). "Lowry's Revolver" fica de fora: a wiki diz que só sai pelo GTA Online.
+# Links e grupos da Red Dead Wiki (CC BY-SA 3.0). Sem nomes PT-BR por arma.
+
+category: weapon
+source:
+  url: https://www.powerpyx.com/red-dead-redemption-2-full-compendium/
+  license: Lista de nomes (fatos) conferida na fonte; nenhum texto copiado
+groups:
+- slug: sidearms
+  name_en: Pistols and Revolvers
+  name_pt: Revólveres e pistolas
+- slug: rifles
+  name_en: Rifles and Repeaters
+  name_pt: Rifles e armas de repetição
+- slug: shotguns
+  name_en: Shotguns
+  name_pt: Escopetas
+- slug: bow
+  name_en: Bow
+  name_pt: Arco
+- slug: melee-and-throwables
+  name_en: Melee and Throwables
+  name_pt: Armas brancas e de arremesso
+items:
+- slug: cattleman-revolver
+  name_en: Cattleman Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Cattleman_Revolver_(RDR_2)
+- slug: grangers-revolver
+  name_en: Granger's Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Granger's_Revolver
+- slug: flacos-revolver
+  name_en: Flaco's Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Flaco's_Revolver
+- slug: johns-cattleman-revolver
+  name_en: John's Cattleman Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/John's_Cattleman_Revolver
+- slug: double-action-revolver
+  name_en: Double-Action Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Double-Action_Revolver_(RDR_2)
+- slug: algernons-revolver
+  name_en: Algernon's Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Algernon's_Revolver
+- slug: micahs-revolver
+  name_en: Micah's Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Micah's_Revolver
+- slug: schofield-revolver
+  name_en: Schofield Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Schofield_Revolver_(RDR_2)
+- slug: calloways-revolver
+  name_en: Calloway's Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Calloway's_Revolver
+- slug: otis-millers-revolver
+  name_en: Otis Miller's Revolver
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Otis_Miller's_Revolver
+- slug: volcanic-pistol
+  name_en: Volcanic Pistol
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Volcanic_Pistol_(RDR_2)
+- slug: semi-automatic-pistol
+  name_en: Semi-Automatic Pistol
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Semi-Automatic_Pistol_(RDR_2)
+- slug: mauser-pistol
+  name_en: Mauser Pistol
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Mauser_Pistol_(RDR_2)
+- slug: midnights-pistol
+  name_en: Midnight's Pistol
+  group: sidearms
+  source_url: https://reddead.fandom.com/wiki/Midnight's_Pistol
+- slug: carbine-repeater
+  name_en: Carbine Repeater
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Carbine_Repeater
+- slug: lancaster-repeater
+  name_en: Lancaster Repeater
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Lancaster_Repeater
+- slug: litchfield-repeater
+  name_en: Litchfield Repeater
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Litchfield_Repeater
+- slug: varmint-rifle
+  name_en: Varmint Rifle
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Varmint_Rifle
+- slug: springfield-rifle
+  name_en: Springfield Rifle
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Springfield_Rifle_(RDR_2)
+- slug: bolt-action-rifle
+  name_en: Bolt Action Rifle
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Bolt_Action_Rifle_(RDR_2)
+- slug: rolling-block-rifle
+  name_en: Rolling Block Rifle
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Rolling_Block_Rifle_(RDR_2)
+- slug: rare-rolling-block-rifle
+  name_en: Rare Rolling Block Rifle
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Rare_Rolling_Block_Rifle
+- slug: carcano-rifle
+  name_en: Carcano Rifle
+  group: rifles
+  source_url: https://reddead.fandom.com/wiki/Carcano_Rifle_(RDR_2)
+- slug: sawed-off-shotgun
+  name_en: Sawed-Off Shotgun
+  group: shotguns
+  source_url: https://reddead.fandom.com/wiki/Sawed-Off_Shotgun_(RDR_2)
+- slug: double-barreled-shotgun
+  name_en: Double-Barreled Shotgun
+  group: shotguns
+  source_url: https://reddead.fandom.com/wiki/Double-Barreled_Shotgun_(RDR_2)
+- slug: rare-shotgun
+  name_en: Rare Shotgun
+  group: shotguns
+  source_url: https://reddead.fandom.com/wiki/Rare_Shotgun
+- slug: pump-action-shotgun
+  name_en: Pump-Action Shotgun
+  group: shotguns
+  source_url: https://reddead.fandom.com/wiki/Pump-Action_Shotgun_(RDR_2)
+- slug: semi-auto-shotgun
+  name_en: Semi-Auto Shotgun
+  group: shotguns
+  source_url: https://reddead.fandom.com/wiki/Semi-Auto_Shotgun_(RDR_2)
+- slug: repeating-shotgun
+  name_en: Repeating Shotgun
+  group: shotguns
+  source_url: https://reddead.fandom.com/wiki/Repeating_Shotgun
+- slug: bow
+  name_en: Bow
+  group: bow
+  source_url: https://reddead.fandom.com/wiki/Bow
+- slug: unarmed
+  name_en: Unarmed
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Fists
+- slug: fire-bottle
+  name_en: Fire Bottle
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Fire_Bottle_(RDR_2)
+- slug: volatile-fire-bottle
+  name_en: Volatile Fire Bottle
+  group: melee-and-throwables
+- slug: dynamite
+  name_en: Dynamite
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Dynamite_(RDR_2)
+- slug: volatile-dynamite
+  name_en: Volatile Dynamite
+  group: melee-and-throwables
+- slug: throwing-knife
+  name_en: Throwing Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Throwing_Knife_(RDR_2)
+- slug: improved-throwing-knife
+  name_en: Improved Throwing Knife
+  group: melee-and-throwables
+- slug: poison-throwing-knife
+  name_en: Poison Throwing Knife
+  group: melee-and-throwables
+- slug: tomahawk
+  name_en: Tomahawk
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Tomahawk_(RDR_2)
+- slug: improved-tomahawk
+  name_en: Improved Tomahawk
+  group: melee-and-throwables
+- slug: homing-tomahawk
+  name_en: Homing Tomahawk
+  group: melee-and-throwables
+- slug: ancient-tomahawk
+  name_en: Ancient Tomahawk
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Ancient_Tomahawk
+- slug: cleaver
+  name_en: Cleaver
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Cleaver
+- slug: machete
+  name_en: Machete
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Machete
+- slug: broken-pirate-sword
+  name_en: Broken Pirate Sword
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Broken_Pirate_Sword
+- slug: hunting-knife
+  name_en: Hunting Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Hunting_Knife_(RDR_2)
+- slug: johns-knife
+  name_en: John's Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/John's_Knife
+- slug: antler-knife
+  name_en: Antler Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Antler_Knife
+- slug: civil-war-knife
+  name_en: Civil War Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Civil_War_Knife
+- slug: jawbone-knife
+  name_en: Jawbone Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Jawbone_Knife
+- slug: wide-blade-knife
+  name_en: Wide-Blade Knife
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Wide-Blade_Knife
+- slug: ornate-dagger
+  name_en: Ornate Dagger
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Ornate_Dagger
+- slug: hatchet
+  name_en: Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Hatchet
+- slug: hewing-hatchet
+  name_en: Hewing Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Hewing_Hatchet
+- slug: stone-hatchet
+  name_en: Stone Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Stone_Hatchet
+- slug: viking-hatchet
+  name_en: Viking Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Viking_Hatchet
+- slug: hunter-hatchet
+  name_en: Hunter Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Hunter_Hatchet
+- slug: rusted-hunter-hatchet
+  name_en: Rusted Hunter Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Rusted_Hunter_Hatchet
+- slug: double-bit-hatchet
+  name_en: Double Bit Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Double_Bit_Hatchet
+- slug: rusted-double-bit-hatchet
+  name_en: Rusted Double Bit Hatchet
+  group: melee-and-throwables
+  source_url: https://reddead.fandom.com/wiki/Rusted_Double_Bit_Hatchet
+- slug: elephant-rifle
+  name_en: Elephant Rifle
+  group: rifles
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/Elephant_Rifle
+- slug: evans-repeater
+  name_en: Evans Repeater
+  group: rifles
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/Evans_Repeater_(RDR_2)
+- slug: flammable-moonshine
+  name_en: Flammable Moonshine
+  group: melee-and-throwables
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/Flammable_Moonshine
+- slug: high-roller-double-action-revolver
+  name_en: High Roller Double-Action Revolver
+  group: sidearms
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/High_Roller_Double-Action_Revolver
+- slug: lemat-revolver
+  name_en: LeMat Revolver
+  group: sidearms
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/LeMat_Revolver_(RDR_2)
+- slug: m1899-pistol
+  name_en: M1899 Pistol
+  group: sidearms
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/M1899_Pistol
+- slug: navy-revolver
+  name_en: Navy Revolver
+  group: sidearms
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/Navy_Revolver
+- slug: toxic-moonshine
+  name_en: Toxic Moonshine
+  group: melee-and-throwables
+  description_en: Listed on the Red Dead Wiki but not in the 2018 compendium list; probably added in a
+    later update.
+  description_pt: Está na Red Dead Wiki, mas não na lista do compêndio de 2018; provavelmente veio numa
+    atualização.
+  tags:
+  - unverified
+  source_url: https://reddead.fandom.com/wiki/Toxic_Moonshine_Bottle
