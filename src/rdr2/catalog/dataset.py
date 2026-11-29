@@ -1,0 +1,122 @@
+"""Schema do dataset curado (arquivos YAML em `data/`).
+
+Cada arquivo descreve itens de uma categoria. Os campos são intencionalmente genéricos;
+regras específicas de cada categoria ficam em `CATEGORY_RULES`.
+"""
+
+from collections import Counter
+from enum import StrEnum
+from typing import Annotated, Self
+
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl, StringConstraints, model_validator
+
+Slug = Annotated[str, StringConstraints(pattern=r"^[a-z0-9]+(?:-[a-z0-9]+)*$", max_length=80)]
+Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=120)]
+
+
+class Category(StrEnum):
+    MISSION = "mission"
+    ANIMAL = "animal"
+
+
+class Chapter(StrEnum):
+    CHAPTER_1 = "chapter-1"
+    CHAPTER_2 = "chapter-2"
+    CHAPTER_3 = "chapter-3"
+    CHAPTER_4 = "chapter-4"
+    CHAPTER_5 = "chapter-5"
+    CHAPTER_6 = "chapter-6"
+    EPILOGUE_1 = "epilogue-1"
+    EPILOGUE_2 = "epilogue-2"
+
+
+class Tag(StrEnum):
+    OPTIONAL = "optional"
+    """Missão que pode ser pulada na história."""
+    HONOR = "honor"
+    """Missão de honra (de estranho, mas listada nos capítulos)."""
+    CUTSCENE = "cutscene"
+    """Entrada que é só uma cena, sem jogabilidade."""
+    LEGENDARY = "legendary"
+    """Variedade lendária de um animal."""
+
+
+class _Model(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+
+class Source(_Model):
+    url: HttpUrl
+    license: Name
+
+
+class Group(_Model):
+    """Agrupamento dentro de uma categoria (ex.: a espécie de um animal)."""
+
+    slug: Slug
+    name_en: Name
+    name_pt: Name | None = None
+    source_url: HttpUrl | None = None
+
+
+class Item(_Model):
+    slug: Slug
+    name_en: Name
+    name_pt: Name | None = None
+    group: Slug | None = None
+    chapter: Chapter | None = None
+    order: int | None = Field(default=None, ge=1)
+    tags: frozenset[Tag] = frozenset()
+    source_url: HttpUrl | None = None
+
+
+class CategoryRules(_Model):
+    requires_chapter: bool = False
+    requires_order: bool = False
+    requires_group: bool = False
+
+
+CATEGORY_RULES: dict[Category, CategoryRules] = {
+    Category.MISSION: CategoryRules(requires_chapter=True, requires_order=True),
+    Category.ANIMAL: CategoryRules(requires_group=True),
+}
+
+
+def _duplicates(values: list[str]) -> list[str]:
+    return sorted(value for value, count in Counter(values).items() if count > 1)
+
+
+class DatasetFile(_Model):
+    category: Category
+    source: Source
+    groups: tuple[Group, ...] = ()
+    items: tuple[Item, ...] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _check_consistency(self) -> Self:
+        rules = CATEGORY_RULES[self.category]
+        errors: list[str] = []
+
+        if dup := _duplicates([group.slug for group in self.groups]):
+            errors.append(f"grupos repetidos: {dup}")
+        if dup := _duplicates([item.slug for item in self.items]):
+            errors.append(f"itens repetidos: {dup}")
+
+        group_slugs = {group.slug for group in self.groups}
+        for item in self.items:
+            if rules.requires_chapter and item.chapter is None:
+                errors.append(f"{item.slug}: 'chapter' é obrigatório em {self.category}")
+            if rules.requires_order and item.order is None:
+                errors.append(f"{item.slug}: 'order' é obrigatório em {self.category}")
+            if rules.requires_group and item.group is None:
+                errors.append(f"{item.slug}: 'group' é obrigatório em {self.category}")
+            if item.group is not None and item.group not in group_slugs:
+                errors.append(f"{item.slug}: grupo desconhecido '{item.group}'")
+
+        orders = [f"{item.chapter}:{item.order}" for item in self.items if item.order is not None]
+        if dup := _duplicates(orders):
+            errors.append(f"'order' repetido no mesmo capítulo: {dup}")
+
+        if errors:
+            raise ValueError("; ".join(errors))
+        return self
