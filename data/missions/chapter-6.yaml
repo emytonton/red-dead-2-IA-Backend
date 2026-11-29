@@ -1,0 +1,184 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: thats-murfree-country
+  name_en: That's Murfree Country
+  name_pt: É uma Terra de Murfrees
+  chapter: chapter-6
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/That's_Murfree_Country
+- slug: the-course-of-true-love-iv
+  name_en: The Course of True Love IV
+  name_pt: A Rota do Verdadeiro Amor - Parte IV
+  chapter: chapter-6
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_IV
+- slug: money-lending-and-other-sins-vi
+  name_en: Money Lending and Other Sins VI
+  name_pt: Agiotagem e Outros Pecados - Parte VI
+  chapter: chapter-6
+  order: 3
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_VI_%26_VII
+- slug: money-lending-and-other-sins-vii
+  name_en: Money Lending and Other Sins VII
+  name_pt: Agiotagem e Outros Pecados - Parte VII
+  chapter: chapter-6
+  order: 4
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_VI_%26_VII
+- slug: visiting-hours
+  name_en: Visiting Hours
+  name_pt: Horários de Visita
+  chapter: chapter-6
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/Visiting_Hours
+- slug: the-course-of-true-love-v
+  name_en: The Course of True Love V
+  name_pt: A Rota do Verdadeiro Amor - Parte V
+  chapter: chapter-6
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_V
+- slug: just-a-social-call
+  name_en: Just a Social Call
+  name_pt: Apenas uma Visitinha
+  chapter: chapter-6
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/Just_a_Social_Call
+- slug: the-delights-of-van-horn
+  name_en: The Delights of Van Horn
+  name_pt: As Belezas de Van Horn
+  chapter: chapter-6
+  order: 8
+  source_url: https://reddead.fandom.com/wiki/The_Delights_of_Van_Horn
+- slug: a-rage-unleashed
+  name_en: A Rage Unleashed
+  name_pt: A Fúria Desenfreada
+  chapter: chapter-6
+  order: 9
+  source_url: https://reddead.fandom.com/wiki/A_Rage_Unleashed
+- slug: mrs-sadie-adler-widow-i
+  name_en: Mrs. Sadie Adler, Widow I
+  name_pt: Sra. Sadie Adler, Viúva - Parte I
+  chapter: chapter-6
+  order: 10
+  source_url: https://reddead.fandom.com/wiki/Mrs._Sadie_Adler,_Widow_I
+- slug: mrs-sadie-adler-widow-ii
+  name_en: Mrs. Sadie Adler, Widow II
+  name_pt: Sra. Sadie Adler, Viúva - Parte II
+  chapter: chapter-6
+  order: 11
+  source_url: https://reddead.fandom.com/wiki/Mrs._Sadie_Adler,_Widow_II
+- slug: the-bridge-to-nowhere
+  name_en: The Bridge to Nowhere
+  name_pt: Ponte para Lugar Nenhum
+  chapter: chapter-6
+  order: 12
+  source_url: https://reddead.fandom.com/wiki/The_Bridge_to_Nowhere
+- slug: my-last-boy
+  name_en: My Last Boy
+  name_pt: Meu Último Filho
+  chapter: chapter-6
+  order: 13
+  source_url: https://reddead.fandom.com/wiki/My_Last_Boy
+- slug: our-best-selves
+  name_en: Our Best Selves
+  name_pt: O Melhor de Nós
+  chapter: chapter-6
+  order: 14
+  source_url: https://reddead.fandom.com/wiki/Our_Best_Selves
+- slug: red-dead-redemption
+  name_en: Red Dead Redemption
+  name_pt: Sangue, Morte e Redenção
+  chapter: chapter-6
+  order: 15
+  source_url: https://reddead.fandom.com/wiki/Red_Dead_Redemption_(mission)
+- slug: goodbye-dear-friend
+  name_en: Goodbye, Dear Friend
+  name_pt: Adeus, Caro Amigo
+  chapter: chapter-6
+  order: 16
+  source_url: https://reddead.fandom.com/wiki/Goodbye,_Dear_Friend
+- slug: archeology-for-beginners
+  name_en: Archeology for Beginners
+  name_pt: Arqueologia para Iniciantes
+  chapter: chapter-6
+  order: 17
+  source_url: https://reddead.fandom.com/wiki/Archeology_for_Beginners
+- slug: the-fine-art-of-conversation
+  name_en: The Fine Art of Conversation
+  name_pt: A Arte da Conversa
+  chapter: chapter-6
+  order: 18
+  source_url: https://reddead.fandom.com/wiki/The_Fine_Art_of_Conversation
+- slug: favored-sons
+  name_en: Favored Sons
+  name_pt: Filhos Preferidos
+  chapter: chapter-6
+  order: 19
+  source_url: https://reddead.fandom.com/wiki/Favored_Sons
+- slug: the-kings-son
+  name_en: The King's Son
+  name_pt: O Filho do Rei
+  chapter: chapter-6
+  order: 20
+  source_url: https://reddead.fandom.com/wiki/The_King's_Son
+- slug: honor-amongst-thieves
+  name_en: Honor, Amongst Thieves
+  name_pt: Honra Entre Ladrões
+  chapter: chapter-6
+  order: 21
+  source_url: https://reddead.fandom.com/wiki/Honor,_Amongst_Thieves
+- slug: a-fork-in-the-road
+  name_en: A Fork in the Road
+  name_pt: Na Encruzilhada
+  chapter: chapter-6
+  order: 22
+  source_url: https://reddead.fandom.com/wiki/A_Fork_in_the_Road
+- slug: icarus-and-friends
+  name_en: Icarus and Friends
+  name_pt: Ícaro e Amigos
+  chapter: chapter-6
+  order: 23
+  source_url: https://reddead.fandom.com/wiki/Icarus_and_Friends
+- slug: do-not-seek-absolution-i
+  name_en: Do Not Seek Absolution I
+  name_pt: Não Busque Absolvição - Parte I
+  chapter: chapter-6
+  order: 24
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Do_Not_Seek_Absolution_I
+- slug: of-men-and-angels-i
+  name_en: Of Men and Angels I
+  name_pt: Sobre Homens e Anjos - Parte I
+  chapter: chapter-6
+  order: 25
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Of_Men_and_Angels
+- slug: of-men-and-angels-ii
+  name_en: Of Men and Angels II
+  name_pt: Sobre Homens e Anjos - Parte II
+  chapter: chapter-6
+  order: 26
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Of_Men_and_Angels
+- slug: do-not-seek-absolution-ii
+  name_en: Do Not Seek Absolution II
+  name_pt: Não Busque Absolvição - Parte II
+  chapter: chapter-6
+  order: 27
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Do_Not_Seek_Absolution_II
