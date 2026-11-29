@@ -1,0 +1,164 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: who-is-not-without-sin
+  name_en: Who is Not Without Sin
+  name_pt: Aquele que Nunca Pecou
+  chapter: chapter-2
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/Who_is_Not_Without_Sin
+- slug: a-strange-kindness
+  name_en: A Strange Kindness
+  name_pt: Uma Estranha Gentileza
+  chapter: chapter-2
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/A_Strange_Kindness
+- slug: exit-pursued-by-a-bruised-ego
+  name_en: Exit Pursued by a Bruised Ego
+  name_pt: Procurado por um Ego Ferido
+  chapter: chapter-2
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Exit_Pursued_by_a_Bruised_Ego
+- slug: the-spines-of-america
+  name_en: The Spines of America
+  name_pt: O Sustento da América
+  chapter: chapter-2
+  order: 4
+  source_url: https://reddead.fandom.com/wiki/The_Spines_of_America
+- slug: the-sheep-and-the-goats
+  name_en: The Sheep and the Goats
+  name_pt: As Ovelhas e as Cabras
+  chapter: chapter-2
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/The_Sheep_and_the_Goats
+- slug: polite-society-valentine-style
+  name_en: Polite Society, Valentine Style
+  name_pt: Alta Sociedade, no Estilo de Valentine
+  chapter: chapter-2
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/Polite_Society,_Valentine_Style
+- slug: good-honest-snake-oil
+  name_en: Good, Honest, Snake Oil
+  name_pt: O Bom e Honesto Óleo de Cobra
+  chapter: chapter-2
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/Good,_Honest,_Snake_Oil
+- slug: pouring-forth-oil-i
+  name_en: Pouring Forth Oil I
+  name_pt: A Todo Vapor - Parte I
+  chapter: chapter-2
+  order: 8
+  source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_I
+- slug: pouring-forth-oil-ii
+  name_en: Pouring Forth Oil II
+  name_pt: A Todo Vapor - Parte II
+  chapter: chapter-2
+  order: 9
+  tags:
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_II
+- slug: pouring-forth-oil-iii
+  name_en: Pouring Forth Oil III
+  name_pt: A Todo Vapor - Parte III
+  chapter: chapter-2
+  order: 10
+  source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_III
+- slug: pouring-forth-oil-iv
+  name_en: Pouring Forth Oil IV
+  name_pt: A Todo Vapor - Parte IV
+  chapter: chapter-2
+  order: 11
+  source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_IV
+- slug: a-fisher-of-men
+  name_en: A Fisher of Men
+  name_pt: Aprendendo a Pescar
+  chapter: chapter-2
+  order: 12
+  source_url: https://reddead.fandom.com/wiki/A_Fisher_of_Men
+- slug: americans-at-rest
+  name_en: Americans at Rest
+  name_pt: O Descanso Americano
+  chapter: chapter-2
+  order: 13
+  source_url: https://reddead.fandom.com/wiki/Americans_at_Rest
+- slug: the-first-shall-be-last
+  name_en: The First Shall Be Last
+  name_pt: Os Primeiros Serão os Últimos
+  chapter: chapter-2
+  order: 14
+  source_url: https://reddead.fandom.com/wiki/The_First_Shall_Be_Last
+- slug: paying-a-social-call
+  name_en: Paying a Social Call
+  name_pt: Fazendo uma Visitinha
+  chapter: chapter-2
+  order: 15
+  source_url: https://reddead.fandom.com/wiki/Paying_a_Social_Call
+- slug: money-lending-and-other-sins-i
+  name_en: Money Lending and Other Sins I
+  name_pt: Agiotagem e Outros Pecados - Parte I
+  chapter: chapter-2
+  order: 16
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_I_%26_II
+- slug: money-lending-and-other-sins-ii
+  name_en: Money Lending and Other Sins II
+  name_pt: Agiotagem e Outros Pecados - Parte II
+  chapter: chapter-2
+  order: 17
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_I_%26_II
+- slug: we-loved-once-and-true-i
+  name_en: We Loved Once and True I
+  name_pt: Amamos de Verdade uma Vez - Parte I
+  chapter: chapter-2
+  order: 18
+  source_url: https://reddead.fandom.com/wiki/We_Loved_Once_and_True_I_%26_II
+- slug: we-loved-once-and-true-ii
+  name_en: We Loved Once and True II
+  name_pt: Amamos de Verdade uma Vez - Parte II
+  chapter: chapter-2
+  order: 19
+  source_url: https://reddead.fandom.com/wiki/We_Loved_Once_and_True_I_%26_II
+- slug: we-loved-once-and-true-iii
+  name_en: We Loved Once and True III
+  name_pt: Amamos de Verdade uma Vez - Parte III
+  chapter: chapter-2
+  order: 20
+  tags:
+  - optional
+  source_url: https://reddead.fandom.com/wiki/We_Loved_Once_and_True_III
+- slug: money-lending-and-other-sins-iii
+  name_en: Money Lending and Other Sins III
+  name_pt: Agiotagem e Outros Pecados - Parte III
+  chapter: chapter-2
+  order: 21
+  tags:
+  - honor
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_III
+- slug: a-quiet-time
+  name_en: A Quiet Time
+  name_pt: Tempo de Calmaria
+  chapter: chapter-2
+  order: 22
+  source_url: https://reddead.fandom.com/wiki/A_Quiet_Time
+- slug: blessed-are-the-meek
+  name_en: Blessed are the Meek?
+  name_pt: Bem-Aventurados os Mansos?
+  chapter: chapter-2
+  order: 23
+  source_url: https://reddead.fandom.com/wiki/Blessed_are_the_Meek%3F
+- slug: an-american-pastoral-scene
+  name_en: An American Pastoral Scene
+  name_pt: Uma Paisagem Bucólica Americana
+  chapter: chapter-2
+  order: 24
+  source_url: https://reddead.fandom.com/wiki/An_American_Pastoral_Scene
