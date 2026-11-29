@@ -1,0 +1,274 @@
+# Pontos de interesse (50), por estado. Para os 100% basta encontrar 1.
+# Fonte: Red Dead Wiki, "Point of Interest", CC BY-SA 3.0. Sem nomes PT-BR na wiki.
+
+category: point_of_interest
+source:
+  url: https://reddead.fandom.com/wiki/Point_of_Interest
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: lemoyne
+  name_en: Lemoyne
+  name_pt: Lemoyne
+- slug: new-hanover
+  name_en: New Hanover
+  name_pt: New Hanover
+- slug: ambarino
+  name_en: Ambarino
+  name_pt: Ambarino
+- slug: west-elizabeth
+  name_en: West Elizabeth
+  name_pt: West Elizabeth
+- slug: new-austin
+  name_en: New Austin
+  name_pt: New Austin
+items:
+- slug: abandoned-church
+  name_en: Abandoned Church
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Abandoned_Church
+- slug: bolger-glade
+  name_en: Bolger Glade
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Bolger_Glade
+- slug: braithwaites-secret
+  name_en: Braithwaites' Secret
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Gertrude_Braithwaite
+- slug: grays-secret
+  name_en: Gray's Secret
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Gray's_Secret
+- slug: painting-in-cabin
+  name_en: Painting in Cabin
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Bayall_Edge
+- slug: phonograph
+  name_en: Phonograph
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Phonograph
+- slug: pleasance
+  name_en: Pleasance
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Pleasance
+- slug: tiny-church
+  name_en: Tiny Church
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Tiny_Church
+- slug: withered-arm
+  name_en: Withered Arm
+  group: lemoyne
+  region: Lemoyne
+  source_url: https://reddead.fandom.com/wiki/Withered_Arm
+- slug: abandoned-trading-post
+  name_en: Abandoned Trading Post
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Brandywine_Drop_Station
+- slug: brush-fire
+  name_en: Brush Fire
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Brush_Fire
+- slug: fossilized-man
+  name_en: Fossilized Man
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Fossilized_Man
+- slug: manmade-mutant
+  name_en: Manmade Mutant
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Manmade_Mutant
+- slug: meteor-house
+  name_en: Meteor House
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Meteor_House
+- slug: meteorite
+  name_en: Meteorite
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Meteorite
+- slug: oil-derrick
+  name_en: Oil Derrick
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Oil_Derrick
+- slug: old-tomb
+  name_en: Old Tomb
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Old_Tomb
+- slug: old-world-scripts
+  name_en: Old World Scripts
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Old_World_Scripts
+- slug: register-rock
+  name_en: Register Rock
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Register_Rock
+- slug: serpent-mound
+  name_en: Serpent Mound
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Serpent_Mound
+- slug: trading-post
+  name_en: Trading Post
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Trading_Post
+- slug: trail-trees-i
+  name_en: Trail Trees (I)
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Trail_Trees_(I)
+- slug: trail-trees-ii
+  name_en: Trail Trees (II)
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Trail_Trees_(II)
+- slug: trail-trees-iii
+  name_en: Trail Trees (III)
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Trail_Trees_(III)
+- slug: trail-trees-iv
+  name_en: Trail Trees (IV)
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Trail_Trees_(IV)
+- slug: warped-tree
+  name_en: Warped Tree
+  group: new-hanover
+  region: New Hanover
+  source_url: https://reddead.fandom.com/wiki/Warped_Tree
+- slug: barrel-rider
+  name_en: Barrel Rider
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Barrel_Rider
+- slug: defaced-grave
+  name_en: Defaced Grave
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Defaced_Grave
+- slug: face-in-cliff
+  name_en: Face in Cliff
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Face_in_Cliff
+- slug: frozen-settler
+  name_en: Frozen Settler
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Frozen_Settler
+- slug: mammoth
+  name_en: Mammoth
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Mammoth
+- slug: meditating-monk
+  name_en: Meditating Monk
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Meditating_Monk
+- slug: mysterious-hill-home
+  name_en: Mysterious Hill Home
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Mysterious_Hill_Home
+- slug: strange-statues
+  name_en: Strange Statues
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Strange_Statues
+- slug: strange-statues-cave-painting
+  name_en: Strange Statues (Cave Painting)
+  group: ambarino
+  region: Ambarino
+  source_url: https://reddead.fandom.com/wiki/Strange_Statues_(Cave_Painting)
+- slug: circus-wagons
+  name_en: Circus Wagons
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Circus_Wagons
+- slug: faces-in-trees
+  name_en: Faces in Trees
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Faces_in_Trees
+- slug: flying-machine-west-elizabeth
+  name_en: Flying Machine (West Elizabeth)
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Flying_Machine_(West_Elizabeth)
+- slug: giant-remains
+  name_en: Giant Remains
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Giant_Remains
+- slug: hermit-woman
+  name_en: Hermit Woman
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Hermit_Woman
+- slug: hidden-tunnel
+  name_en: Hidden Tunnel
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Hidden_Tunnel
+- slug: native-burial
+  name_en: Native Burial
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Native_Burial
+- slug: obelisk
+  name_en: Obelisk
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Obelisk
+- slug: pagan-ritual
+  name_en: Pagan Ritual
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Pagan_Ritual
+- slug: whale-bones
+  name_en: Whale Bones
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Whale_Bones
+- slug: wickiup
+  name_en: Wickiup
+  group: west-elizabeth
+  region: West Elizabeth
+  source_url: https://reddead.fandom.com/wiki/Wickiup
+- slug: crashed-airship
+  name_en: Crashed Airship
+  group: new-austin
+  region: New Austin
+  source_url: https://reddead.fandom.com/wiki/Crashed_Airship
+- slug: donkey-lady
+  name_en: Donkey Lady
+  group: new-austin
+  region: New Austin
+  source_url: https://reddead.fandom.com/wiki/Donkey_Lady
+- slug: jesuit-missionary
+  name_en: Jesuit Missionary
+  group: new-austin
+  region: New Austin
+  source_url: https://reddead.fandom.com/wiki/Jesuit_Missionary
+- slug: sperm-whale-bones
+  name_en: Sperm Whale Bones
+  group: new-austin
+  region: New Austin
+  source_url: https://reddead.fandom.com/wiki/Sperm_Whale_Bones
