@@ -1,0 +1,1101 @@
+# Animais do Compêndio de Red Dead Redemption 2 (lendários contam como variedade própria).
+# Cavalos e peixes ficam em categorias próprias.
+# ATENÇÃO: o texto da página fala em 178 variedades, mas a tabela da mesma página lista 180.
+# Mantidas as 180 até confirmar no jogo quais duas não entram no compêndio.
+# Fonte: Red Dead Wiki (Fandom), "Animals/Redemption 2 species" e "Animais/Espécies em Redemption 2"
+# (PT-BR), licença CC BY-SA 3.0.
+
+category: animal
+source:
+  url: https://reddead.fandom.com/wiki/Animals/Redemption_2_species
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: alligator
+  name_en: Alligator
+  name_pt: Jacaré
+  source_url: https://reddead.fandom.com/wiki/Alligator
+- slug: armadillo
+  name_en: Armadillo
+  name_pt: Tatu
+  source_url: https://reddead.fandom.com/wiki/Armadillo_(RDR_2)
+- slug: badger
+  name_en: Badger
+  name_pt: Texugo
+  source_url: https://reddead.fandom.com/wiki/Badger
+- slug: bat
+  name_en: Bat
+  name_pt: Morcego
+  source_url: https://reddead.fandom.com/wiki/Bat_(RDR_2)
+- slug: beaver
+  name_en: Beaver
+  name_pt: Castor
+  source_url: https://reddead.fandom.com/wiki/Beaver_(RDR_2)
+- slug: bison
+  name_en: Bison
+  name_pt: Bisão
+  source_url: https://reddead.fandom.com/wiki/Bison
+- slug: black-bear
+  name_en: Black Bear
+  name_pt: Urso-Negro
+  source_url: https://reddead.fandom.com/wiki/Black_Bear
+- slug: blue-jay
+  name_en: Blue Jay
+  name_pt: Gaio-Azul
+  source_url: https://reddead.fandom.com/wiki/Blue_Jay
+- slug: boar
+  name_en: Boar
+  name_pt: Javali
+  source_url: https://reddead.fandom.com/wiki/Boar_(RDR_2)
+- slug: booby
+  name_en: Booby
+  name_pt: Atobá
+  source_url: https://reddead.fandom.com/wiki/Booby
+- slug: buck
+  name_en: Buck
+  name_pt: Cariacu
+  source_url: https://reddead.fandom.com/wiki/Buck_(RDR_2)
+- slug: bull
+  name_en: Bull
+  name_pt: Touro
+  source_url: https://reddead.fandom.com/wiki/Bull_(RDR_2)
+- slug: bullfrog
+  name_en: Bullfrog
+  name_pt: Sapo-Boi
+  source_url: https://reddead.fandom.com/wiki/Bullfrog
+- slug: cat
+  name_en: Cat
+  name_pt: Gato
+  source_url: https://reddead.fandom.com/wiki/Cat_(RDR_2)
+- slug: cardinal
+  name_en: Cardinal
+  name_pt: Cardinal
+  source_url: https://reddead.fandom.com/wiki/Cardinal
+- slug: chicken
+  name_en: Chicken
+  name_pt: Galinha
+  source_url: https://reddead.fandom.com/wiki/Chicken_(RDR_2)
+- slug: chipmunk
+  name_en: Chipmunk
+  name_pt: Tâmia
+  source_url: https://reddead.fandom.com/wiki/Chipmunk
+- slug: condor
+  name_en: Condor
+  name_pt: Condor
+  source_url: https://reddead.fandom.com/wiki/Condor
+- slug: cormorant
+  name_en: Cormorant
+  name_pt: Cormorão
+  source_url: https://reddead.fandom.com/wiki/Cormorant
+- slug: cougar
+  name_en: Cougar
+  name_pt: Suçuarana
+  source_url: https://reddead.fandom.com/wiki/Cougar_(RDR_2)
+- slug: cow
+  name_en: Cow
+  name_pt: Vaca
+  source_url: https://reddead.fandom.com/wiki/Cow_(RDR_2)
+- slug: coyote
+  name_en: Coyote
+  name_pt: Coiote
+  source_url: https://reddead.fandom.com/wiki/Coyote_(RDR_2)
+- slug: crustaceans
+  name_en: Crustaceans
+  name_pt: Caranguejo
+  source_url: https://reddead.fandom.com/wiki/Crab
+- slug: crane
+  name_en: Crane
+  name_pt: Grou
+  source_url: https://reddead.fandom.com/wiki/Crane
+- slug: crow
+  name_en: Crow
+  name_pt: Corvo
+  source_url: https://reddead.fandom.com/wiki/Crow_(RDR_2)
+- slug: deer
+  name_en: Deer
+  name_pt: Veado
+  source_url: https://reddead.fandom.com/wiki/Deer_(RDR_2)
+- slug: dog
+  name_en: Dog
+  name_pt: Cachorro
+  source_url: https://reddead.fandom.com/wiki/Dog_(RDR_2)
+- slug: equine
+  name_en: Equine
+  name_pt: Burro
+- slug: duck
+  name_en: Duck
+  name_pt: Pato
+  source_url: https://reddead.fandom.com/wiki/Duck_(RDR_2)
+- slug: eagle
+  name_en: Eagle
+  name_pt: Águia
+  source_url: https://reddead.fandom.com/wiki/Eagle_(RDR_2)
+- slug: egret
+  name_en: Egret
+  name_pt: Garça
+  source_url: https://reddead.fandom.com/wiki/Egret
+- slug: elk
+  name_en: Elk
+  name_pt: Uapiti
+  source_url: https://reddead.fandom.com/wiki/Elk_(RDR_2)
+- slug: fox
+  name_en: Fox
+  name_pt: Raposa
+  source_url: https://reddead.fandom.com/wiki/Fox_(RDR_2)
+- slug: gila-monster
+  name_en: Gila Monster
+  name_pt: Monstro-de-Gila
+  source_url: https://reddead.fandom.com/wiki/Gila_Monster
+- slug: goat
+  name_en: Goat
+  name_pt: Cabra
+  source_url: https://reddead.fandom.com/wiki/Goat_(RDR_2)
+- slug: goose
+  name_en: Goose
+  name_pt: Ganso
+  source_url: https://reddead.fandom.com/wiki/Goose
+- slug: grizzly
+  name_en: Grizzly
+  name_pt: Urso-Cinzento
+  source_url: https://reddead.fandom.com/wiki/Grizzly_(RDR_2)
+- slug: gull
+  name_en: Gull
+  name_pt: Gaivota
+  source_url: https://reddead.fandom.com/wiki/Gull
+- slug: hawk
+  name_en: Hawk
+  name_pt: Gavião
+  source_url: https://reddead.fandom.com/wiki/Hawk_(RDR_2)
+- slug: heron
+  name_en: Heron
+  name_pt: Garça
+  source_url: https://reddead.fandom.com/wiki/Heron
+- slug: iguana
+  name_en: Iguana
+  name_pt: Iguana
+  source_url: https://reddead.fandom.com/wiki/Iguana
+- slug: lion
+  name_en: Lion
+  name_pt: Leão
+  source_url: https://reddead.fandom.com/wiki/Lion
+- slug: loon
+  name_en: Loon
+  name_pt: Mobelha
+  source_url: https://reddead.fandom.com/wiki/Loon
+- slug: moose
+  name_en: Moose
+  name_pt: Alce
+  source_url: https://reddead.fandom.com/wiki/Moose
+- slug: muskrat
+  name_en: Muskrat
+  name_pt: Rato-Almiscarado
+  source_url: https://reddead.fandom.com/wiki/Muskrat
+- slug: opossum
+  name_en: Opossum
+  name_pt: Gambá
+  source_url: https://reddead.fandom.com/wiki/Opossum
+- slug: oriole
+  name_en: Oriole
+  name_pt: Corrupião
+  source_url: https://reddead.fandom.com/wiki/Oriole
+- slug: owl
+  name_en: Owl
+  name_pt: Coruja
+  source_url: https://reddead.fandom.com/wiki/Owl_(RDR_2)
+- slug: oxen
+  name_en: Oxen
+  name_pt: Boi
+  source_url: https://reddead.fandom.com/wiki/Oxen
+- slug: panther
+  name_en: Panther
+  name_pt: Pantera
+  source_url: https://reddead.fandom.com/wiki/Panther
+- slug: parakeet
+  name_en: Parakeet
+  name_pt: Periquito
+  source_url: https://reddead.fandom.com/wiki/Parakeet
+- slug: parrot
+  name_en: Parrot
+  name_pt: Arara
+  source_url: https://reddead.fandom.com/wiki/Parrot
+- slug: peccary
+  name_en: Peccary
+  name_pt: Caititu
+  source_url: https://reddead.fandom.com/wiki/Peccary
+- slug: pelican
+  name_en: Pelican
+  name_pt: Pelicano
+  source_url: https://reddead.fandom.com/wiki/Pelican
+- slug: pheasant
+  name_en: Pheasant
+  name_pt: Faisão
+  source_url: https://reddead.fandom.com/wiki/Pheasant
+- slug: pig
+  name_en: Pig
+  name_pt: Porco
+  source_url: https://reddead.fandom.com/wiki/Pig_(RDR_2)
+- slug: pigeon
+  name_en: Pigeon
+  name_pt: Pomba
+  source_url: https://reddead.fandom.com/wiki/Pigeon
+- slug: pronghorn
+  name_en: Pronghorn
+  name_pt: Antilocapra
+  source_url: https://reddead.fandom.com/wiki/Pronghorn
+- slug: quail
+  name_en: Quail
+  name_pt: Codorna
+  source_url: https://reddead.fandom.com/wiki/Quail
+- slug: rabbit
+  name_en: Rabbit
+  name_pt: Coelho
+  source_url: https://reddead.fandom.com/wiki/Rabbit
+- slug: raccoon
+  name_en: Raccoon
+  name_pt: Guaxinim
+  source_url: https://reddead.fandom.com/wiki/Raccoon_(RDR_2)
+- slug: ram
+  name_en: Ram
+  name_pt: Carneiro-Selvagem
+  source_url: https://reddead.fandom.com/wiki/Ram
+- slug: rat
+  name_en: Rat
+  name_pt: Rato
+  source_url: https://reddead.fandom.com/wiki/Rat
+- slug: raven
+  name_en: Raven
+  name_pt: Gralha
+  source_url: https://reddead.fandom.com/wiki/Raven
+- slug: robin
+  name_en: Robin
+  name_pt: Tordo
+  source_url: https://reddead.fandom.com/wiki/Robin
+- slug: rooster
+  name_en: Rooster
+  name_pt: Galo
+  source_url: https://reddead.fandom.com/wiki/Rooster
+- slug: sheep
+  name_en: Sheep
+  name_pt: Ovelha
+  source_url: https://reddead.fandom.com/wiki/Sheep_(RDR_2)
+- slug: skunk
+  name_en: Skunk
+  name_pt: Gambá
+  source_url: https://reddead.fandom.com/wiki/Skunk_(RDR_2)
+- slug: snake
+  name_en: Snake
+  name_pt: Cobra
+  source_url: https://reddead.fandom.com/wiki/Snake_(RDR_2)
+- slug: songbird
+  name_en: Songbird
+  name_pt: Ave-Canora
+  source_url: https://reddead.fandom.com/wiki/Songbird_(RDR_2)
+- slug: sparrow
+  name_en: Sparrow
+  name_pt: Pardal
+  source_url: https://reddead.fandom.com/wiki/Sparrow
+- slug: spoonbill
+  name_en: Spoonbill
+  name_pt: Colhereiro
+  source_url: https://reddead.fandom.com/wiki/Spoonbill
+- slug: squirrel
+  name_en: Squirrel
+  name_pt: Esquilo
+  source_url: https://reddead.fandom.com/wiki/Squirrel
+- slug: toad
+  name_en: Toad
+  name_pt: Sapo
+  source_url: https://reddead.fandom.com/wiki/Toad
+- slug: turkey
+  name_en: Turkey
+  name_pt: Peru
+  source_url: https://reddead.fandom.com/wiki/Turkey
+- slug: turtle
+  name_en: Turtle
+  name_pt: Tartaruga
+  source_url: https://reddead.fandom.com/wiki/Turtle
+- slug: vulture
+  name_en: Vulture
+  name_pt: Abutre
+  source_url: https://reddead.fandom.com/wiki/Vulture_(RDR_II)
+- slug: waxwing
+  name_en: Waxwing
+  name_pt: Picoteiro
+  source_url: https://reddead.fandom.com/wiki/Waxwing
+- slug: wolf
+  name_en: Wolf
+  name_pt: Lobo
+  source_url: https://reddead.fandom.com/wiki/Wolf_(RDR_2)
+- slug: woodpecker
+  name_en: Woodpecker
+  name_pt: Pica-Pau
+  source_url: https://reddead.fandom.com/wiki/Woodpecker
+items:
+- slug: american-alligator
+  name_en: American Alligator
+  name_pt: Jacaré-Americano
+  group: alligator
+- slug: american-alligator-small
+  name_en: American Alligator (small)
+  name_pt: Jacaré-Americano (Pequeno)
+  group: alligator
+- slug: legendary-bullgator
+  name_en: Legendary Bullgator
+  name_pt: Jacaré Gigante Lendário
+  group: alligator
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Bullgator
+- slug: nine-banded-armadillo
+  name_en: Nine-banded Armadillo
+  name_pt: Tatuetê
+  group: armadillo
+- slug: american-badger
+  name_en: American Badger
+  name_pt: Texugo-Americano
+  group: badger
+- slug: little-brown-bat
+  name_en: Little Brown Bat
+  name_pt: Morcego-Marrom-Pequeno
+  group: bat
+- slug: north-american-beaver
+  name_en: North American Beaver
+  name_pt: Castor-Americano
+  group: beaver
+- slug: legendary-beaver
+  name_en: Legendary Beaver
+  name_pt: Castor Lendário
+  group: beaver
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Beaver
+- slug: american-bison
+  name_en: American Bison
+  name_pt: Bisão-Americano
+  group: bison
+- slug: legendary-tatanka-bison
+  name_en: Legendary Tatanka Bison
+  name_pt: Bisão Lendário Tatanka
+  group: bison
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Tatanka_Bison
+- slug: legendary-white-bison
+  name_en: Legendary White Bison
+  name_pt: Bisão Branco Lendário
+  group: bison
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_White_Bison
+- slug: american-black-bear
+  name_en: American Black Bear
+  name_pt: Urso-Negro-Americano
+  group: black-bear
+- slug: blue-jay
+  name_en: Blue Jay
+  name_pt: Gaio-Azul
+  group: blue-jay
+- slug: wild-boar
+  name_en: Wild Boar
+  name_pt: Javali
+  group: boar
+- slug: legendary-boar
+  name_en: Legendary Boar
+  name_pt: Javali Lendário
+  group: boar
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Boar
+- slug: red-footed-booby
+  name_en: Red-footed Booby
+  name_pt: Atobá-de-Patas-Vermelhas
+  group: booby
+- slug: white-tailed-buck
+  name_en: White-tailed Buck
+  name_pt: Cariacu
+  group: buck
+- slug: legendary-buck
+  name_en: Legendary Buck
+  name_pt: Cervo Lendário
+  group: buck
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Buck
+- slug: angus-bull
+  name_en: Angus Bull
+  name_pt: Touro Angus
+  group: bull
+- slug: devon-bull
+  name_en: Devon Bull
+  name_pt: Touro Devon
+  group: bull
+- slug: hereford-bull
+  name_en: Hereford Bull
+  name_pt: Touro Hereford
+  group: bull
+- slug: american-bullfrog
+  name_en: American Bullfrog
+  name_pt: Sapo-Boi-Americano
+  group: bullfrog
+- slug: american-domestic-cat
+  name_en: American Domestic Cat
+  name_pt: Gato Doméstico Americano
+  group: cat
+- slug: northern-cardinal
+  name_en: Northern Cardinal
+  name_pt: Cardinal-do-Norte
+  group: cardinal
+- slug: dominique-chicken
+  name_en: Dominique Chicken
+  name_pt: Galinha-Dominicana
+  group: chicken
+- slug: greater-prairie-chicken
+  name_en: Greater Prairie Chicken
+  name_pt: Tetraz-das-Pradarias
+  group: chicken
+- slug: java-chicken
+  name_en: Java Chicken
+  name_pt: Java-Negra
+  group: chicken
+- slug: leghorn-chicken
+  name_en: Leghorn Chicken
+  name_pt: Galinha-Legorne
+  group: chicken
+- slug: western-chipmunk
+  name_en: Western Chipmunk
+  name_pt: Tâmia-Ocidental
+  group: chipmunk
+- slug: california-condor
+  name_en: California Condor
+  name_pt: Condor-da-Califórnia
+  group: condor
+- slug: double-crested-cormorant
+  name_en: Double-crested Cormorant
+  name_pt: Cormorão-de-Orelhas
+  group: cormorant
+- slug: neotropic-cormorant
+  name_en: Neotropic Cormorant
+  name_pt: Cormorão-Biguá
+  group: cormorant
+- slug: cougar
+  name_en: Cougar
+  name_pt: Suçuarana
+  group: cougar
+- slug: legendary-cougar
+  name_en: Legendary Cougar
+  name_pt: Suçuarana Lendária
+  group: cougar
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Cougar
+- slug: florida-cracker-cow
+  name_en: Florida Cracker Cow
+  name_pt: Vaca Florida Cracker
+  group: cow
+- slug: california-valley-coyote
+  name_en: California Valley Coyote
+  name_pt: Coiote-do-Vale-da-Califórnia
+  group: coyote
+- slug: legendary-coyote
+  name_en: Legendary Coyote
+  name_pt: Coiote Lendário
+  group: coyote
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Coyote
+- slug: cuban-land-crab
+  name_en: Cuban Land Crab
+  name_pt: Caranguejo-Cubano
+  group: crustaceans
+- slug: red-swamp-crayfish
+  name_en: Red Swamp Crayfish
+  name_pt: Lagostim-Vermelho
+  group: crustaceans
+- slug: sandhill-crane
+  name_en: Sandhill Crane
+  name_pt: Grou-Canadense
+  group: crane
+- slug: whooping-crane
+  name_en: Whooping Crane
+  name_pt: Grou-Americano
+  group: crane
+- slug: american-crow
+  name_en: American Crow
+  name_pt: Corvo-Americano
+  group: crow
+- slug: white-tailed-deer
+  name_en: White-tailed Deer
+  name_pt: Veado-de-Cauda-Branca
+  group: deer
+- slug: american-foxhound
+  name_en: American Foxhound
+  name_pt: Foxhound Americano
+  group: dog
+- slug: australian-shepard
+  name_en: Australian Shepard
+  name_pt: Pastor-Australiano
+  group: dog
+- slug: bloodhound
+  name_en: Bloodhound
+  name_pt: Bloodhound
+  group: dog
+- slug: bluetick-coonhound
+  name_en: Bluetick Coonhound
+  name_pt: Bluetick Coonhound
+  group: dog
+- slug: border-collie
+  name_en: Border Collie
+  name_pt: Border Collie
+  group: dog
+- slug: catahoula-cur
+  name_en: Catahoula Cur
+  name_pt: Cão Leopardo de Catahoula
+  group: dog
+- slug: chesapeake-bay-retriever
+  name_en: Chesapeake Bay Retriever
+  name_pt: Chesapeake Bay Retriever
+  group: dog
+- slug: labrador-retriever
+  name_en: Labrador Retriever
+  name_pt: Labrador Retriever
+  group: dog
+- slug: mutt
+  name_en: Mutt
+  name_pt: Vira-Lata
+  group: dog
+- slug: poodle
+  name_en: Poodle
+  name_pt: Poodle
+  group: dog
+- slug: rufus
+  name_en: Rufus
+  name_pt: Rufus
+  group: dog
+  source_url: https://reddead.fandom.com/wiki/Rufus
+- slug: siberian-husky
+  name_en: Siberian Husky
+  name_pt: Husky Siberiano
+  group: dog
+- slug: mule
+  name_en: Mule
+  name_pt: Mula
+  group: equine
+- slug: standard-donkey
+  name_en: Standard Donkey
+  name_pt: Burro Comum
+  group: equine
+- slug: mallard-duck
+  name_en: Mallard Duck
+  name_pt: Pato-Real
+  group: duck
+- slug: pekin-duck
+  name_en: Pekin Duck
+  name_pt: Pato-de-Pequim
+  group: duck
+- slug: bald-eagle
+  name_en: Bald Eagle
+  name_pt: Águia-Careca
+  group: eagle
+- slug: golden-eagle
+  name_en: Golden Eagle
+  name_pt: Águia-Real
+  group: eagle
+- slug: little-egret
+  name_en: Little Egret
+  name_pt: Garcinha-Branca
+  group: egret
+- slug: reddish-egret
+  name_en: Reddish Egret
+  name_pt: Garça-Vermelha
+  group: egret
+- slug: snowy-egret
+  name_en: Snowy Egret
+  name_pt: Garça-Branca-Pequena
+  group: egret
+- slug: rocky-mountain-bull-elk
+  name_en: Rocky Mountain Bull Elk
+  name_pt: Uapiti-das-Montanhas-Rochosa Macho
+  group: elk
+- slug: rocky-mountain-cow-elk
+  name_en: Rocky Mountain Cow Elk
+  name_pt: Uapiti-das-Montanhas-Rochosa Fêmea
+  group: elk
+- slug: legendary-elk
+  name_en: Legendary Elk
+  name_pt: Uapiti Lendário
+  group: elk
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Elk
+- slug: american-gray-fox
+  name_en: American Gray Fox
+  name_pt: Raposa-Cinzenta-Americana
+  group: fox
+- slug: american-red-fox
+  name_en: American Red Fox
+  name_pt: Raposa-Vermelha-Americana
+  group: fox
+- slug: silver-fox
+  name_en: Silver Fox
+  name_pt: Raposa-Prateada
+  group: fox
+- slug: legendary-fox
+  name_en: Legendary Fox
+  name_pt: Raposa Lendária
+  group: fox
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Fox
+- slug: banded-gila-monster
+  name_en: Banded Gila Monster
+  name_pt: Monstro-de-Gila-Listrado
+  group: gila-monster
+- slug: alpine-goat
+  name_en: Alpine Goat
+  name_pt: Cabra-Alpina
+  group: goat
+- slug: canada-goose
+  name_en: Canada Goose
+  name_pt: Ganso-do-Canadá
+  group: goose
+- slug: grizzly-bear
+  name_en: Grizzly Bear
+  name_pt: Urso-Cinzento
+  group: grizzly
+- slug: legendary-bharati-grizzly-bear
+  name_en: Legendary Bharati Grizzly Bear
+  name_pt: Urso-Cinzento Lendário Bharati
+  group: grizzly
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Bharati_Grizzly_Bear
+- slug: herring-gull
+  name_en: Herring Gull
+  name_pt: Gaivota-Prateada
+  group: gull
+- slug: laughing-gull
+  name_en: Laughing Gull
+  name_pt: Gaivota-Alegre
+  group: gull
+- slug: ring-billed-gull
+  name_en: Ring-billed Gull
+  name_pt: Gaivota-de-Delaware
+  group: gull
+- slug: ferruginous-hawk
+  name_en: Ferruginous Hawk
+  name_pt: Gavião-Ferrugem
+  group: hawk
+- slug: red-tailed-hawk
+  name_en: Red-tailed Hawk
+  name_pt: Gavião-de-Cauda-Vermelha
+  group: hawk
+- slug: rough-legged-hawk
+  name_en: Rough-legged Hawk
+  name_pt: Gavião-Patudo
+  group: hawk
+- slug: great-blue-heron
+  name_en: Great Blue Heron
+  name_pt: Garça-Grande-Azul
+  group: heron
+- slug: tricolored-heron
+  name_en: Tricolored Heron
+  name_pt: Garça-Grande-Tricolor
+  group: heron
+- slug: desert-iguana
+  name_en: Desert Iguana
+  name_pt: Iguana-do-Deserto
+  group: iguana
+- slug: green-iguana
+  name_en: Green Iguana
+  name_pt: Iguana-Verde
+  group: iguana
+- slug: masai-lion
+  name_en: Masai Lion
+  name_pt: Leão Masai
+  group: lion
+- slug: common-loon
+  name_en: Common Loon
+  name_pt: Mobelha-Grande
+  group: loon
+- slug: pacific-loon
+  name_en: Pacific Loon
+  name_pt: Mobelha-do-Pacífico
+  group: loon
+- slug: yellow-billed-loon
+  name_en: Yellow-billed Loon
+  name_pt: Mobelha-de-Bico-Amarelo
+  group: loon
+- slug: western-bull-moose
+  name_en: Western Bull Moose
+  name_pt: Alce-Ocidental Macho
+  group: moose
+- slug: western-moose
+  name_en: Western Moose
+  name_pt: Alce-Ocidental
+  group: moose
+- slug: legendary-moose
+  name_en: Legendary Moose
+  name_pt: Alce Lendário
+  group: moose
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Moose
+- slug: american-muskrat
+  name_en: American Muskrat
+  name_pt: Rato-Almiscarado-Americano
+  group: muskrat
+- slug: virginia-opossum
+  name_en: Virginia Opossum
+  name_pt: Gambá-Saruê-da-Virgínia
+  group: opossum
+- slug: baltimore-oriole
+  name_en: Baltimore Oriole
+  name_pt: Corrupião-de-Baltimore
+  group: oriole
+- slug: hooded-oriole
+  name_en: Hooded Oriole
+  name_pt: Corrupião-de-Capuz
+  group: oriole
+- slug: california-horned-owl
+  name_en: California Horned Owl
+  name_pt: Mocho-Orelhudo-Californiano
+  group: owl
+- slug: coastal-horned-owl
+  name_en: Coastal Horned Owl
+  name_pt: Mocho-Orelhudo-Costeiro
+  group: owl
+- slug: great-horned-owl
+  name_en: Great Horned Owl
+  name_pt: Corujão-Orelhudo
+  group: owl
+- slug: angus-ox
+  name_en: Angus Ox
+  name_pt: Boi Angus
+  group: oxen
+- slug: devon-ox
+  name_en: Devon Ox
+  name_pt: Boi Devon
+  group: oxen
+- slug: florida-panther
+  name_en: Florida Panther
+  name_pt: Pantera-da-Flórida
+  group: panther
+- slug: panther
+  name_en: Panther
+  name_pt: Pantera
+  group: panther
+- slug: legendary-giaguaro-panther
+  name_en: Legendary Giaguaro Panther
+  name_pt: Pantera Lendária Giaguaro
+  group: panther
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Giaguaro_Panther
+- slug: carolina-parakeet
+  name_en: Carolina Parakeet
+  name_pt: Periquito-da-Carolina
+  group: parakeet
+- slug: blue-and-yellow-macaw
+  name_en: Blue-and-yellow Macaw
+  name_pt: Arara-Canindé
+  group: parrot
+- slug: great-green-macaw
+  name_en: Great green Macaw
+  name_pt: Arara-Militar-Grande
+  group: parrot
+- slug: scarlet-macaw
+  name_en: Scarlet Macaw
+  name_pt: Araracanga
+  group: parrot
+- slug: collared-peccary
+  name_en: Collared Peccary
+  name_pt: Caititu
+  group: peccary
+- slug: american-white-pelican
+  name_en: American White Pelican
+  name_pt: Pelicano-Branco-Americano
+  group: pelican
+- slug: brown-pelican
+  name_en: Brown Pelican
+  name_pt: Pelicano-Pardo
+  group: pelican
+- slug: chinese-ring-necked-pheasant
+  name_en: Chinese Ring-necked Pheasant
+  name_pt: Faisão-Chinês
+  group: pheasant
+- slug: ring-necked-pheasant
+  name_en: Ring-necked Pheasant
+  name_pt: Faisão-Comum
+  group: pheasant
+- slug: berkshire-pig
+  name_en: Berkshire Pig
+  name_pt: Porco Berkshire
+  group: pig
+- slug: big-china-pig
+  name_en: Big China Pig
+  name_pt: Grande Porco da China
+  group: pig
+- slug: old-spot-pig
+  name_en: Old Spot Pig
+  name_pt: Porco Old Spot
+  group: pig
+- slug: band-tailed-pigeon
+  name_en: Band-tailed Pigeon
+  name_pt: Pomba-de-Coleira-Branca
+  group: pigeon
+- slug: rock-pigeon
+  name_en: Rock Pigeon
+  name_pt: Pombo-das-Rochas
+  group: pigeon
+- slug: american-pronghorn-buck
+  name_en: American Pronghorn Buck
+  name_pt: Antilocapra-Americana Macho
+  group: pronghorn
+- slug: american-pronghorn-doe
+  name_en: American Pronghorn Doe
+  name_pt: Antilocapra-Americana Fêmea
+  group: pronghorn
+- slug: baja-california-pronghorn-buck
+  name_en: Baja California Pronghorn Buck
+  name_pt: Antilocapra-da-Baja-Califórnia Macho
+  group: pronghorn
+- slug: baja-california-pronghorn-doe
+  name_en: Baja California Pronghorn Doe
+  name_pt: Antilocapra-da-Baja-Califórnia Fêmea
+  group: pronghorn
+- slug: sonoran-pronghorn-buck
+  name_en: Sonoran Pronghorn Buck
+  name_pt: Antilocapra-de-Sonora Macho
+  group: pronghorn
+- slug: sonoran-pronghorn-doe
+  name_en: Sonoran Pronghorn Doe
+  name_pt: Antilocapra-de-Sonora Fêmea
+  group: pronghorn
+- slug: legendary-pronghorn
+  name_en: Legendary Pronghorn
+  name_pt: Antilocapra Lendária
+  group: pronghorn
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Pronghorn
+- slug: california-quail
+  name_en: California Quail
+  name_pt: Codorna-da-Califórnia
+  group: quail
+- slug: black-tailed-jackrabbit
+  name_en: Black-tailed Jackrabbit
+  name_pt: Coelho-de-Cauda-Negra
+  group: rabbit
+- slug: american-raccoon
+  name_en: American Raccoon
+  name_pt: Guaxinim-Americano
+  group: raccoon
+- slug: desert-bighorn-ram
+  name_en: Desert Bighorn Ram
+  name_pt: Carneiro-Selvagem-do-Deserto
+  group: ram
+- slug: rocky-mountain-bighorn-ram
+  name_en: Rocky Mountain Bighorn Ram
+  name_pt: Carneiro-Selvagem-da-Montanha
+  group: ram
+- slug: sierra-nevada-bighorn-ram
+  name_en: Sierra Nevada Bighorn Ram
+  name_pt: Carneiro-Selvagem-da-Serra
+  group: ram
+- slug: legendary-bighorn-ram
+  name_en: Legendary Bighorn Ram
+  name_pt: Carneiro-Selvagem Lendário
+  group: ram
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Bighorn_Ram
+- slug: black-rat
+  name_en: Black Rat
+  name_pt: Rato-Preto
+  group: rat
+- slug: brown-rat
+  name_en: Brown Rat
+  name_pt: Rato-Castanho
+  group: rat
+- slug: western-raven
+  name_en: Western Raven
+  name_pt: Gralha-Comum
+  group: raven
+- slug: american-robin
+  name_en: American Robin
+  name_pt: Tordo-Norte-Americano
+  group: robin
+- slug: dominique-rooster
+  name_en: Dominique Rooster
+  name_pt: Galo-Dominicano
+  group: rooster
+- slug: java-rooster
+  name_en: Java Rooster
+  name_pt: Java-Negra Macho
+  group: rooster
+- slug: leghorn-rooster
+  name_en: Leghorn Rooster
+  name_pt: Galo-Legorne
+  group: rooster
+- slug: desert-bighorn-sheep
+  name_en: Desert Bighorn Sheep
+  name_pt: Ovelha-Selvagem-do-Deserto
+  group: sheep
+- slug: merino-sheep
+  name_en: Merino Sheep
+  name_pt: Merino Sheep
+  group: sheep
+- slug: rocky-mountain-bighorn-sheep
+  name_en: Rocky Mountain Bighorn Sheep
+  name_pt: Ovelha-Selvagem-da-Montanha
+  group: sheep
+- slug: sierra-nevada-bighorn-sheep
+  name_en: Sierra Nevada Bighorn Sheep
+  name_pt: Ovelha-Selvagem-da-Serra
+  group: sheep
+- slug: striped-skunk
+  name_en: Striped Skunk
+  name_pt: Gambá-Listrado
+  group: skunk
+- slug: black-tailed-rattlesnake
+  name_en: Black-tailed Rattlesnake
+  name_pt: Cascavel-de-Cauda-Negra
+  group: snake
+- slug: cottonmouth-snake
+  name_en: Cottonmouth Snake
+  name_pt: Mocassim-Aquática
+  group: snake
+- slug: diamondback-snake
+  name_en: Diamondback Snake
+  name_pt: Cascavel-Diamante
+  group: snake
+- slug: fer-de-lance-snake
+  name_en: Fer-de-Lance Snake
+  name_pt: Cobra Fer-de-Lance
+  group: snake
+- slug: midland-water-snake
+  name_en: Midland Water Snake
+  name_pt: Cobra-D'Água-Midland
+  group: snake
+- slug: northern-copperhead
+  name_en: Northern Copperhead
+  name_pt: Serpente-Mocassim-Cabeça-de-Cobre do Norte
+  group: snake
+- slug: northern-water-snake
+  name_en: Northern Water Snake
+  name_pt: Cobra-D'Água-do-Norte
+  group: snake
+- slug: rainbow-boa
+  name_en: Rainbow Boa
+  name_pt: Jiboia-Arco-Íris
+  group: snake
+- slug: red-boa
+  name_en: Red Boa
+  name_pt: Jiboia-Vermelha
+  group: snake
+- slug: southern-copperhead
+  name_en: Southern Copperhead
+  name_pt: Serpente-Mocassim-Cabeça-de-Cobre do Sul
+  group: snake
+- slug: sunglow-boa
+  name_en: Sunglow Boa
+  name_pt: Jiboia-Solar
+  group: snake
+- slug: timber-rattlesnake
+  name_en: Timber Rattlesnake
+  name_pt: Cascavel-dos-Bosques
+  group: snake
+- slug: scarlet-tanager-songbird
+  name_en: Scarlet Tanager Songbird
+  name_pt: Ave-Canora-Escarlate
+  group: songbird
+- slug: western-tanager-songbird
+  name_en: Western Tanager Songbird
+  name_pt: Ave-Canora-Ocidental
+  group: songbird
+- slug: american-tree-sparrow
+  name_en: American Tree Sparrow
+  name_pt: Pardal-Americano
+  group: sparrow
+- slug: eurasian-tree-sparrow
+  name_en: Eurasian Tree Sparrow
+  name_pt: Pardal-Montês
+  group: sparrow
+- slug: golden-crowned-sparrow
+  name_en: Golden Crowned Sparrow
+  name_pt: Pardal-Coroa-Dourada
+  group: sparrow
+- slug: roseate-spoonbill
+  name_en: Roseate Spoonbill
+  name_pt: Colhereiro-Americano
+  group: spoonbill
+- slug: american-red-squirrel
+  name_en: American Red Squirrel
+  name_pt: Esquilo-Vermelho-Americano
+  group: squirrel
+- slug: black-squirrel
+  name_en: Black Squirrel
+  name_pt: Esquilo-Negro
+  group: squirrel
+- slug: western-gray-squirrel
+  name_en: Western Gray Squirrel
+  name_pt: Esquilo-Cinzento-Ocidental
+  group: squirrel
+- slug: sonoran-desert-toad
+  name_en: Sonoran Desert Toad
+  name_pt: Sapo-do-Deserto-de-Sonora
+  group: toad
+- slug: western-toad
+  name_en: Western Toad
+  name_pt: Sapo-Ocidental
+  group: toad
+- slug: eastern-wild-turkey
+  name_en: Eastern Wild Turkey
+  name_pt: Peru-Selvagem-Oriental
+  group: turkey
+- slug: rio-grande-wild-turkey
+  name_en: Rio Grande Wild Turkey
+  name_pt: Peru-Selvagem-do-Rio-Grande
+  group: turkey
+- slug: alligator-snapping-turtle
+  name_en: Alligator Snapping Turtle
+  name_pt: Tartaruga-Mordedora
+  group: turtle
+- slug: green-sea-turtle
+  name_en: Green Sea Turtle
+  name_pt: Tartaruga-Verde
+  group: turtle
+- slug: eastern-turkey-vulture
+  name_en: Eastern Turkey Vulture
+  name_pt: Abutre-Careca-Oriental
+  group: vulture
+- slug: western-turkey-vulture
+  name_en: Western Turkey Vulture
+  name_pt: Abutre-Careca-Ocidental
+  group: vulture
+- slug: cedar-waxwing
+  name_en: Cedar Waxwing
+  name_pt: Picoteiro-Americano
+  group: waxwing
+- slug: gray-wolf
+  name_en: Gray Wolf
+  name_pt: Lobo-Cinzento
+  group: wolf
+- slug: timber-wolf
+  name_en: Timber Wolf
+  name_pt: Lobo-Ocidental
+  group: wolf
+- slug: legendary-wolf
+  name_en: Legendary Wolf
+  name_pt: Lobo Lendário
+  group: wolf
+  tags:
+  - legendary
+  source_url: https://reddead.fandom.com/wiki/Legendary_Wolf
+- slug: pileated-woodpecker
+  name_en: Pileated Woodpecker
+  name_pt: Pica-Pau-Norte-Americano
+  group: woodpecker
+- slug: red-bellied-woodpecker
+  name_en: Red-bellied Woodpecker
+  name_pt: Pica-Pau-de-Barriga-Vermelha
+  group: woodpecker
