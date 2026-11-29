@@ -1,0 +1,134 @@
+# Filtros dos sonhos (20; todos contam para os 100%).
+# Fonte: Red Dead Wiki (Fandom), "Dreamcatchers", licença CC BY-SA 3.0.
+# Descrições de local só em inglês (sem versão PT-BR na wiki).
+
+category: dreamcatcher
+source:
+  url: https://reddead.fandom.com/wiki/Dreamcatchers
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: dreamcatcher-1
+  name_en: Dreamcatcher 1
+  name_pt: Filtro dos Sonhos 1
+  region: Ambarino - Grizzlies West
+  description_en: On the hill northeast of Cattail Pond, south of the "S" in west.
+  order: 1
+- slug: dreamcatcher-2
+  name_en: Dreamcatcher 2
+  name_pt: Filtro dos Sonhos 2
+  region: Ambarino - Grizzlies West
+  description_en: North of the road between Cattail Pond and Window Rock, due north of the "t" in Dakota
+    River.
+  order: 2
+- slug: dreamcatcher-3
+  name_en: Dreamcatcher 3
+  name_pt: Filtro dos Sonhos 3
+  region: Ambarino - Grizzlies East
+  description_en: Between Cotorra Springs and Bacchus Bridge north of the railroad tracks.
+  order: 3
+- slug: dreamcatcher-4
+  name_en: Dreamcatcher 4
+  name_pt: Filtro dos Sonhos 4
+  region: Ambarino - Grizzlies East
+  description_en: Northeast of the "O" in "Ambarino". Southwest of The Loft.
+  order: 4
+- slug: dreamcatcher-5
+  name_en: Dreamcatcher 5
+  name_pt: Filtro dos Sonhos 5
+  region: New Hanover - Valentine
+  description_en: South of the first "E" of Valentine.
+  order: 5
+- slug: dreamcatcher-6
+  name_en: Dreamcatcher 6
+  name_pt: Filtro dos Sonhos 6
+  region: New Hanover - Valentine
+  description_en: West of Caliban's Seat on the north side of the road that runs parallel to the riverbank.
+  order: 6
+- slug: dreamcatcher-7
+  name_en: Dreamcatcher 7
+  name_pt: Filtro dos Sonhos 7
+  region: New Hanover - Valentine
+  description_en: North of the "K" of Citadel Rock just above the railroad tracks.
+  order: 7
+- slug: dreamcatcher-8
+  name_en: Dreamcatcher 8
+  name_pt: Filtro dos Sonhos 8
+  region: New Hanover - The Heartlands
+  description_en: Between the lettering of the Dakota River and Flatneck Station. The dream catcher is
+    located on a cliff on a dead tree.
+  order: 8
+- slug: dreamcatcher-9
+  name_en: Dreamcatcher 9
+  name_pt: Filtro dos Sonhos 9
+  region: New Hanover - The Heartlands
+  description_en: West of the "E" of the "New" in New Hanover west of the railroad tracks.
+  order: 9
+- slug: dreamcatcher-10
+  name_en: Dreamcatcher 10
+  name_pt: Filtro dos Sonhos 10
+  region: New Hanover - The Heartlands
+  description_en: In the "N" of The Heartlands.
+  order: 10
+- slug: dreamcatcher-11
+  name_en: Dreamcatcher 11
+  name_pt: Filtro dos Sonhos 11
+  region: New Hanover - Annesburg
+  description_en: On the hillside between the Kamassa River and Deer Cottage.
+  order: 11
+- slug: dreamcatcher-12
+  name_en: Dreamcatcher 12
+  name_pt: Filtro dos Sonhos 12
+  region: New Hanover - Annesburg
+  description_en: Between the second "N" and the "E" of Annesburg's lettering. Just above the letters.
+  order: 12
+- slug: dreamcatcher-13
+  name_en: Dreamcatcher 13
+  name_pt: Filtro dos Sonhos 13
+  region: New Hanover - Annesburg
+  description_en: South of the "U" of Annesburg, west of the sharp bend of a path.
+  order: 13
+- slug: dreamcatcher-14
+  name_en: Dreamcatcher 14
+  name_pt: Filtro dos Sonhos 14
+  region: New Hanover - Annesburg
+  description_en: On the top of the hill southwest of Annesburg. Halfway between the "D" of the lettering
+    of "Roanoke Ridge, and the Kamassa River.
+  order: 14
+- slug: dreamcatcher-15
+  name_en: Dreamcatcher 15
+  name_pt: Filtro dos Sonhos 15
+  region: New Hanover - Annesburg
+  description_en: South of the Elysian Pool and east of the "E" of "Hanover" in New Hanover lettering.
+  order: 15
+- slug: dreamcatcher-16
+  name_en: Dreamcatcher 16
+  name_pt: Filtro dos Sonhos 16
+  region: New Hanover - Emerald Ranch
+  description_en: In the "O" of New Hanover.
+  order: 16
+- slug: dreamcatcher-17
+  name_en: Dreamcatcher 17
+  name_pt: Filtro dos Sonhos 17
+  region: New Hanover - Emerald Ranch
+  description_en: In the words "New Hanover" between the "A" and the "N" in the Heartland Overflow.
+  order: 17
+- slug: dreamcatcher-18
+  name_en: Dreamcatcher 18
+  name_pt: Filtro dos Sonhos 18
+  region: Lemoyne - Emerald Ranch
+  description_en: South of the Lemoyne border, northwest of Aberdeen Pig Farm, due west of the "p" in
+    pig, on a grassy hill.
+  order: 18
+- slug: dreamcatcher-19
+  name_en: Dreamcatcher 19
+  name_pt: Filtro dos Sonhos 19
+  region: Lemoyne - Emerald Ranch
+  description_en: North of the path between Aberdeen Pig Farm and Lonnie's Shack and just northwest of
+    the lettering of "Lonnie's Shack".
+  order: 19
+- slug: dreamcatcher-20
+  name_en: Dreamcatcher 20
+  name_pt: Filtro dos Sonhos 20
+  region: New Hanover - Emerald Ranch
+  description_en: At the border between Lemoyne and New Hanover, north of the "B" of Bluewater Marsh
+  order: 20
