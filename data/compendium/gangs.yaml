@@ -1,0 +1,27 @@
+# Gangues do Compêndio (6; todas contam para os 100%).
+# Fonte: Red Dead Wiki, "Gangs in Red Dead Redemption 2" (seção Compendium Gangs),
+# CC BY-SA 3.0; conferido em PowerPyx e gtabase.com. Nomes próprios, sem tradução.
+
+category: gang
+source:
+  url: https://reddead.fandom.com/wiki/Gangs_in_Red_Dead_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: del-lobo-gang
+  name_en: Del Lobo Gang
+  source_url: https://reddead.fandom.com/wiki/Del_Lobo_Gang
+- slug: laramie-gang
+  name_en: Laramie Gang
+  source_url: https://reddead.fandom.com/wiki/Laramie_Gang
+- slug: lemoyne-raiders
+  name_en: Lemoyne Raiders
+  source_url: https://reddead.fandom.com/wiki/Lemoyne_Raiders
+- slug: murfree-brood
+  name_en: Murfree Brood
+  source_url: https://reddead.fandom.com/wiki/Murfree_Brood
+- slug: odriscoll-boys
+  name_en: O'Driscoll Boys
+  source_url: https://reddead.fandom.com/wiki/O'Driscoll_Boys
+- slug: skinner-brothers
+  name_en: Skinner Brothers
+  source_url: https://reddead.fandom.com/wiki/Skinner_Brothers
