@@ -1,0 +1,677 @@
+# Desafios do Modo História (9 conjuntos x 10 níveis = 90; todos contam para os 100%).
+# Fonte: Red Dead Wiki (Fandom), "Single-player Challenges in Redemption 2" e
+# "Desafios em Redemption 2" (PT-BR), licença CC BY-SA 3.0.
+
+category: challenge
+source:
+  url: https://reddead.fandom.com/wiki/Single-player_Challenges_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+groups:
+- slug: bandit
+  name_en: Bandit
+  name_pt: Bandido
+  source_url: https://reddead.fandom.com/wiki/Bandit_Challenges
+- slug: explorer
+  name_en: Explorer
+  name_pt: Explorador
+  source_url: https://reddead.fandom.com/wiki/Explorer_Challenges
+- slug: gambler
+  name_en: Gambler
+  name_pt: Apostador
+  source_url: https://reddead.fandom.com/wiki/Gambler_Challenges
+- slug: herbalist
+  name_en: Herbalist
+  name_pt: Herborista
+  source_url: https://reddead.fandom.com/wiki/Herbalist_Challenges
+- slug: horseman
+  name_en: Horseman
+  name_pt: Equitação
+  source_url: https://reddead.fandom.com/wiki/Horseman_Challenges
+- slug: master-hunter
+  name_en: Master Hunter
+  name_pt: Mestre Caçador
+  source_url: https://reddead.fandom.com/wiki/Master_Hunter_Challenges
+- slug: sharpshooter
+  name_en: Sharpshooter
+  name_pt: Atirador de Elite
+  source_url: https://reddead.fandom.com/wiki/Sharpshooter_Challenges
+- slug: survivalist
+  name_en: Survivalist
+  name_pt: Sobrevivente
+  source_url: https://reddead.fandom.com/wiki/Survivalist_Challenges
+- slug: weapons-expert
+  name_en: Weapons Expert
+  name_pt: Perito em Armas
+  source_url: https://reddead.fandom.com/wiki/Weapons_Expert_Challenges
+items:
+- slug: bandit-1
+  name_en: Bandit 1
+  name_pt: Bandido 1
+  description_en: Hold up 5 townsfolk.
+  description_pt: Assalte 5 habitantes.
+  group: bandit
+  order: 1
+- slug: bandit-2
+  name_en: Bandit 2
+  name_pt: Bandido 2
+  description_en: Rob any 2 coaches or return any 2 stolen coaches to the Fence.
+  description_pt: Roube 2 carruagens ou revenda 2 carruagens roubadas na loja clandestina.
+  group: bandit
+  order: 2
+- slug: bandit-3
+  name_en: Bandit 3
+  name_pt: Bandido 3
+  description_en: Rob the cash register in any 4 shops in one day.
+  description_pt: Roube a caixa registradora de quaisquer 4 lojas em um dia.
+  group: bandit
+  order: 3
+- slug: bandit-4
+  name_en: Bandit 4
+  name_pt: Bandido 4
+  description_en: Rob any 3 coaches or return any 3 stolen coaches to the fence in a day.
+  description_pt: Roube três carruagens ou revenda 3 carruagens roubadas na loja clandestina em um dia.
+  group: bandit
+  order: 4
+- slug: bandit-5
+  name_en: Bandit 5
+  name_pt: Bandido 5
+  description_en: Amass $250 bounty in one state.
+  description_pt: Alcance uma recompensa de $250 por sua cabeça em um estado.
+  group: bandit
+  order: 5
+- slug: bandit-6
+  name_en: Bandit 6
+  name_pt: Bandido 6
+  description_en: Steal 5 horses and sell them to the Horse Fence at Clemens Cove.
+  description_pt: Roube 5 cavalos e os venda para o revendedor de cavalos na Enseada Clemens.
+  group: bandit
+  order: 6
+- slug: bandit-7
+  name_en: Bandit 7
+  name_pt: Bandido 7
+  description_en: Rob $50 worth of cash and valuables from townsfolk and travelers.
+  description_pt: Roube $50 em dinheiro e itens de valor dos habitantes e viajantes.
+  group: bandit
+  order: 7
+- slug: bandit-8
+  name_en: Bandit 8
+  name_pt: Bandido 8
+  description_en: Steal 7 wagons and sell them to the Fence at Emerald Ranch.
+  description_pt: Roube 7 carroças e as venda ao revendedor no Rancho Emerald.
+  group: bandit
+  order: 8
+- slug: bandit-9
+  name_en: Bandit 9
+  name_pt: Bandido 9
+  description_en: Hogtie someone and leave them on the railroad 3 times.
+  description_pt: Amarre uma pessoa e a deixe nos trilhos de trem 3 vezes.
+  group: bandit
+  order: 9
+- slug: bandit-10
+  name_en: Bandit 10
+  name_pt: Bandido 10
+  description_en: Complete 5 train robberies without dying or being caught.
+  description_pt: Conclua 5 roubos de trem sem morrer ou ser capturado.
+  group: bandit
+  order: 10
+- slug: explorer-1
+  name_en: Explorer 1
+  name_pt: Explorador 1
+  description_en: Find a treasure map.
+  description_pt: Encontre um mapa do tesouro.
+  group: explorer
+  order: 1
+- slug: explorer-2
+  name_en: Explorer 2
+  name_pt: Explorador 2
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 2
+- slug: explorer-3
+  name_en: Explorer 3
+  name_pt: Explorador 3
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 3
+- slug: explorer-4
+  name_en: Explorer 4
+  name_pt: Explorador 4
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 4
+- slug: explorer-5
+  name_en: Explorer 5
+  name_pt: Explorador 5
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 5
+- slug: explorer-6
+  name_en: Explorer 6
+  name_pt: Explorador 6
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 6
+- slug: explorer-7
+  name_en: Explorer 7
+  name_pt: Explorador 7
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 7
+- slug: explorer-8
+  name_en: Explorer 8
+  name_pt: Explorador 8
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 8
+- slug: explorer-9
+  name_en: Explorer 9
+  name_pt: Explorador 9
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 9
+- slug: explorer-10
+  name_en: Explorer 10
+  name_pt: Explorador 10
+  description_en: Find a treasure.
+  description_pt: Encontre um tesouro.
+  group: explorer
+  order: 10
+- slug: gambler-1
+  name_en: Gambler 1
+  name_pt: Apostador 1
+  description_en: Win 5 hands of poker.
+  description_pt: Vença 5 mãos de pôquer.
+  group: gambler
+  order: 1
+- slug: gambler-2
+  name_en: Gambler 2
+  name_pt: Apostador 2
+  description_en: In Blackjack, double down and win the hand 5 times.
+  description_pt: No blackjack, dobre a aposta e vença a mão 5 vezes.
+  group: gambler
+  order: 2
+- slug: gambler-3
+  name_en: Gambler 3
+  name_pt: Apostador 3
+  description_en: Win 3 games of Five Finger Fillet.
+  description_pt: Vença 3 jogos da faca.
+  group: gambler
+  order: 3
+- slug: gambler-4
+  name_en: Gambler 4
+  name_pt: Apostador 4
+  description_en: Bust one poker location out in each location (Flatneck Station, Saint Denis, Valentine).
+  description_pt: Vença um jogador no pôquer em todos os locais (Estação Flatneck, Saint Denis e Valentine).
+  group: gambler
+  order: 4
+- slug: gambler-5
+  name_en: Gambler 5
+  name_pt: Apostador 5
+  description_en: Win 3 rounds of dominoes without drawing any tiles against 2 or fewer opponents.
+  description_pt: Vença 3 rodadas de dominó sem comprar pedras contra 2 oponentes ou menos.
+  group: gambler
+  order: 5
+- slug: gambler-6
+  name_en: Gambler 6
+  name_pt: Apostador 6
+  description_en: Beat the Blackjack dealer in two locations (Rhodes and Van Horn).
+  description_pt: Vença o crupiê de blackjack em todos os locais (Rhodes e Van Horn).
+  group: gambler
+  order: 6
+- slug: gambler-7
+  name_en: Gambler 7
+  name_pt: Apostador 7
+  description_en: Beat the five finger fillet player in every location (Strawberry, Valentine, Van Horn).
+  description_pt: Vença o jogador do jogo da faca em todos os locais (Strawberry, Valentine e Van Horn).
+  group: gambler
+  order: 7
+- slug: gambler-8
+  name_en: Gambler 8
+  name_pt: Apostador 8
+  description_en: Win three hands of Blackjack with three hits or more.
+  description_pt: Vença 3 mãos de blackjack com 3 acertos ou mais.
+  group: gambler
+  order: 8
+- slug: gambler-9
+  name_en: Gambler 9
+  name_pt: Apostador 9
+  description_en: Win three games of dominoes in a row.
+  description_pt: Vença 3 jogos de dominó em sequência.
+  group: gambler
+  order: 9
+- slug: gambler-10
+  name_en: Gambler 10
+  name_pt: Apostador 10
+  description_en: Win three hands of Poker in a row.
+  description_pt: Vença 3 mãos de pôquer em sequência.
+  group: gambler
+  order: 10
+- slug: herbalist-1
+  name_en: Herbalist 1
+  name_pt: Herborista 1
+  description_en: Pick 6 Yarrow.
+  description_pt: Colha 6 mil-folhas.
+  group: herbalist
+  order: 1
+- slug: herbalist-2
+  name_en: Herbalist 2
+  name_pt: Herborista 2
+  description_en: Pick and eat 4 species of berry.
+  description_pt: Colha e coma 4 espécies de frutas silvestres.
+  group: herbalist
+  order: 2
+- slug: herbalist-3
+  name_en: Herbalist 3
+  name_pt: Herborista 3
+  description_en: Craft 7 items using sage as an ingredient.
+  description_pt: Crie 7 itens usando sálvia como ingrediente.
+  group: herbalist
+  order: 3
+- slug: herbalist-4
+  name_en: Herbalist 4
+  name_pt: Herborista 4
+  description_en: Pick 5 mushrooms and feed them to your horse.
+  description_pt: Colha 5 cogumelos e dê para o seu cavalo.
+  group: herbalist
+  order: 4
+- slug: herbalist-5
+  name_en: Herbalist 5
+  name_pt: Herborista 5
+  description_en: Craft 9 items using Indian Tobacco as an ingredient.
+  description_pt: Crie 9 itens usando tabaco indiano como ingrediente.
+  group: herbalist
+  order: 5
+- slug: herbalist-6
+  name_en: Herbalist 6
+  name_pt: Herborista 6
+  description_en: Pick 15 different species of herb.
+  description_pt: Colha 15 espécies de ervas.
+  group: herbalist
+  order: 6
+- slug: herbalist-7
+  name_en: Herbalist 7
+  name_pt: Herborista 7
+  description_en: Craft and use 5 special miracle tonics.
+  description_pt: Crie e use 5 tônicos miraculosos especiais.
+  group: herbalist
+  order: 7
+- slug: herbalist-8
+  name_en: Herbalist 8
+  name_pt: Herborista 8
+  description_en: Use oleander to craft 6 poison weapons.
+  description_pt: Use oleandro para criar 6 armas envenenadas.
+  group: herbalist
+  order: 8
+- slug: herbalist-9
+  name_en: Herbalist 9
+  name_pt: Herborista 9
+  description_en: Pick one of each species of herb.
+  description_pt: Colha uma erva de cada espécie.
+  group: herbalist
+  order: 9
+- slug: herbalist-10
+  name_en: Herbalist 10
+  name_pt: Herborista 10
+  description_en: Season and cook all 11 types of meat.
+  description_pt: Tempere e cozinhe todos os 11 tipos de carne.
+  group: herbalist
+  order: 10
+- slug: horseman-1
+  name_en: Horseman 1
+  name_pt: Equitação 1
+  description_en: Kill 5 rabbits from horseback.
+  description_pt: Mate 5 coelhos montado a cavalo.
+  group: horseman
+  order: 1
+- slug: horseman-2
+  name_en: Horseman 2
+  name_pt: Equitação 2
+  description_en: Jump over 3 obstacles in 15 seconds.
+  description_pt: Salte sobre 3 obstáculos diferentes em 15 segundos.
+  group: horseman
+  order: 2
+- slug: horseman-3
+  name_en: Horseman 3
+  name_pt: Equitação 3
+  description_en: Ride from Valentine to Rhodes in less than five minutes.
+  description_pt: Cavalgue de Valentine a Rhodes em menos de 5 minutos.
+  group: horseman
+  order: 3
+- slug: horseman-4
+  name_en: Horseman 4
+  name_pt: Equitação 4
+  description_en: While mounted, drag a victim for 3300 feet using your lasso.
+  description_pt: Lace e arraste uma vítima por 3.300 pés (1006 m) montado a cavalo.
+  group: horseman
+  order: 4
+- slug: horseman-5
+  name_en: Horseman 5
+  name_pt: Equitação 5
+  description_en: Trample 5 animals while on horseback.
+  description_pt: Atropele 5 animais montado a cavalo.
+  group: horseman
+  order: 5
+- slug: horseman-6
+  name_en: Horseman 6
+  name_pt: Equitação 6
+  description_en: Ride from Strawberry to Saint Denis in less than 9 minutes without touching any water.
+  description_pt: Cavalgue de Strawberry a Saint Denis em menos de 9 minutos sem tocar a água.
+  group: horseman
+  order: 6
+- slug: horseman-7
+  name_en: Horseman 7
+  name_pt: Equitação 7
+  description_en: Kill 7 enemies from horseback without dismounting.
+  description_pt: Mate 7 inimigos montado a cavalo sem desmontar.
+  group: horseman
+  order: 7
+- slug: horseman-8
+  name_en: Horseman 8
+  name_pt: Equitação 8
+  description_en: Kill 9 predators from horseback.
+  description_pt: Mate 9 predadores montado a cavalo.
+  group: horseman
+  order: 8
+- slug: horseman-9
+  name_en: Horseman 9
+  name_pt: Equitação 9
+  description_en: Ride from Van Horn to Blackwater in less than 17 minutes without touching any water.
+  description_pt: Cavalgue de Van Horn a Blackwater em menos de 17 minutos sem tocar a água.
+  group: horseman
+  order: 9
+- slug: horseman-10
+  name_en: Horseman 10
+  name_pt: Equitação 10
+  description_en: Break every wild horse breed.
+  description_pt: Dome todas as raças de cavalo selvagem.
+  group: horseman
+  order: 10
+- slug: master-hunter-1
+  name_en: Master Hunter 1
+  name_pt: Mestre Caçador 1
+  description_en: Skin 3 deer.
+  description_pt: Esfole 3 veados.
+  group: master-hunter
+  order: 1
+- slug: master-hunter-2
+  name_en: Master Hunter 2
+  name_pt: Mestre Caçador 2
+  description_en: Collect 3 perfect quality rabbit pelts.
+  description_pt: Obtenha 3 peles de coelho de qualidade perfeita.
+  group: master-hunter
+  order: 2
+- slug: master-hunter-3
+  name_en: Master Hunter 3
+  name_pt: Mestre Caçador 3
+  description_en: Track 10 different animal species using your binoculars.
+  description_pt: Rastreie 10 espécies de animais usando o binóculo.
+  group: master-hunter
+  order: 3
+- slug: master-hunter-4
+  name_en: Master Hunter 4
+  name_pt: Mestre Caçador 4
+  description_en: Call an animal and get a clean kill 5 times.
+  description_pt: Chame um animal e consiga um abate limpo 5 vezes.
+  group: master-hunter
+  order: 4
+- slug: master-hunter-5
+  name_en: Master Hunter 5
+  name_pt: Mestre Caçador 5
+  description_en: Skin 3 black or grizzly bears.
+  description_pt: Esfole 3 ursos-negros ou ursos-cinzentos.
+  group: master-hunter
+  order: 5
+- slug: master-hunter-6
+  name_en: Master Hunter 6
+  name_pt: Mestre Caçador 6
+  description_en: Kill 5 cougars with your bow, then skin them.
+  description_pt: Mate 5 suçuaranas com seu arco e as esfole.
+  group: master-hunter
+  order: 6
+- slug: master-hunter-7
+  name_en: Master Hunter 7
+  name_pt: Mestre Caçador 7
+  description_en: Use bait to lure and kill both a herbivore and predator.
+  description_pt: Use uma isca para atrair e matar um predador e um herbívoro consecutivamente.
+  group: master-hunter
+  order: 7
+- slug: master-hunter-8
+  name_en: Master Hunter 8
+  name_pt: Mestre Caçador 8
+  description_en: Catch 3 small fish without using a fishing rod.
+  description_pt: Apanhe 3 peixes pequenos sem usar uma vara de pescar.
+  group: master-hunter
+  order: 8
+- slug: master-hunter-9
+  name_en: Master Hunter 9
+  name_pt: Mestre Caçador 9
+  description_en: Kill an opossum playing possum.
+  description_pt: Mate um gambá-saruê se fingindo de morto.
+  group: master-hunter
+  order: 9
+- slug: master-hunter-10
+  name_en: Master Hunter 10
+  name_pt: Mestre Caçador 10
+  description_en: Find and kill the legendary panther “Giaguaro”.
+  description_pt: Encontre e mate "Giaguaro", a pantera lendária.
+  group: master-hunter
+  order: 10
+- slug: sharpshooter-1
+  name_en: Sharpshooter 1
+  name_pt: Atirador de Elite 1
+  description_en: Kill 3 flying birds.
+  description_pt: Mate 3 pássaros em voo.
+  group: sharpshooter
+  order: 1
+- slug: sharpshooter-2
+  name_en: Sharpshooter 2
+  name_pt: Atirador de Elite 2
+  description_en: Kill 2 different species of animal in the same Dead Eye use.
+  description_pt: Mate 2 espécies diferentes de animais durante o mesmo uso dos Olhos da Morte.
+  group: sharpshooter
+  order: 2
+- slug: sharpshooter-3
+  name_en: Sharpshooter 3
+  name_pt: Atirador de Elite 3
+  description_en: Kill 5 flying birds while on a moving train.
+  description_pt: Mate 5 pássaros em voo de um trem em movimento.
+  group: sharpshooter
+  order: 3
+- slug: sharpshooter-4
+  name_en: Sharpshooter 4
+  name_pt: Atirador de Elite 4
+  description_en: Kill someone at 80 feet away with a tomahawk.
+  description_pt: Mate um inimigo a pelo menos 80 pés (25 metros) de distância arremessando um tomahawk.
+  group: sharpshooter
+  order: 4
+- slug: sharpshooter-5
+  name_en: Sharpshooter 5
+  name_pt: Atirador de Elite 5
+  description_en: Kill 6 animals without switching or reloading your weapon.
+  description_pt: Mate 6 animais sem trocar ou recarregar sua arma.
+  group: sharpshooter
+  order: 5
+- slug: sharpshooter-6
+  name_en: Sharpshooter 6
+  name_pt: Atirador de Elite 6
+  description_en: Kill someone at least 660 feet away with a long scoped rifle.
+  description_pt: Mate uma pessoa a pelo menos 660 pés (202 metros) de distância usando um rifle de precisão.
+  group: sharpshooter
+  order: 6
+- slug: sharpshooter-7
+  name_en: Sharpshooter 7
+  name_pt: Atirador de Elite 7
+  description_en: Get 7 headshots in a row.
+  description_pt: Acerte 7 tiros na cabeça em sequência.
+  group: sharpshooter
+  order: 7
+- slug: sharpshooter-8
+  name_en: Sharpshooter 8
+  name_pt: Atirador de Elite 8
+  description_en: Disarm 3 enemies without reloading or switching your weapon.
+  description_pt: Desarme 3 inimigos sem recarregar ou trocar sua arma.
+  group: sharpshooter
+  order: 8
+- slug: sharpshooter-9
+  name_en: Sharpshooter 9
+  name_pt: Atirador de Elite 9
+  description_en: Shoot 3 people’s hats off in the same Dead Eye use.
+  description_pt: Acerte os chapéus de 3 pessoas durante o mesmo uso dos Olhos da Morte.
+  group: sharpshooter
+  order: 9
+- slug: sharpshooter-10
+  name_en: Sharpshooter 10
+  name_pt: Atirador de Elite 10
+  description_en: Kill 3 flying birds with 3 consecutive long scoped rifle shots.
+  description_pt: Abata 3 pássaros em voo em sequência com 3 tiros de rifle de precisão.
+  group: sharpshooter
+  order: 10
+- slug: survivalist-1
+  name_en: Survivalist 1
+  name_pt: Sobrevivente 1
+  description_en: Catch 3 Bluegill fish.
+  description_pt: Apanhe 3 perca-sol de guelras azuis.
+  group: survivalist
+  order: 1
+- slug: survivalist-2
+  name_en: Survivalist 2
+  name_pt: Sobrevivente 2
+  description_en: Hand 5 animals into camp or trapper.
+  description_pt: Doe 5 animais ao Acampamento ou Armadilheiro.
+  group: survivalist
+  order: 2
+- slug: survivalist-3
+  name_en: Survivalist 3
+  name_pt: Sobrevivente 3
+  description_en: Kill 5 animals with a varmint rifle.
+  description_pt: Mate 5 animais com o rifle antipragas.
+  group: survivalist
+  order: 3
+- slug: survivalist-4
+  name_en: Survivalist 4
+  name_pt: Sobrevivente 4
+  description_en: Craft a dynamite, fire, improved, poison, and small game arrow.
+  description_pt: Crie uma flecha explosiva, incendiária, melhorada, envenenada e para caça pequena.
+  group: survivalist
+  order: 4
+- slug: survivalist-5
+  name_en: Survivalist 5
+  name_pt: Sobrevivente 5
+  description_en: Catch a fish in the Bayou from a riverboat and while standing on train tracks.
+  description_pt: Apanhe um peixe de barco no Bayou e um a partir dos trilhos de trem.
+  group: survivalist
+  order: 5
+- slug: survivalist-6
+  name_en: Survivalist 6
+  name_pt: Sobrevivente 6
+  description_en: Kill a scavenging animal while it is feeding a corpse 5 times.
+  description_pt: Mate um animal se alimentando de um cadáver 5 vezes.
+  group: survivalist
+  order: 6
+- slug: survivalist-7
+  name_en: Survivalist 7
+  name_pt: Sobrevivente 7
+  description_en: Kill 8 small game animals with consecutive shots, using small game arrows.
+  description_pt: Mate 8 animais pequenos com disparos consecutivos de flechas para caça pequena.
+  group: survivalist
+  order: 7
+- slug: survivalist-8
+  name_en: Survivalist 8
+  name_pt: Sobrevivente 8
+  description_en: Craft a homing tomahawk, improved tomahawk, volatile dynamite, and volatile fire bottle.
+  description_pt: Crie um tomahawk de precisão, tomahawk melhorado, dinamite volátil e garrafa incendiária
+    volátil.
+  group: survivalist
+  order: 8
+- slug: survivalist-9
+  name_en: Survivalist 9
+  name_pt: Sobrevivente 9
+  description_en: Catch a fish that weighs at least 19 lbs.
+  description_pt: Apanhe um peixe de pelo menos 19 lb (8,7 kg).
+  group: survivalist
+  order: 9
+- slug: survivalist-10
+  name_en: Survivalist 10
+  name_pt: Sobrevivente 10
+  description_en: Catch one of each type of fish throughout the world.
+  description_pt: Pegue um de cada tipo de peixe pelo mundo.
+  group: survivalist
+  order: 10
+- slug: weapons-expert-1
+  name_en: Weapons Expert 1
+  name_pt: Perito em Armas 1
+  description_en: Kill 3 enemies with a knife.
+  description_pt: Mate 3 inimigos com uma faca.
+  group: weapons-expert
+  order: 1
+- slug: weapons-expert-2
+  name_en: Weapons Expert 2
+  name_pt: Perito em Armas 2
+  description_en: Kill 3 enemies in 10 seconds using only throwing knives.
+  description_pt: Mate 3 inimigos em 10 segundos usando apenas facas de arremesso.
+  group: weapons-expert
+  order: 2
+- slug: weapons-expert-3
+  name_en: Weapons Expert 3
+  name_pt: Perito em Armas 3
+  description_en: Kill 3 birds of prey using only a tomahawk.
+  description_pt: Mate 3 aves de rapina usando um tomahawk.
+  group: weapons-expert
+  order: 3
+- slug: weapons-expert-4
+  name_en: Weapons Expert 4
+  name_pt: Perito em Armas 4
+  description_en: Kill 10 enemies with a shotgun using crafted ammo.
+  description_pt: Mate 10 inimigos com uma escopeta com munição criada.
+  group: weapons-expert
+  order: 4
+- slug: weapons-expert-5
+  name_en: Weapons Expert 5
+  name_pt: Perito em Armas 5
+  description_en: Kill 5 mounted enemies, using 1 throwing knife per kill.
+  description_pt: Mate 5 inimigos montados usando uma única faca de arremesso por morte.
+  group: weapons-expert
+  order: 5
+- slug: weapons-expert-6
+  name_en: Weapons Expert 6
+  name_pt: Perito em Armas 6
+  description_en: Kill 4 enemies at the same time with a single stick of dynamite.
+  description_pt: Mate 4 inimigos ao mesmo tempo com uma única banana de dinamite.
+  group: weapons-expert
+  order: 6
+- slug: weapons-expert-7
+  name_en: Weapons Expert 7
+  name_pt: Perito em Armas 7
+  description_en: Kill 4 consecutive enemies by throwing and retrieving the same tomahawk.
+  description_pt: Mate 4 inimigos consecutivos arremessando e recuperando o mesmo tomahawk.
+  group: weapons-expert
+  order: 7
+- slug: weapons-expert-8
+  name_en: Weapons Expert 8
+  name_pt: Perito em Armas 8
+  description_en: Kill 15 enemies using a long-barreled sidearm.
+  description_pt: Mate 15 inimigos usando uma arma curta com cano longo.
+  group: weapons-expert
+  order: 8
+- slug: weapons-expert-9
+  name_en: Weapons Expert 9
+  name_pt: Perito em Armas 9
+  description_en: Kill 9 unaware enemies from behind, using the bow.
+  description_pt: Mate, por trás, 9 inimigos distraídos usando o arco.
+  group: weapons-expert
+  order: 9
+- slug: weapons-expert-10
+  name_en: Weapons Expert 10
+  name_pt: Perito em Armas 10
+  description_en: Kill a grizzly bear without taking damage, using only throwing knives.
+  description_pt: Mate um urso-cinzento usando apenas facas de arremesso e sem sofrer dano.
+  group: weapons-expert
+  order: 10
