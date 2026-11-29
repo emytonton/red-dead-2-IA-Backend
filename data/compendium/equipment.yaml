@@ -1,0 +1,247 @@
+# Equipamentos do Compêndio (74). Para os 100% bastam 10.
+# Lista conferida em PowerPyx (Full Compendium, 2018; o 74 bate com gtabase.com). Os grupos
+# seguem a ordem da lista. Sem nomes PT-BR (não há fonte em português).
+
+category: equipment
+source:
+  url: https://www.powerpyx.com/red-dead-redemption-2-full-compendium/
+  license: Lista de nomes (fatos) conferida na fonte; nenhum texto copiado
+groups:
+- slug: tools
+  name_en: Tools
+  name_pt: Ferramentas
+- slug: upgraded-gear
+  name_en: Upgraded Gear
+  name_pt: Equipamento melhorado
+- slug: satchels
+  name_en: Satchels
+  name_pt: Bolsas
+- slug: talismans-and-trinkets
+  name_en: Talismans and Trinkets
+  name_pt: Talismãs e amuletos
+- slug: challenge-rewards
+  name_en: Challenge Rewards
+  name_pt: Recompensas de desafios
+items:
+- slug: lasso
+  name_en: Lasso
+  group: tools
+- slug: binoculars
+  name_en: Binoculars
+  group: tools
+- slug: fishing-rod
+  name_en: Fishing Rod
+  group: tools
+- slug: electric-lantern
+  name_en: Electric Lantern
+  group: tools
+- slug: old-lantern
+  name_en: Old Lantern
+  group: tools
+- slug: camera
+  name_en: Camera
+  group: tools
+- slug: upgraded-bandolier
+  name_en: Upgraded Bandolier
+  group: upgraded-gear
+- slug: upgraded-gun-belt
+  name_en: Upgraded Gun Belt
+  group: upgraded-gear
+- slug: upgraded-holster
+  name_en: Upgraded Holster
+  group: upgraded-gear
+- slug: upgraded-off-hand-holster
+  name_en: Upgraded Off-Hand Holster
+  group: upgraded-gear
+- slug: ingredients-satchel
+  name_en: Ingredients Satchel
+  group: satchels
+- slug: materials-satchel
+  name_en: Materials Satchel
+  group: satchels
+- slug: valuables-satchel
+  name_en: Valuables Satchel
+  group: satchels
+- slug: tonics-satchel
+  name_en: Tonics Satchel
+  group: satchels
+- slug: legend-of-the-east-satchel
+  name_en: Legend of the East Satchel
+  group: satchels
+- slug: kit-satchel
+  name_en: Kit Satchel
+  group: satchels
+- slug: provisions-satchel
+  name_en: Provisions Satchel
+  group: satchels
+- slug: alligator-tooth-talisman
+  name_en: Alligator Tooth Talisman
+  group: talismans-and-trinkets
+- slug: boar-tusk-talisman
+  name_en: Boar Tusk Talisman
+  group: talismans-and-trinkets
+- slug: bison-horn-talisman
+  name_en: Bison Horn Talisman
+  group: talismans-and-trinkets
+- slug: bear-claw-talisman
+  name_en: Bear Claw Talisman
+  group: talismans-and-trinkets
+- slug: tatanka-bison-horn-trinket
+  name_en: Tatanka Bison Horn Trinket
+  group: talismans-and-trinkets
+- slug: beaver-tooth-trinket
+  name_en: Beaver Tooth Trinket
+  group: talismans-and-trinkets
+- slug: buck-antler-trinket
+  name_en: Buck Antler Trinket
+  group: talismans-and-trinkets
+- slug: cougar-fang-trinket
+  name_en: Cougar Fang Trinket
+  group: talismans-and-trinkets
+- slug: coyote-fang-trinket
+  name_en: Coyote Fang Trinket
+  group: talismans-and-trinkets
+- slug: elk-antler-trinket
+  name_en: Elk Antler Trinket
+  group: talismans-and-trinkets
+- slug: fox-claw-trinket
+  name_en: Fox Claw Trinket
+  group: talismans-and-trinkets
+- slug: moose-antler-trinket
+  name_en: Moose Antler Trinket
+  group: talismans-and-trinkets
+- slug: owl-feather-trinket
+  name_en: Owl Feather Trinket
+  group: talismans-and-trinkets
+- slug: pronghorn-horn-trinket
+  name_en: Pronghorn Horn Trinket
+  group: talismans-and-trinkets
+- slug: ram-horn-trinket
+  name_en: Ram Horn Trinket
+  group: talismans-and-trinkets
+- slug: eagle-talon-talisman
+  name_en: Eagle Talon Talisman
+  group: talismans-and-trinkets
+- slug: raven-claw-talisman
+  name_en: Raven Claw Talisman
+  group: talismans-and-trinkets
+- slug: iguana-scale-trinket
+  name_en: Iguana Scale Trinket
+  group: talismans-and-trinkets
+- slug: wolf-heart-trinket
+  name_en: Wolf Heart Trinket
+  group: talismans-and-trinkets
+- slug: lions-paw-trinket
+  name_en: Lion's Paw Trinket
+  group: talismans-and-trinkets
+- slug: panthers-eye-trinket
+  name_en: Panther's Eye Trinket
+  group: talismans-and-trinkets
+- slug: bandit-bandolier
+  name_en: Bandit Bandolier
+  group: challenge-rewards
+- slug: bandit-gun-belt
+  name_en: Bandit Gun Belt
+  group: challenge-rewards
+- slug: bandit-holster
+  name_en: Bandit Holster
+  group: challenge-rewards
+- slug: bandit-off-hand-holster
+  name_en: Bandit Off-Hand Holster
+  group: challenge-rewards
+- slug: explorer-bandolier
+  name_en: Explorer Bandolier
+  group: challenge-rewards
+- slug: explorer-gun-belt
+  name_en: Explorer Gun Belt
+  group: challenge-rewards
+- slug: explorer-holster
+  name_en: Explorer Holster
+  group: challenge-rewards
+- slug: explorer-off-hand-holster
+  name_en: Explorer Off-Hand Holster
+  group: challenge-rewards
+- slug: gambler-bandolier
+  name_en: Gambler Bandolier
+  group: challenge-rewards
+- slug: gambler-gun-belt
+  name_en: Gambler Gun Belt
+  group: challenge-rewards
+- slug: gambler-holster
+  name_en: Gambler Holster
+  group: challenge-rewards
+- slug: gambler-off-hand-holster
+  name_en: Gambler Off-Hand Holster
+  group: challenge-rewards
+- slug: herbalist-bandolier
+  name_en: Herbalist Bandolier
+  group: challenge-rewards
+- slug: herbalist-gun-belt
+  name_en: Herbalist Gun Belt
+  group: challenge-rewards
+- slug: herbalist-holster
+  name_en: Herbalist Holster
+  group: challenge-rewards
+- slug: herbalist-off-hand-holster
+  name_en: Herbalist Off-Hand Holster
+  group: challenge-rewards
+- slug: horseman-bandolier
+  name_en: Horseman Bandolier
+  group: challenge-rewards
+- slug: horseman-gun-belt
+  name_en: Horseman Gun Belt
+  group: challenge-rewards
+- slug: horseman-holster
+  name_en: Horseman Holster
+  group: challenge-rewards
+- slug: horseman-off-hand-holster
+  name_en: Horseman Off-Hand Holster
+  group: challenge-rewards
+- slug: master-hunter-bandolier
+  name_en: Master Hunter Bandolier
+  group: challenge-rewards
+- slug: master-hunter-gun-belt
+  name_en: Master Hunter Gun Belt
+  group: challenge-rewards
+- slug: master-hunter-holster
+  name_en: Master Hunter Holster
+  group: challenge-rewards
+- slug: master-hunter-off-hand-holster
+  name_en: Master Hunter Off-Hand Holster
+  group: challenge-rewards
+- slug: sharpshooter-bandolier
+  name_en: Sharpshooter Bandolier
+  group: challenge-rewards
+- slug: sharpshooter-gun-belt
+  name_en: Sharpshooter Gun Belt
+  group: challenge-rewards
+- slug: sharpshooter-holster
+  name_en: Sharpshooter Holster
+  group: challenge-rewards
+- slug: sharpshooter-off-hand-holster
+  name_en: Sharpshooter Off-Hand Holster
+  group: challenge-rewards
+- slug: survivalist-bandolier
+  name_en: Survivalist Bandolier
+  group: challenge-rewards
+- slug: survivalist-gun-belt
+  name_en: Survivalist Gun Belt
+  group: challenge-rewards
+- slug: survivalist-holster
+  name_en: Survivalist Holster
+  group: challenge-rewards
+- slug: survivalist-off-hand-holster
+  name_en: Survivalist Off-Hand Holster
+  group: challenge-rewards
+- slug: weapons-expert-bandolier
+  name_en: Weapons Expert Bandolier
+  group: challenge-rewards
+- slug: weapons-expert-gun-belt
+  name_en: Weapons Expert Gun Belt
+  group: challenge-rewards
+- slug: weapons-expert-holster
+  name_en: Weapons Expert Holster
+  group: challenge-rewards
+- slug: weapons-expert-off-hand-holster
+  name_en: Weapons Expert Off-Hand Holster
+  group: challenge-rewards
