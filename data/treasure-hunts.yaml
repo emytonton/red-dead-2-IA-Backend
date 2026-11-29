@@ -1,0 +1,46 @@
+# Caças ao tesouro (sequências de mapas). Para os 100% basta concluir uma sequência.
+# "parts" = quantidade de mapas da sequência, contada nas seções "First/Second... Map" da wiki.
+# Fonte: Red Dead Wiki, "Treasure Map" e a página de cada mapa, CC BY-SA 3.0.
+
+category: treasure_hunt
+source:
+  url: https://reddead.fandom.com/wiki/Treasure_Map
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: jack-hall-gang-treasure
+  name_en: Jack Hall Gang Treasure
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/Jack_Hall_Gang_Map
+- slug: poisonous-trail-treasure
+  name_en: Poisonous Trail Treasure
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/Poisonous_Trail_Treasure_Map
+- slug: high-stakes-treasure
+  name_en: High Stakes Treasure
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/High_Stakes_Treasure_Map
+- slug: landmarks-of-riches
+  name_en: Landmarks of Riches
+  parts: 4
+  source_url: https://reddead.fandom.com/wiki/Landmarks_of_Riches_Map
+- slug: the-elemental-trail
+  name_en: The Elemental Trail
+  parts: 3
+  source_url: https://reddead.fandom.com/wiki/The_Elemental_Trail_Map
+- slug: mended-map-torn-treasure-map
+  name_en: Mended Map (Torn Treasure Map)
+  parts: 2
+  source_url: https://reddead.fandom.com/wiki/Mended_Map
+- slug: sketched-map
+  name_en: Sketched Map
+  parts: 1
+  description_en: Not counted as a treasure map by the game (it is under 'Maps'), so it does not count
+    for the Explorer challenges.
+  source_url: https://reddead.fandom.com/wiki/Sketched_Map
+- slug: le-tresor-des-morts
+  name_en: Le Tresor des Morts
+  parts: 2
+  description_en: Pre-order bonus of the digital version.
+  tags:
+  - exclusive
+  source_url: https://reddead.fandom.com/wiki/Le_Tresor_des_Morts_Map
