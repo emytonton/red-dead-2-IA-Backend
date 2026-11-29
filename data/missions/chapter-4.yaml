@@ -1,0 +1,117 @@
+# Missões da história de Red Dead Redemption 2.
+# Fonte: Red Dead Wiki (Fandom), "Missions in Redemption 2" e "Missões em Redemption II" (PT-BR),
+# licença CC BY-SA 3.0. "order" é a ordem sugerida (primeira aparição na árvore de missões da wiki);
+# a história tem ramificações e várias missões podem ser feitas em outra ordem.
+
+category: mission
+source:
+  url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
+  license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+items:
+- slug: the-joys-of-civilization
+  name_en: The Joys of Civilization
+  name_pt: Os Prazeres da Civilização
+  chapter: chapter-4
+  order: 1
+  source_url: https://reddead.fandom.com/wiki/The_Joys_of_Civilization
+- slug: no-no-and-thrice-no
+  name_en: No, No and Thrice, No
+  name_pt: Não, não e Três Vezes não
+  chapter: chapter-4
+  order: 2
+  source_url: https://reddead.fandom.com/wiki/No,_No_and_Thrice,_No
+- slug: angelo-bronte-a-man-of-honor
+  name_en: Angelo Bronte, A Man of Honor
+  name_pt: Angelo Bronte, um Homem de Honra
+  chapter: chapter-4
+  order: 3
+  source_url: https://reddead.fandom.com/wiki/Angelo_Bronte,_A_Man_of_Honor
+- slug: help-a-brother-out
+  name_en: Help a Brother Out
+  name_pt: Ajudando um Irmão
+  chapter: chapter-4
+  order: 4
+  tags:
+  - honor
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Help_a_Brother_Out
+- slug: horsemen-apocalypses
+  name_en: Horsemen, Apocalypses
+  name_pt: Cavaleiros, Apocalipses
+  chapter: chapter-4
+  order: 5
+  source_url: https://reddead.fandom.com/wiki/Horsemen,_Apocalypses
+- slug: urban-pleasures
+  name_en: Urban Pleasures
+  name_pt: Prazeres Urbanos
+  chapter: chapter-4
+  order: 6
+  source_url: https://reddead.fandom.com/wiki/Urban_Pleasures
+- slug: country-pursuits
+  name_en: Country Pursuits
+  name_pt: Um Passeio pelo Pântano
+  chapter: chapter-4
+  order: 7
+  source_url: https://reddead.fandom.com/wiki/Country_Pursuits
+- slug: revenge-is-a-dish-best-eaten
+  name_en: Revenge is a Dish Best Eaten
+  name_pt: A Vingança é um Prato que se Come
+  chapter: chapter-4
+  order: 8
+  source_url: https://reddead.fandom.com/wiki/Revenge_is_a_Dish_Best_Eaten
+- slug: banking-the-old-american-art
+  name_en: Banking, The Old American Art
+  name_pt: Investimentos, a Velha Arte Americana
+  chapter: chapter-4
+  order: 9
+  source_url: https://reddead.fandom.com/wiki/Banking,_The_Old_American_Art
+- slug: the-gilded-cage
+  name_en: The Gilded Cage
+  name_pt: Gaiatos na Gaiola
+  chapter: chapter-4
+  order: 10
+  source_url: https://reddead.fandom.com/wiki/The_Gilded_Cage
+- slug: fatherhood-and-other-dreams
+  name_en: Fatherhood and Other Dreams
+  name_pt: Paternidade e Outros Sonhos
+  chapter: chapter-4
+  order: 11
+  tags:
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Fatherhood_and_Other_Dreams
+- slug: a-fine-night-of-debauchery
+  name_en: A Fine Night of Debauchery
+  name_pt: Uma Noite Debochada
+  chapter: chapter-4
+  order: 12
+  source_url: https://reddead.fandom.com/wiki/A_Fine_Night_of_Debauchery
+- slug: american-fathers-i
+  name_en: American Fathers I
+  name_pt: Pais Americanos - Parte I
+  chapter: chapter-4
+  order: 13
+  source_url: https://reddead.fandom.com/wiki/American_Fathers_I
+- slug: american-fathers-ii
+  name_en: American Fathers II
+  name_pt: Pais Americanos - Parte II
+  chapter: chapter-4
+  order: 14
+  source_url: https://reddead.fandom.com/wiki/American_Fathers_II
+- slug: brothers-and-sisters-one-and-all
+  name_en: Brothers and Sisters, One and All
+  name_pt: Irmãos e Irmãs, sem Exceção
+  chapter: chapter-4
+  order: 15
+  tags:
+  - honor
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Brothers_and_Sisters,_One_and_All
+- slug: money-lending-and-other-sins-v
+  name_en: Money Lending and Other Sins V
+  name_pt: Agiotagem e Outros Pecados - Parte V
+  chapter: chapter-4
+  order: 16
+  tags:
+  - honor
+  - optional
+  source_url: https://reddead.fandom.com/wiki/Money_Lending_and_Other_Sins_V
