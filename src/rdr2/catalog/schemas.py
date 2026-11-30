@@ -18,6 +18,15 @@ class CategorySummary(ApiModel):
     groups: list[GroupSummary]
 
 
+class StepOut(ApiModel):
+    id: int
+    slug: str
+    name_en: str
+    name_pt: str
+    optional: bool
+    required_count: int
+
+
 class ItemOut(ApiModel):
     id: int
     category: Category
@@ -34,3 +43,4 @@ class ItemOut(ApiModel):
     target: int | None
     tags: list[str]
     source_url: str | None
+    steps: list[StepOut]
