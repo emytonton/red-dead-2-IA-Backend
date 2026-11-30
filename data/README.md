@@ -45,8 +45,20 @@ O CI roda a mesma validação (e `tests/test_dataset_files.py`, que confere as c
 | `chapter` / `order` | Capítulo e ordem (missões: ordem sugerida; desafios: nível; colecionáveis: número) |
 | `parts` | Quantidade de partes (missões de estranhos) ou de mapas (caças ao tesouro) |
 | `target` | Quantidade exigida (requisitos de 100%) |
+| `steps` | No arquivo: etapas dos itens (`slug`, nomes, `optional`). No item: subconjunto delas. Sem etapas, o item tem uma etapa única implícita |
 | `tags` | `optional`, `honor`, `cutscene`, `legendary`, `mission_specific`, `exclusive` (edição especial/pré-venda), `unverified` (fontes divergem) |
 | `source_url` | Página de origem |
+
+## Etapas
+
+| Categoria | Etapas | Fonte |
+|---|---|---|
+| Animais | estudado, esfolado ou depenado (cães e gatos: só estudado) | troféus "Zoologist" e "Skin Deep"; Red Dead Wiki ("Missable Content", "Skinning": domésticos não são esfolados) |
+| Cavalos | estudado, montado, vínculo nível 4 | gtabase (estudar); wiki "100% Completion" (montar todas as raças, vínculo 4) |
+| Missões | concluída, medalha de ouro (opcional; cenas não têm) | wiki "100% Completion" |
+| Peixes | pescado; lendários também "enviado ao Jeremy Gill" | gtabase; wiki "Fishing" |
+
+As etapas são adicionadas por um script depois de gerar os YAML. "Rastrear" e "matar" (citados pela wiki para encher o compêndio) não viraram etapas porque as fontes não dizem para quais animais valem; dá para incluir se for confirmado no jogo.
 
 ## Fontes e licença
 
