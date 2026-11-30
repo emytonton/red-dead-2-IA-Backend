@@ -54,3 +54,20 @@ def test_invalid_query_is_rejected(client: TestClient) -> None:
     assert client.get("/catalog/items", params={"category": "nope"}).status_code == 422
     assert client.get("/catalog/items", params={"limit": 501}).status_code == 422
     assert client.get("/catalog/items", params={"group": "DROP TABLE"}).status_code == 422
+
+
+def test_items_include_steps(client: TestClient) -> None:
+    horse = client.get("/catalog/items", params={"category": "horse", "limit": 1}).json()["items"][
+        0
+    ]
+    assert [(s["slug"], s["name_pt"]) for s in horse["steps"]] == [
+        ("study", "Estudado"),
+        ("ride", "Montado"),
+        ("bond", "Vínculo nível 4"),
+    ]
+    plant = client.get("/catalog/items", params={"category": "plant", "limit": 1}).json()["items"][
+        0
+    ]
+    assert [(s["slug"], s["optional"], s["required_count"]) for s in plant["steps"]] == [
+        ("done", False, 1)
+    ]

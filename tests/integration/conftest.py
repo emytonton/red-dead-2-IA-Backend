@@ -69,7 +69,7 @@ async def _clear_user_data() -> None:
     assert DATABASE_URL
     engine = create_async_engine(DATABASE_URL)
     async with engine.begin() as conn:
-        await conn.execute(text("TRUNCATE user_progress, user_settings"))
+        await conn.execute(text("TRUNCATE user_step_progress, user_settings"))
     await engine.dispose()
 
 

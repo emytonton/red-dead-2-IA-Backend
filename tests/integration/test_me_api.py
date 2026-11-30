@@ -28,16 +28,17 @@ def test_settings_validation(client: TestClient, make_token: TokenFactory) -> No
 def test_export_and_delete(client: TestClient, make_token: TokenFactory) -> None:
     user_id = uuid.uuid4()
     headers = auth(make_token(user_id))
-    plant = client.get("/catalog/items", params={"category": "plant", "limit": 1}).json()["items"][
-        0
-    ]
+    page = client.get("/catalog/items", params={"category": "plant", "limit": 1}).json()
+    plant = page["items"][0]
     client.put(f"/progress/items/{plant['id']}", headers=headers)
     client.put("/me/settings", headers=headers, json={"current_chapter": "chapter-2"})
 
     export = client.get("/me/export", headers=headers).json()
     assert export["user_id"] == str(user_id)
     assert export["settings"]["current_chapter"] == "chapter-2"
-    assert [(p["category"], p["slug"]) for p in export["progress"]] == [("plant", plant["slug"])]
+    assert [(p["category"], p["slug"], p["step"]) for p in export["progress"]] == [
+        ("plant", plant["slug"], "done")
+    ]
 
     assert client.delete("/me", headers=headers).status_code == 204
     after = client.get("/me/export", headers=headers).json()
