@@ -23,6 +23,7 @@ data/
   treasure-hunts.yaml               sequências de mapas do tesouro (8)
   points-of-interest.yaml           pontos de interesse (50)
   completion-requirements.yaml      requisitos para os 100% (35)
+  characters.yaml                   personagens com foto na wiki (372; só enciclopédia, sem progresso)
 ```
 
 Validar:
