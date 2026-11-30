@@ -20,6 +20,7 @@ class SettingsOut(SettingsIn):
 class ExportedProgress(ApiModel):
     category: Category
     slug: str
+    step: str
     count: int
     updated_at: datetime
 
