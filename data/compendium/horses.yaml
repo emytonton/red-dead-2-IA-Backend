@@ -6,6 +6,16 @@ category: horse
 source:
   url: https://www.powerpyx.com/red-dead-redemption-2-full-compendium/
   license: Lista de nomes (fatos) conferida na fonte; nenhum texto copiado
+steps:
+- slug: study
+  name_en: Studied
+  name_pt: Estudado
+- slug: ride
+  name_en: Ridden
+  name_pt: Montado
+- slug: bond
+  name_en: Bonding level 4
+  name_pt: Vínculo nível 4
 items:
 - slug: american-paint
   name_en: American Paint
