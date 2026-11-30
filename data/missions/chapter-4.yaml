@@ -7,6 +7,14 @@ category: mission
 source:
   url: https://reddead.fandom.com/wiki/Missions_in_Redemption_2
   license: CC BY-SA 3.0 (Red Dead Wiki, Fandom)
+steps:
+- slug: complete
+  name_en: Completed
+  name_pt: Concluída
+- slug: gold-medal
+  name_en: Gold medal
+  name_pt: Medalha de ouro
+  optional: true
 items:
 - slug: the-joys-of-civilization
   name_en: The Joys of Civilization
