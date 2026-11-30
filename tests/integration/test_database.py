@@ -101,6 +101,19 @@ def test_seed_reports_and_prunes_stale_items_and_steps(database: str, tmp_path: 
     assert asyncio.run(_counts(database)) == _expected()
 
 
+def test_prune_only_stale_step(database: str) -> None:
+    asyncio.run(
+        _execute(
+            database,
+            "INSERT INTO catalog_step (item_id, slug, name_en, name_pt, position) "
+            "SELECT id, 'extra', 'Extra', 'Extra', 99 FROM catalog_item "
+            "WHERE category = 'gang' AND slug = 'laramie-gang'",
+        )
+    )
+    assert asyncio.run(_seed(database, DATA, prune=True)) == ["gang/laramie-gang#extra"]
+    assert asyncio.run(_counts(database)) == _expected()
+
+
 def test_seed_cli(
     database: str,
     tmp_path: Path,
