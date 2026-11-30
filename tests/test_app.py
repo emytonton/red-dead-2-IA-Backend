@@ -1,3 +1,4 @@
+import pytest
 from fastapi.testclient import TestClient
 
 from rdr2.core.config import Environment, Settings
@@ -33,8 +34,15 @@ def test_body_too_large_rejected(settings: Settings) -> None:
 
 
 def test_production_hides_docs_and_sets_hsts() -> None:
-    production = Settings(environment=Environment.PRODUCTION)
+    production = Settings(
+        environment=Environment.PRODUCTION, supabase_url="https://example.supabase.co"
+    )
     with TestClient(create_app(production)) as client:
         assert client.get("/docs").status_code == 404
         assert client.get("/openapi.json").status_code == 404
         assert "strict-transport-security" in client.get("/health").headers
+
+
+def test_production_requires_supabase_url() -> None:
+    with pytest.raises(RuntimeError, match="RDR2_SUPABASE_URL"):
+        create_app(Settings(environment=Environment.PRODUCTION))
