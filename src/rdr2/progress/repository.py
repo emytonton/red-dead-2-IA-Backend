@@ -23,7 +23,7 @@ async def list_entries(
 ) -> Sequence[tuple[UserProgress, CatalogItem]]:
     stmt = apply_filters(select(CatalogItem), filters).add_columns(UserProgress)
     stmt = stmt.join(UserProgress, _join_user(user_id)).order_by(*ORDERING)
-    return [(progress, item) for item, progress in (await session.execute(stmt)).tuples()]
+    return [(progress, item) for item, progress in (await session.execute(stmt)).all()]
 
 
 async def get_entry(session: AsyncSession, user_id: uuid.UUID, item_id: int) -> UserProgress | None:
@@ -66,7 +66,7 @@ async def summary(session: AsyncSession, user_id: uuid.UUID) -> Sequence[tuple[s
         .outerjoin(UserProgress, _join_user(user_id))
         .group_by(CatalogItem.category)
     )
-    return (await session.execute(stmt)).tuples().all()
+    return (await session.execute(stmt)).all()
 
 
 async def missing(

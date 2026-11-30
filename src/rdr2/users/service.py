@@ -46,7 +46,7 @@ async def export_data(session: AsyncSession, user_id: uuid.UUID) -> DataExport:
         settings=await get_settings(session, user_id),
         progress=[
             ExportedProgress(category=category, slug=slug, count=count, updated_at=updated_at)
-            for category, slug, count, updated_at in rows.tuples()
+            for category, slug, count, updated_at in rows.all()
         ],
     )
 

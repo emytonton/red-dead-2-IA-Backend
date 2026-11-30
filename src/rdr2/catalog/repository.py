@@ -65,7 +65,7 @@ async def count_by_category(session: AsyncSession) -> dict[str, int]:
     rows = await session.execute(
         select(CatalogItem.category, func.count()).group_by(CatalogItem.category)
     )
-    return dict(rows.tuples().all())
+    return dict(rows.all())
 
 
 async def groups_with_counts(session: AsyncSession) -> Sequence[tuple[CatalogGroup, int]]:
@@ -75,4 +75,4 @@ async def groups_with_counts(session: AsyncSession) -> Sequence[tuple[CatalogGro
         .group_by(CatalogGroup.id)
         .order_by(CatalogGroup.category, func.min(CatalogItem.position))
     )
-    return rows.tuples().all()
+    return rows.all()
