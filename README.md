@@ -55,14 +55,17 @@ uv run uvicorn rdr2.main:app --reload
 | `GET /catalog/categories` | não | Categorias com totais e grupos |
 | `GET /catalog/items` | não | Itens com filtros (`category`, `group`, `chapter`, `q`) e paginação |
 | `GET /catalog/items/{id}` | não | Um item |
-| `GET /progress/summary` | sim | % por categoria e geral |
-| `GET /progress/items` | sim | Itens marcados pelo usuário |
+| `GET /progress/summary` | sim | % por categoria e geral (itens e etapas) |
+| `GET /progress/items` | sim | Itens com alguma etapa marcada, com o estado de cada etapa |
 | `GET /progress/missing` | sim | O que falta, com os mesmos filtros do catálogo |
-| `PUT/DELETE /progress/items/{id}` | sim | Marca/desmarca (idempotente); `count` para requisitos com quantidade |
+| `PUT/DELETE /progress/items/{id}` | sim | Marca as etapas obrigatórias / desmarca todas (idempotente); `count` para requisitos com quantidade |
+| `PUT/DELETE /progress/steps/{id}` | sim | Marca/desmarca uma etapa (ex.: animal "estudado"); devolve o progresso do item |
 | `POST /progress/bulk` | sim | Marca/desmarca até 500 itens de uma vez |
 | `GET/PUT /me/settings` | sim | Capítulo atual (anti-spoiler) e idioma |
 | `GET /me/export` | sim | Exporta os dados do usuário (LGPD) |
 | `DELETE /me` | sim | Apaga progresso e preferências (LGPD) |
+
+Cada item tem etapas (`steps` no catálogo): animais "estudado" e "esfolado", cavalos "estudado", "montado" e "vínculo nível 4", missões "concluída" e "medalha de ouro" (opcional) etc. Itens sem etapas próprias têm uma etapa única (`done`). Um item está completo quando todas as etapas obrigatórias estão feitas.
 
 O login é feito no front pelo Supabase Auth; a API recebe `Authorization: Bearer <access token>` e valida assinatura (JWKS do projeto), expiração, emissor e audiência. O usuário é sempre o `sub` do token.
 
@@ -74,7 +77,8 @@ A documentação interativa fica em http://localhost:8000/docs (desativada em pr
 uv run ruff format --check .
 uv run ruff check .
 uv run mypy src tests
-uv run pytest --cov   # integração roda se RDR2_TEST_DATABASE_URL estiver definida
+uv run pytest --cov   # integração roda se RDR2_TEST_DATABASE_URL estiver definida;
+                      # o CI exige 100% de cobertura (linhas e ramos)
 uv run pip-audit
 ```
 

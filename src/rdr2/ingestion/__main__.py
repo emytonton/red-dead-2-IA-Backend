@@ -47,10 +47,13 @@ async def _seed(root: Path, *, prune: bool) -> int:
     finally:
         await engine.dispose()
 
-    print(f"Catálogo atualizado: {report.groups} grupo(s), {report.items} item(ns).")
+    print(
+        f"Catálogo atualizado: {report.groups} grupo(s), {report.items} item(ns), "
+        f"{report.steps} etapa(s)."
+    )
     if report.stale:
         action = "removidos" if report.pruned else "mantidos (use --prune para remover)"
-        print(f"{len(report.stale)} item(ns) fora do dataset {action}:")
+        print(f"{len(report.stale)} item(ns)/etapa(s) fora do dataset {action}:")
         for key in report.stale:
             print(f"  - {key}")
     return 0
@@ -66,16 +69,14 @@ def main(argv: list[str] | None = None) -> int:
     seed.add_argument(
         "--prune",
         action="store_true",
-        help="remove itens que saíram do dataset (apaga o progresso dos usuários neles)",
+        help="remove itens e etapas que saíram do dataset (apaga o progresso dos usuários neles)",
     )
 
     args = parser.parse_args(argv)
     if args.command == "validate":
         return _validate(args.root)
-    if args.command == "seed":
-        return asyncio.run(_seed(args.root, prune=args.prune))
-    parser.error(f"comando desconhecido: {args.command}")
-    return 2
+    # Os subcomandos são obrigatórios e o argparse rejeita qualquer outro: aqui só sobra "seed".
+    return asyncio.run(_seed(args.root, prune=args.prune))
 
 
 if __name__ == "__main__":

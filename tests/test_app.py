@@ -46,3 +46,32 @@ def test_production_hides_docs_and_sets_hsts() -> None:
 def test_production_requires_supabase_url() -> None:
     with pytest.raises(RuntimeError, match="RDR2_SUPABASE_URL"):
         create_app(Settings(environment=Environment.PRODUCTION))
+
+
+def test_invalid_content_length_rejected(client: TestClient) -> None:
+    response = client.post("/health", headers={"Content-Length": "abc"}, content=b"")
+    assert response.status_code == 400
+
+
+def test_small_body_passes_size_check(client: TestClient) -> None:
+    # Passa pelo middleware e chega no roteamento (POST não existe em /health).
+    assert client.post("/health", content=b"{}").status_code == 405
+
+
+def test_unhandled_errors_hide_details(settings: Settings) -> None:
+    app = create_app(settings)
+
+    @app.get("/boom")
+    async def boom() -> None:
+        raise RuntimeError("segredo interno")
+
+    with TestClient(app, raise_server_exceptions=False) as client:
+        response = client.get("/boom")
+    assert response.status_code == 500
+    assert response.json() == {"detail": "Erro interno."}
+
+
+def test_protected_routes_need_auth_configured(client: TestClient) -> None:
+    # Fora de produção, sem RDR2_SUPABASE_URL, rotas protegidas respondem 503 (nunca liberam).
+    response = client.get("/progress/summary", headers={"Authorization": "Bearer x"})
+    assert response.status_code == 503

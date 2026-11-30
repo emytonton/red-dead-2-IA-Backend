@@ -11,6 +11,10 @@ def item(client: TestClient, category: str, slug: str) -> dict[str, Any]:
     return next(i for i in page["items"] if i["slug"] == slug)
 
 
+def step_id(entry: dict[str, Any], slug: str) -> int:
+    return next(int(s["id"]) for s in entry["steps"] if s["slug"] == slug)
+
+
 def test_mark_and_unmark_item(client: TestClient, make_token: TokenFactory) -> None:
     headers = auth(make_token())
     mission = item(client, "mission", "outlaws-from-the-west")
@@ -18,14 +22,60 @@ def test_mark_and_unmark_item(client: TestClient, make_token: TokenFactory) -> N
     first = client.put(f"/progress/items/{mission['id']}", headers=headers)
     again = client.put(f"/progress/items/{mission['id']}", headers=headers)
     assert first.status_code == again.status_code == 200
-    assert again.json()["completed"] is True
-    assert again.json()["count"] == 1
+    body = again.json()
+    assert body["completed"] is True
+    # Marcar o item preenche as etapas obrigatórias; a medalha de ouro (opcional) fica de fora.
+    assert {s["slug"]: s["count"] for s in body["steps"]} == {"complete": 1, "gold-medal": 0}
 
     listed = client.get("/progress/items", headers=headers, params={"category": "mission"}).json()
     assert [p["item_id"] for p in listed] == [mission["id"]]
+    assert client.get("/progress/items", headers=headers, params={"category": "plant"}).json() == []
 
     assert client.delete(f"/progress/items/{mission['id']}", headers=headers).status_code == 204
     assert client.delete(f"/progress/items/{mission['id']}", headers=headers).status_code == 204
+    assert client.get("/progress/items", headers=headers).json() == []
+
+
+def test_animal_steps(client: TestClient, make_token: TokenFactory) -> None:
+    headers = auth(make_token())
+    wolf = item(client, "animal", "gray-wolf")
+    assert [s["slug"] for s in wolf["steps"]] == ["study", "skin"]
+
+    studied = client.put(f"/progress/steps/{step_id(wolf, 'study')}", headers=headers).json()
+    assert studied["item_id"] == wolf["id"]
+    assert studied["completed"] is False
+    assert [s["completed"] for s in studied["steps"]] == [True, False]
+
+    summary = client.get("/progress/summary", headers=headers).json()
+    animals = next(c for c in summary["categories"] if c["category"] == "animal")
+    assert (animals["completed"], animals["steps_completed"]) == (0, 1)
+    assert animals["steps_total"] == 2 * animals["total"] - 13  # cães e gatos só têm "estudar"
+
+    skinned = client.put(f"/progress/steps/{step_id(wolf, 'skin')}", headers=headers).json()
+    assert skinned["completed"] is True
+
+    removed = client.delete(f"/progress/steps/{step_id(wolf, 'skin')}", headers=headers)
+    assert removed.status_code == 204
+    assert client.get("/progress/items", headers=headers).json()[0]["completed"] is False
+
+
+def test_domestic_animals_only_need_study(client: TestClient, make_token: TokenFactory) -> None:
+    cat = item(client, "animal", "american-domestic-cat")
+    assert [s["slug"] for s in cat["steps"]] == ["study"]
+    done = client.put(f"/progress/steps/{step_id(cat, 'study')}", headers=auth(make_token()))
+    assert done.json()["completed"] is True
+
+
+def test_optional_step(client: TestClient, make_token: TokenFactory) -> None:
+    headers = auth(make_token())
+    mission = item(client, "mission", "eastward-bound")
+
+    medal = client.put(f"/progress/steps/{step_id(mission, 'gold-medal')}", headers=headers)
+    assert medal.json()["completed"] is False  # medalha sem concluir a missão não completa
+
+    client.put(f"/progress/items/{mission['id']}", headers=headers)
+    client.delete(f"/progress/items/{mission['id']}", headers=headers)
+    # Desmarcar o item limpa todas as etapas, inclusive a opcional.
     assert client.get("/progress/items", headers=headers).json() == []
 
 
@@ -33,28 +83,45 @@ def test_counted_requirement(client: TestClient, make_token: TokenFactory) -> No
     headers = auth(make_token())
     animals = item(client, "completion_requirement", "compendium-1")
     assert animals["target"] == 50
+    assert animals["steps"][0]["required_count"] == 50
 
     partial = client.put(f"/progress/items/{animals['id']}", headers=headers, json={"count": 20})
-    assert partial.json() == {**partial.json(), "count": 20, "completed": False}
+    assert partial.json()["completed"] is False
+    assert partial.json()["steps"][0]["count"] == 20
 
     too_many = client.put(f"/progress/items/{animals['id']}", headers=headers, json={"count": 51})
     assert too_many.status_code == 422
 
+    by_step = client.put(
+        f"/progress/steps/{animals['steps'][0]['id']}", headers=headers, json={"count": 30}
+    )
+    assert by_step.json()["steps"][0]["count"] == 30
+
     full = client.put(f"/progress/items/{animals['id']}", headers=headers)
-    assert full.json()["count"] == 50
+    assert full.json()["steps"][0]["count"] == 50
     assert full.json()["completed"] is True
 
 
-def test_plain_item_rejects_count_above_one(client: TestClient, make_token: TokenFactory) -> None:
+def test_count_validation(client: TestClient, make_token: TokenFactory) -> None:
+    headers = auth(make_token())
     plant = item(client, "plant", "yarrow")
-    response = client.put(
-        f"/progress/items/{plant['id']}", headers=auth(make_token()), json={"count": 2}
+    wolf = item(client, "animal", "gray-wolf")
+
+    above_one = client.put(f"/progress/items/{plant['id']}", headers=headers, json={"count": 2})
+    multi_step = client.put(f"/progress/items/{wolf['id']}", headers=headers, json={"count": 1})
+    step_above = client.put(
+        f"/progress/steps/{step_id(wolf, 'study')}", headers=headers, json={"count": 2}
     )
-    assert response.status_code == 422
+    assert [above_one.status_code, multi_step.status_code, step_above.status_code] == [422] * 3
+    assert "várias etapas" in multi_step.json()["detail"]
 
 
-def test_unknown_item(client: TestClient, make_token: TokenFactory) -> None:
-    assert client.put("/progress/items/999999", headers=auth(make_token())).status_code == 404
+def test_unknown_item_and_step(client: TestClient, make_token: TokenFactory) -> None:
+    headers = auth(make_token())
+    missing_item = client.put("/progress/items/999999", headers=headers)
+    missing_step = client.put("/progress/steps/999999", headers=headers)
+    assert missing_item.status_code == missing_step.status_code == 404
+    assert missing_step.json() == {"detail": "Etapas não encontradas: [999999]"}
 
 
 def test_summary_and_missing(client: TestClient, make_token: TokenFactory) -> None:
@@ -68,6 +135,7 @@ def test_summary_and_missing(client: TestClient, make_token: TokenFactory) -> No
     assert missions["completed"] == 3
     assert missions["percent"] == round(100 * 3 / missions["total"], 1)
     assert summary["completed"] == 3
+    assert summary["percent"] == round(100 * 3 / summary["total"], 1)
 
     missing = client.get(
         "/progress/missing", headers=headers, params={"chapter": "chapter-1"}
@@ -101,8 +169,20 @@ def test_bulk(client: TestClient, make_token: TokenFactory) -> None:
     undone = client.post("/progress/bulk", headers=headers, json={"unset": ids[:5]})
     assert undone.json() == {"updated": 0, "removed": 5}
 
+    # Marcar e desmarcar o mesmo item na mesma chamada: vale o "set".
+    both = client.post(
+        "/progress/bulk", headers=headers, json={"set": [{"item_id": ids[0]}], "unset": [ids[0]]}
+    )
+    assert both.json() == {"updated": 1, "removed": 0}
+
     unknown = client.post("/progress/bulk", headers=headers, json={"unset": [999999]})
     assert unknown.status_code == 404
+
+    wolf = item(client, "animal", "gray-wolf")
+    bad_count = client.post(
+        "/progress/bulk", headers=headers, json={"set": [{"item_id": wolf["id"], "count": 1}]}
+    )
+    assert bad_count.status_code == 422
 
     too_big = client.post("/progress/bulk", headers=headers, json={"unset": list(range(1, 502))})
     assert too_big.status_code == 422
@@ -121,8 +201,10 @@ def test_users_cannot_see_or_change_each_other(
     assert client.get("/me/export", headers=bob).json()["progress"] == []
 
     # Apagar com o token do Bob não mexe no progresso da Alice.
+    complete_step = step_id(mission, "complete")
     assert client.delete(f"/progress/items/{mission['id']}", headers=bob).status_code == 204
+    assert client.delete(f"/progress/steps/{complete_step}", headers=bob).status_code == 204
+    client.post("/progress/bulk", headers=bob, json={"unset": [mission["id"]]})
     client.delete("/me", headers=bob)
-    assert [p["item_id"] for p in client.get("/progress/items", headers=alice).json()] == [
-        mission["id"]
-    ]
+    alice_items = client.get("/progress/items", headers=alice).json()
+    assert [(p["item_id"], p["completed"]) for p in alice_items] == [(mission["id"], True)]

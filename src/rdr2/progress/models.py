@@ -1,4 +1,4 @@
-"""Progresso do usuário: uma linha por item marcado."""
+"""Progresso do usuário: uma linha por etapa marcada."""
 
 import uuid
 from datetime import datetime
@@ -9,19 +9,20 @@ from sqlalchemy.orm import Mapped, mapped_column
 from rdr2.db.base import Base
 
 
-class UserProgress(Base):
-    """Item marcado pelo usuário.
+class UserStepProgress(Base):
+    """Etapa marcada pelo usuário.
 
-    `count` guarda quantas unidades foram feitas. Para itens sem `target` é sempre 1; para
-    requisitos de 100% com quantidade (ex.: "descubra 50 animais") vai de 1 até o `target`.
+    `count` guarda quantas unidades foram feitas: 1 na maioria das etapas; até o `required_count`
+    em requisitos com quantidade (ex.: "descubra 50 animais"). Um item está completo quando todas
+    as suas etapas obrigatórias têm `count >= required_count`.
     """
 
-    __tablename__ = "user_progress"
+    __tablename__ = "user_step_progress"
     __table_args__ = (CheckConstraint("count >= 1", name="count_positive"),)
 
     user_id: Mapped[uuid.UUID] = mapped_column(primary_key=True)
-    item_id: Mapped[int] = mapped_column(
-        ForeignKey("catalog_item.id", ondelete="CASCADE"), primary_key=True, index=True
+    step_id: Mapped[int] = mapped_column(
+        ForeignKey("catalog_step.id", ondelete="CASCADE"), primary_key=True, index=True
     )
     count: Mapped[int] = mapped_column(default=1)
     updated_at: Mapped[datetime] = mapped_column(

@@ -16,12 +16,12 @@ from rdr2.progress.schemas import BulkIn, BulkOut, ProgressIn, ProgressOut, Prog
 
 router = APIRouter(prefix="/progress", tags=["progress"])
 
-ItemPath = Annotated[int, Path(ge=1)]
+IdPath = Annotated[int, Path(ge=1)]
 
 
-def _bad_request(exc: Exception) -> HTTPException:
-    if isinstance(exc, service.ItemNotFoundError):
-        return HTTPException(status.HTTP_404_NOT_FOUND, f"Itens não encontrados: {exc.item_ids}")
+def _http_error(exc: service.NotFoundError | service.InvalidCountError) -> HTTPException:
+    if isinstance(exc, service.NotFoundError):
+        return HTTPException(status.HTTP_404_NOT_FOUND, str(exc))
     return HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, str(exc))
 
 
@@ -53,17 +53,36 @@ async def missing(
 
 @router.put("/items/{item_id}")
 async def set_item(
-    session: SessionDep, user: CurrentUser, item_id: ItemPath, data: ProgressIn | None = None
+    session: SessionDep, user: CurrentUser, item_id: IdPath, data: ProgressIn | None = None
 ) -> ProgressOut:
+    """Marca todas as etapas obrigatórias do item."""
     try:
-        return await service.set_progress(session, user.id, item_id, data or ProgressIn())
-    except (service.ItemNotFoundError, service.InvalidCountError) as exc:
-        raise _bad_request(exc) from exc
+        return await service.set_item(session, user.id, item_id, data or ProgressIn())
+    except (service.NotFoundError, service.InvalidCountError) as exc:
+        raise _http_error(exc) from exc
 
 
 @router.delete("/items/{item_id}", status_code=status.HTTP_204_NO_CONTENT)
-async def clear_item(session: SessionDep, user: CurrentUser, item_id: ItemPath) -> Response:
-    await service.clear_progress(session, user.id, item_id)
+async def clear_item(session: SessionDep, user: CurrentUser, item_id: IdPath) -> Response:
+    """Desmarca todas as etapas do item (inclusive as opcionais)."""
+    await service.clear_item(session, user.id, item_id)
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
+
+
+@router.put("/steps/{step_id}")
+async def set_step(
+    session: SessionDep, user: CurrentUser, step_id: IdPath, data: ProgressIn | None = None
+) -> ProgressOut:
+    """Marca uma etapa e devolve o progresso do item dela."""
+    try:
+        return await service.set_step(session, user.id, step_id, data or ProgressIn())
+    except (service.NotFoundError, service.InvalidCountError) as exc:
+        raise _http_error(exc) from exc
+
+
+@router.delete("/steps/{step_id}", status_code=status.HTTP_204_NO_CONTENT)
+async def clear_step(session: SessionDep, user: CurrentUser, step_id: IdPath) -> Response:
+    await service.clear_step(session, user.id, step_id)
     return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
@@ -71,5 +90,5 @@ async def clear_item(session: SessionDep, user: CurrentUser, item_id: ItemPath) 
 async def bulk(session: SessionDep, user: CurrentUser, data: BulkIn) -> BulkOut:
     try:
         return await service.bulk(session, user.id, data)
-    except (service.ItemNotFoundError, service.InvalidCountError) as exc:
-        raise _bad_request(exc) from exc
+    except (service.NotFoundError, service.InvalidCountError) as exc:
+        raise _http_error(exc) from exc

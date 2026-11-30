@@ -68,12 +68,21 @@ groups:
   name_en: Steelhead Trout
   name_pt: Truta-Arco-Íris
   source_url: https://reddead.fandom.com/wiki/Steelhead_Trout
+steps:
+- slug: catch
+  name_en: Caught
+  name_pt: Pescado
+- slug: mail
+  name_en: Mailed to Jeremy Gill
+  name_pt: Enviado ao Jeremy Gill
 items:
 - slug: bluegill
   name_en: Bluegill
   name_pt: Perca-Sol de Guelras Azuis
   group: bluegill
   source_url: https://reddead.fandom.com/wiki/Bluegill
+  steps:
+  - catch
 - slug: legendary-bluegill
   name_en: Legendary Bluegill
   group: bluegill
@@ -85,6 +94,8 @@ items:
   name_pt: Peixe-Gato-Cabeçudo
   group: bullhead-catfish
   source_url: https://reddead.fandom.com/wiki/Bullhead_Catfish
+  steps:
+  - catch
 - slug: legendary-bullhead-catfish
   name_en: Legendary Bullhead Catfish
   group: bullhead-catfish
@@ -96,6 +107,8 @@ items:
   name_pt: Lúcio-Negro
   group: chain-pickerel
   source_url: https://reddead.fandom.com/wiki/Chain_Pickerel
+  steps:
+  - catch
 - slug: legendary-chain-pickerel
   name_en: Legendary Chain Pickerel
   group: chain-pickerel
@@ -107,6 +120,8 @@ items:
   name_pt: Bagre-Americano
   group: channel-catfish
   source_url: https://reddead.fandom.com/wiki/Channel_Catfish
+  steps:
+  - catch
 - slug: legendary-channel-catfish
   name_en: Legendary Channel Catfish
   group: channel-catfish
@@ -118,6 +133,8 @@ items:
   name_pt: Esturjão-de-Lago
   group: lake-sturgeon
   source_url: https://reddead.fandom.com/wiki/Lake_Sturgeon
+  steps:
+  - catch
 - slug: legendary-lake-sturgeon
   name_en: Legendary Lake Sturgeon
   group: lake-sturgeon
@@ -129,6 +146,8 @@ items:
   name_pt: Achigã
   group: largemouth-bass
   source_url: https://reddead.fandom.com/wiki/Largemouth_Bass
+  steps:
+  - catch
 - slug: legendary-largemouth-bass
   name_en: Legendary Largemouth Bass
   group: largemouth-bass
@@ -140,6 +159,8 @@ items:
   name_pt: Boca-de-Jacaré
   group: longnose-gar
   source_url: https://reddead.fandom.com/wiki/Longnose_Gar
+  steps:
+  - catch
 - slug: legendary-longnose-gar
   name_en: Legendary Longnose Gar
   group: longnose-gar
@@ -151,6 +172,8 @@ items:
   name_pt: Lúcio-Almiscarado
   group: muskie
   source_url: https://reddead.fandom.com/wiki/Muskie
+  steps:
+  - catch
 - slug: legendary-muskie
   name_en: Legendary Muskie
   group: muskie
@@ -162,6 +185,8 @@ items:
   name_pt: Lúcio
   group: northern-pike
   source_url: https://reddead.fandom.com/wiki/Northern_Pike
+  steps:
+  - catch
 - slug: legendary-northern-pike
   name_en: Legendary Northern Pike
   group: northern-pike
@@ -173,6 +198,8 @@ items:
   name_pt: Perca
   group: perch
   source_url: https://reddead.fandom.com/wiki/Perch
+  steps:
+  - catch
 - slug: legendary-perch
   name_en: Legendary Perch
   group: perch
@@ -184,6 +211,8 @@ items:
   name_pt: Lúcio-Colorado
   group: redfin-pickerel
   source_url: https://reddead.fandom.com/wiki/Redfin_Pickerel
+  steps:
+  - catch
 - slug: legendary-redfin-pickerel
   name_en: Legendary Redfin Pickerel
   group: redfin-pickerel
@@ -195,6 +224,8 @@ items:
   name_pt: Achigã-da-Rocha
   group: rock-bass
   source_url: https://reddead.fandom.com/wiki/Rock_Bass
+  steps:
+  - catch
 - slug: legendary-rock-bass
   name_en: Legendary Rock Bass
   group: rock-bass
@@ -206,6 +237,8 @@ items:
   name_pt: Achigã-Boca-Pequena
   group: smallmouth-bass
   source_url: https://reddead.fandom.com/wiki/Smallmouth_Bass
+  steps:
+  - catch
 - slug: legendary-smallmouth-bass
   name_en: Legendary Smallmouth Bass
   group: smallmouth-bass
@@ -217,6 +250,8 @@ items:
   name_pt: Salmão-Vermelho
   group: sockeye-salmon
   source_url: https://reddead.fandom.com/wiki/Sockeye_Salmon
+  steps:
+  - catch
 - slug: legendary-sockeye-salmon
   name_en: Legendary Sockeye Salmon
   group: sockeye-salmon
@@ -228,6 +263,8 @@ items:
   name_pt: Truta-Arco-Íris
   group: steelhead-trout
   source_url: https://reddead.fandom.com/wiki/Steelhead_Trout
+  steps:
+  - catch
 - slug: legendary-steelhead-trout
   name_en: Legendary Steelhead Trout
   group: steelhead-trout

@@ -93,3 +93,65 @@ def test_order_is_unique_per_group() -> None:
         DatasetFile.model_validate(
             {**challenge, "groups": groups, "items": [rank("b1", "bandit"), rank("b2", "bandit")]}
         )
+
+
+STEPS = [
+    {"slug": "study", "name_en": "Studied", "name_pt": "Estudado"},
+    {"slug": "skin", "name_en": "Skinned", "name_pt": "Esfolado"},
+    {"slug": "bonus", "name_en": "Bonus", "name_pt": "Bônus", "optional": True},
+]
+
+
+def animal_file(items: list[dict[str, Any]], **extra: Any) -> dict[str, Any]:
+    return {
+        "category": "animal",
+        "source": SOURCE,
+        "groups": [{"slug": "wolf", "name_en": "Wolf"}],
+        "steps": STEPS,
+        "items": items,
+        **extra,
+    }
+
+
+def wolf(slug: str = "gray-wolf", **extra: Any) -> dict[str, Any]:
+    return {"slug": slug, "name_en": "Gray Wolf", "name_pt": "Lobo", "group": "wolf", **extra}
+
+
+def test_steps_default_override_and_implicit() -> None:
+    file = DatasetFile.model_validate(animal_file([wolf(), wolf("dog", steps=["study"])]))
+    assert [s.slug for s in file.steps_for(file.items[0])] == ["study", "skin", "bonus"]
+    assert [s.slug for s in file.steps_for(file.items[1])] == ["study"]
+
+    plain = DatasetFile.model_validate(
+        {"category": "mission", "source": SOURCE, "items": [mission("a", 1)]}
+    )
+    assert [s.slug for s in plain.steps_for(plain.items[0])] == ["done"]
+
+
+@pytest.mark.parametrize(
+    ("data", "message"),
+    [
+        (animal_file([wolf()], steps=[*STEPS, STEPS[0]]), r"etapas repetidas: \['study'\]"),
+        (animal_file([wolf()], steps=[STEPS[2]]), "pelo menos uma etapa obrigatória"),
+        (animal_file([wolf(steps=["fly"])]), r"etapas desconhecidas \['fly'\]"),
+        (animal_file([wolf(steps=["bonus"])]), "gray-wolf: precisa de pelo menos uma etapa"),
+        (animal_file([wolf(target=3)]), "'target' não podem ter várias etapas"),
+        (animal_file([wolf(group=None)]), "'group' é obrigatório em animal"),
+        (
+            animal_file([wolf()], groups=[{"slug": "wolf", "name_en": "W"}] * 2),
+            "grupos repetidos",
+        ),
+    ],
+    ids=[
+        "dup-steps",
+        "all-optional",
+        "unknown-step",
+        "item-only-optional",
+        "target",
+        "group",
+        "dup-groups",
+    ],
+)
+def test_step_and_group_rules(data: dict[str, Any], message: str) -> None:
+    with pytest.raises(ValidationError, match=message):
+        DatasetFile.model_validate(data)

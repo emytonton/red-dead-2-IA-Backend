@@ -3,82 +3,142 @@
 import uuid
 from collections.abc import Sequence
 
-from sqlalchemy import Integer, and_, case, delete, func, select
+from sqlalchemy import ColumnElement, Integer, Subquery, and_, delete, func, select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from rdr2.catalog.models import CatalogItem
+from rdr2.catalog.models import CatalogItem, CatalogStep
 from rdr2.catalog.repository import ORDERING, ItemFilters, apply_filters
-from rdr2.progress.models import UserProgress
-
-_REQUIRED = func.coalesce(CatalogItem.target, 1)
+from rdr2.progress.models import UserStepProgress
 
 
-def _join_user(user_id: uuid.UUID):  # type: ignore[no-untyped-def]
-    return and_(UserProgress.item_id == CatalogItem.id, UserProgress.user_id == user_id)
+def _step_done() -> ColumnElement[bool]:
+    return UserStepProgress.count >= CatalogStep.required_count
 
 
-async def list_entries(
-    session: AsyncSession, user_id: uuid.UUID, filters: ItemFilters
-) -> Sequence[tuple[UserProgress, CatalogItem]]:
-    stmt = apply_filters(select(CatalogItem), filters).add_columns(UserProgress)
-    stmt = stmt.join(UserProgress, _join_user(user_id)).order_by(*ORDERING)
-    return [(progress, item) for item, progress in (await session.execute(stmt)).all()]
+def item_state(user_id: uuid.UUID) -> Subquery:
+    """Por item: etapas obrigatórias (`required`) e quantas delas o usuário já fez (`done`)."""
+    required = ~CatalogStep.optional
+    return (
+        select(
+            CatalogStep.item_id.label("item_id"),
+            func.count().filter(required).label("required"),
+            func.count().filter(and_(required, _step_done())).label("done"),
+        )
+        .outerjoin(
+            UserStepProgress,
+            and_(UserStepProgress.step_id == CatalogStep.id, UserStepProgress.user_id == user_id),
+        )
+        .group_by(CatalogStep.item_id)
+        .subquery()
+    )
 
 
-async def get_entry(session: AsyncSession, user_id: uuid.UUID, item_id: int) -> UserProgress | None:
-    return await session.get(UserProgress, (user_id, item_id))
+async def items_by_id(session: AsyncSession, item_ids: Sequence[int]) -> dict[int, CatalogItem]:
+    rows = await session.scalars(select(CatalogItem).where(CatalogItem.id.in_(item_ids)))
+    return {item.id: item for item in rows}
+
+
+async def get_step(session: AsyncSession, step_id: int) -> CatalogStep | None:
+    return await session.get(CatalogStep, step_id)
+
+
+async def step_progress(
+    session: AsyncSession, user_id: uuid.UUID, step_ids: Sequence[int]
+) -> dict[int, UserStepProgress]:
+    rows = await session.scalars(
+        select(UserStepProgress).where(
+            UserStepProgress.user_id == user_id, UserStepProgress.step_id.in_(step_ids)
+        )
+    )
+    return {row.step_id: row for row in rows}
 
 
 async def upsert(session: AsyncSession, user_id: uuid.UUID, counts: dict[int, int]) -> None:
     if not counts:
         return
-    stmt = insert(UserProgress).values(
+    stmt = insert(UserStepProgress).values(
         [
-            {"user_id": user_id, "item_id": item_id, "count": count}
-            for item_id, count in counts.items()
+            {"user_id": user_id, "step_id": step_id, "count": count}
+            for step_id, count in counts.items()
         ]
     )
     await session.execute(
         stmt.on_conflict_do_update(
-            index_elements=["user_id", "item_id"],
+            index_elements=["user_id", "step_id"],
             set_={"count": stmt.excluded.count, "updated_at": func.now()},
         )
     )
 
 
-async def remove(session: AsyncSession, user_id: uuid.UUID, item_ids: Sequence[int]) -> int:
-    if not item_ids:
-        return 0
-    result = await session.execute(
-        delete(UserProgress).where(
-            UserProgress.user_id == user_id, UserProgress.item_id.in_(item_ids)
+async def remove_steps(session: AsyncSession, user_id: uuid.UUID, step_ids: Sequence[int]) -> None:
+    await session.execute(
+        delete(UserStepProgress).where(
+            UserStepProgress.user_id == user_id, UserStepProgress.step_id.in_(step_ids)
         )
     )
-    return int(result.rowcount)  # type: ignore[attr-defined]
 
 
-async def summary(session: AsyncSession, user_id: uuid.UUID) -> Sequence[tuple[str, int, int]]:
-    """(categoria, total de itens, itens concluídos) para o usuário."""
-    done = func.sum(case((UserProgress.count >= _REQUIRED, 1), else_=0)).cast(Integer)
+async def remove_items(session: AsyncSession, user_id: uuid.UUID, item_ids: Sequence[int]) -> int:
+    """Apaga o progresso de todas as etapas dos itens. Retorna quantos itens tinham progresso."""
+    touched = await session.scalar(
+        select(func.count(func.distinct(CatalogStep.item_id)))
+        .join(UserStepProgress, UserStepProgress.step_id == CatalogStep.id)
+        .where(UserStepProgress.user_id == user_id, CatalogStep.item_id.in_(item_ids))
+    )
+    steps = select(CatalogStep.id).where(CatalogStep.item_id.in_(item_ids))
+    await session.execute(
+        delete(UserStepProgress).where(
+            UserStepProgress.user_id == user_id, UserStepProgress.step_id.in_(steps)
+        )
+    )
+    return touched or 0
+
+
+async def marked_items(
+    session: AsyncSession, user_id: uuid.UUID, filters: ItemFilters
+) -> Sequence[CatalogItem]:
+    """Itens com ao menos uma etapa marcada pelo usuário."""
+    marked = (
+        select(CatalogStep.item_id)
+        .join(UserStepProgress, UserStepProgress.step_id == CatalogStep.id)
+        .where(UserStepProgress.user_id == user_id)
+    )
+    stmt = apply_filters(select(CatalogItem), filters).where(CatalogItem.id.in_(marked))
+    return (await session.scalars(stmt.order_by(*ORDERING))).all()
+
+
+async def summary(
+    session: AsyncSession, user_id: uuid.UUID
+) -> list[tuple[str, int, int, int, int]]:
+    """(categoria, itens, itens completos, etapas obrigatórias, etapas obrigatórias feitas)."""
+    state = item_state(user_id)
     stmt = (
-        select(CatalogItem.category, func.count(CatalogItem.id), func.coalesce(done, 0))
-        .outerjoin(UserProgress, _join_user(user_id))
+        select(
+            CatalogItem.category,
+            func.count(),
+            func.count().filter(state.c.done >= state.c.required),
+            func.sum(state.c.required).cast(Integer),
+            func.sum(state.c.done).cast(Integer),
+        )
+        .join(state, state.c.item_id == CatalogItem.id)
         .group_by(CatalogItem.category)
     )
-    return (await session.execute(stmt)).all()
+    return [
+        (str(category), int(total), int(done), int(steps or 0), int(steps_done or 0))
+        for category, total, done, steps, steps_done in await session.execute(stmt)
+    ]
 
 
 async def missing(
     session: AsyncSession, user_id: uuid.UUID, filters: ItemFilters, *, limit: int, offset: int
 ) -> tuple[Sequence[CatalogItem], int]:
-    stmt = apply_filters(select(CatalogItem), filters).outerjoin(UserProgress, _join_user(user_id))
-    stmt = stmt.where(func.coalesce(UserProgress.count, 0) < _REQUIRED)
+    state = item_state(user_id)
+    stmt = (
+        apply_filters(select(CatalogItem), filters)
+        .join(state, state.c.item_id == CatalogItem.id)
+        .where(state.c.done < state.c.required)
+    )
     total = await session.scalar(select(func.count()).select_from(stmt.subquery()))
     rows = await session.scalars(stmt.order_by(*ORDERING).limit(limit).offset(offset))
     return rows.all(), total or 0
-
-
-async def existing_items(session: AsyncSession, item_ids: Sequence[int]) -> dict[int, CatalogItem]:
-    rows = await session.scalars(select(CatalogItem).where(CatalogItem.id.in_(item_ids)))
-    return {item.id: item for item in rows}

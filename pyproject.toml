@@ -60,3 +60,10 @@ addopts = "-ra --strict-markers"
 [tool.coverage.run]
 source = ["src/rdr2"]
 branch = true
+# SQLAlchemy async roda o código dentro de greenlets; o TestClient usa outra thread.
+concurrency = ["greenlet", "thread"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+exclude_also = ['if __name__ == "__main__":']

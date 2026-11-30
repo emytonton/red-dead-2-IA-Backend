@@ -329,6 +329,13 @@ groups:
   name_en: Woodpecker
   name_pt: Pica-Pau
   source_url: https://reddead.fandom.com/wiki/Woodpecker
+steps:
+- slug: study
+  name_en: Studied
+  name_pt: Estudado
+- slug: skin
+  name_en: Skinned or plucked
+  name_pt: Esfolado ou depenado
 items:
 - slug: american-alligator
   name_en: American Alligator
@@ -440,6 +447,8 @@ items:
   name_en: American Domestic Cat
   name_pt: Gato Doméstico Americano
   group: cat
+  steps:
+  - study
 - slug: northern-cardinal
   name_en: Northern Cardinal
   name_pt: Cardinal-do-Norte
@@ -530,51 +539,75 @@ items:
   name_en: American Foxhound
   name_pt: Foxhound Americano
   group: dog
+  steps:
+  - study
 - slug: australian-shepard
   name_en: Australian Shepard
   name_pt: Pastor-Australiano
   group: dog
+  steps:
+  - study
 - slug: bloodhound
   name_en: Bloodhound
   name_pt: Bloodhound
   group: dog
+  steps:
+  - study
 - slug: bluetick-coonhound
   name_en: Bluetick Coonhound
   name_pt: Bluetick Coonhound
   group: dog
+  steps:
+  - study
 - slug: border-collie
   name_en: Border Collie
   name_pt: Border Collie
   group: dog
+  steps:
+  - study
 - slug: catahoula-cur
   name_en: Catahoula Cur
   name_pt: Cão Leopardo de Catahoula
   group: dog
+  steps:
+  - study
 - slug: chesapeake-bay-retriever
   name_en: Chesapeake Bay Retriever
   name_pt: Chesapeake Bay Retriever
   group: dog
+  steps:
+  - study
 - slug: labrador-retriever
   name_en: Labrador Retriever
   name_pt: Labrador Retriever
   group: dog
+  steps:
+  - study
 - slug: mutt
   name_en: Mutt
   name_pt: Vira-Lata
   group: dog
+  steps:
+  - study
 - slug: poodle
   name_en: Poodle
   name_pt: Poodle
   group: dog
+  steps:
+  - study
 - slug: rufus
   name_en: Rufus
   name_pt: Rufus
   group: dog
   source_url: https://reddead.fandom.com/wiki/Rufus
+  steps:
+  - study
 - slug: siberian-husky
   name_en: Siberian Husky
   name_pt: Husky Siberiano
   group: dog
+  steps:
+  - study
 - slug: mule
   name_en: Mule
   name_pt: Mula

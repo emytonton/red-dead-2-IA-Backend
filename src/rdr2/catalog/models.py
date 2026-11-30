@@ -1,6 +1,6 @@
 """Tabelas do catálogo (populadas a partir do dataset curado pelo comando `seed`)."""
 
-from sqlalchemy import ForeignKey, Index, String, Text, UniqueConstraint
+from sqlalchemy import Boolean, ForeignKey, Index, String, Text, UniqueConstraint, false
 from sqlalchemy.dialects.postgresql import ARRAY
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -47,8 +47,25 @@ class CatalogItem(Base):
     position: Mapped[int]
 
     group: Mapped[CatalogGroup | None] = relationship(lazy="joined")
+    steps: Mapped[list["CatalogStep"]] = relationship(
+        lazy="selectin", order_by="CatalogStep.position", cascade="all, delete-orphan"
+    )
 
-    @property
-    def required_count(self) -> int:
-        """Quantas unidades o item exige para contar como concluído."""
-        return self.target or 1
+
+class CatalogStep(Base):
+    """Etapa de um item. Todo item tem ao menos uma (a implícita "done")."""
+
+    __tablename__ = "catalog_step"
+    __table_args__ = (UniqueConstraint("item_id", "slug"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    item_id: Mapped[int] = mapped_column(
+        ForeignKey("catalog_item.id", ondelete="CASCADE"), index=True
+    )
+    slug: Mapped[str] = mapped_column(String(80))
+    name_en: Mapped[str] = mapped_column(String(120))
+    name_pt: Mapped[str] = mapped_column(String(120))
+    optional: Mapped[bool] = mapped_column(Boolean, server_default=false())
+    # Unidades exigidas para a etapa contar como feita (o `target` do item, ou 1).
+    required_count: Mapped[int] = mapped_column(server_default="1")
+    position: Mapped[int]

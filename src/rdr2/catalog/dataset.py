@@ -83,6 +83,20 @@ class Group(_Model):
     source_url: HttpUrl | None = None
 
 
+class Step(_Model):
+    """Etapa de um item (ex.: animal "estudado" e "esfolado")."""
+
+    slug: Slug
+    name_en: Name
+    name_pt: Name
+    optional: bool = False
+    """Etapa extra: não conta para o item ficar completo (ex.: medalha de ouro)."""
+
+
+DEFAULT_STEP = Step(slug="done", name_en="Done", name_pt="Concluído")
+"""Etapa única implícita dos itens sem etapas próprias."""
+
+
 class Item(_Model):
     slug: Slug
     name_en: Name
@@ -99,6 +113,8 @@ class Item(_Model):
     target: int | None = Field(default=None, ge=1)
     """Quantidade exigida (ex.: requisito de 100% "descubra 50 espécies")."""
     tags: frozenset[Tag] = frozenset()
+    steps: tuple[Slug, ...] | None = None
+    """Subconjunto das etapas do arquivo; omitido = todas."""
     source_url: HttpUrl | None = None
 
 
@@ -150,7 +166,16 @@ class DatasetFile(_Model):
     category: Category
     source: Source
     groups: tuple[Group, ...] = ()
+    steps: tuple[Step, ...] = ()
+    """Etapas dos itens deste arquivo; vazio = cada item tem só a etapa implícita."""
     items: tuple[Item, ...] = Field(min_length=1)
+
+    def steps_for(self, item: Item) -> tuple[Step, ...]:
+        if not self.steps:
+            return (DEFAULT_STEP,)
+        if item.steps is None:
+            return self.steps
+        return tuple(step for step in self.steps if step.slug in item.steps)
 
     @model_validator(mode="after")
     def _check_consistency(self) -> Self:
@@ -162,8 +187,21 @@ class DatasetFile(_Model):
         if dup := _duplicates([item.slug for item in self.items]):
             errors.append(f"itens repetidos: {dup}")
 
+        if dup := _duplicates([step.slug for step in self.steps]):
+            errors.append(f"etapas repetidas: {dup}")
+        if self.steps and all(step.optional for step in self.steps):
+            errors.append("é preciso pelo menos uma etapa obrigatória")
+
         group_slugs = {group.slug for group in self.groups}
+        step_slugs = {step.slug for step in self.steps}
         for item in self.items:
+            if item.steps is not None:
+                if unknown := sorted(set(item.steps) - step_slugs):
+                    errors.append(f"{item.slug}: etapas desconhecidas {unknown}")
+                elif all(step.optional for step in self.steps_for(item)):
+                    errors.append(f"{item.slug}: precisa de pelo menos uma etapa obrigatória")
+            if item.target is not None and len(self.steps_for(item)) > 1:
+                errors.append(f"{item.slug}: itens com 'target' não podem ter várias etapas")
             if rules.requires_chapter and item.chapter is None:
                 errors.append(f"{item.slug}: 'chapter' é obrigatório em {self.category}")
             if rules.requires_order and item.order is None:
