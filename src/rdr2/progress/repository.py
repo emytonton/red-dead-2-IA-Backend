@@ -7,6 +7,7 @@ from sqlalchemy import ColumnElement, Integer, Subquery, and_, delete, func, sel
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from rdr2.catalog.dataset import TRACKED_CATEGORIES
 from rdr2.catalog.models import CatalogItem, CatalogStep
 from rdr2.catalog.repository import ORDERING, ItemFilters, apply_filters
 from rdr2.progress.models import UserStepProgress
@@ -138,6 +139,8 @@ async def missing(
         apply_filters(select(CatalogItem), filters)
         .join(state, state.c.item_id == CatalogItem.id)
         .where(state.c.done < state.c.required)
+        # Categorias sem progresso (ex.: personagens) nunca "faltam".
+        .where(CatalogItem.category.in_([c.value for c in TRACKED_CATEGORIES]))
     )
     total = await session.scalar(select(func.count()).select_from(stmt.subquery()))
     rows = await session.scalars(stmt.order_by(*ORDERING).limit(limit).offset(offset))

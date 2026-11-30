@@ -208,3 +208,25 @@ def test_users_cannot_see_or_change_each_other(
     client.delete("/me", headers=bob)
     alice_items = client.get("/progress/items", headers=alice).json()
     assert [(p["item_id"], p["completed"]) for p in alice_items] == [(mission["id"], True)]
+
+
+def test_characters_have_no_progress(client: TestClient, make_token: TokenFactory) -> None:
+    headers = auth(make_token())
+    arthur = item(client, "character", "arthur-morgan")
+    assert arthur["group"]["slug"] == "van-der-linde-gang"
+
+    by_item = client.put(f"/progress/items/{arthur['id']}", headers=headers)
+    by_step = client.put(f"/progress/steps/{arthur['steps'][0]['id']}", headers=headers)
+    by_bulk = client.post(
+        "/progress/bulk", headers=headers, json={"set": [{"item_id": arthur["id"]}]}
+    )
+    assert [by_item.status_code, by_step.status_code, by_bulk.status_code] == [422] * 3
+    assert "não tem progresso" in by_item.json()["detail"]
+
+    summary = client.get("/progress/summary", headers=headers).json()
+    assert "character" not in [c["category"] for c in summary["categories"]]
+    assert summary["total"] == sum(c["total"] for c in summary["categories"])
+    missing = client.get(
+        "/progress/missing", headers=headers, params={"category": "character"}
+    ).json()
+    assert missing["total"] == 0
