@@ -28,7 +28,8 @@ def test_items_filter_and_paginate(client: TestClient) -> None:
 
 
 def test_items_search_in_both_languages(client: TestClient) -> None:
-    by_pt = client.get("/catalog/items", params={"q": "lendário", "category": "animal"}).json()
+    # "lendári" pega "Lendário" e "Lendária" (ex.: "Raposa Lendária").
+    by_pt = client.get("/catalog/items", params={"q": "lendári", "category": "animal"}).json()
     by_en = client.get("/catalog/items", params={"q": "legendary", "category": "animal"}).json()
     assert by_pt["total"] == by_en["total"] == 16
 
