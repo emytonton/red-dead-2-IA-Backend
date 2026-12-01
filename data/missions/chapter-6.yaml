@@ -19,18 +19,41 @@ items:
 - slug: thats-murfree-country
   name_en: That's Murfree Country
   name_pt: É uma Terra de Murfrees
+  description_en: 'It is the final mission of Chapter 5.
+  
+  
+    Dutch sends Arthur and Charles to Beaver Hollow to find a new location for the gang''s camp.'
+  description_pt: 'É a última missão do Capítulo 5.
+  
+  
+    Dutch manda Arthur e Charles a Beaver Hollow encontrar um novo lugar para o acampamento do bando.'
   chapter: chapter-6
   order: 1
   source_url: https://reddead.fandom.com/wiki/That's_Murfree_Country
 - slug: the-course-of-true-love-iv
   name_en: The Course of True Love IV
   name_pt: A Rota do Verdadeiro Amor - Parte IV
+  description_en: In order for the player to start this mission, "The Course of True Love III" and at least
+    one main mission after "That's Murfree Country" starting Chapter 6 must have been completed. For example,
+    "A Fork in the Road" or "Visiting Hours", and you may have to sleep or fast travel afterwards.
+  description_pt: Para começar esta missão, é preciso ter concluído "The Course of True Love III" e pelo
+    menos uma missão principal do Capítulo 6 depois de "That's Murfree Country", como "A Fork in the Road"
+    ou "Visiting Hours". Talvez seja preciso dormir ou viajar rápido depois disso.
   chapter: chapter-6
   order: 2
   source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_IV
 - slug: money-lending-and-other-sins-vi
   name_en: Money Lending and Other Sins VI
   name_pt: Agiotagem e Outros Pecados - Parte VI
+  description_en: 'They take place in Chapter 6.
+  
+  
+    Leopold Strauss wants the player to collect two debts, one from J. John Weathers and another from Arthur
+    Londonderry.'
+  description_pt: 'Acontece no Capítulo 6.
+  
+  
+    Leopold Strauss quer que Arthur cobre duas dívidas: uma de J. John Weathers e outra de Arthur Londonderry.'
   chapter: chapter-6
   order: 3
   tags:
@@ -39,6 +62,15 @@ items:
 - slug: money-lending-and-other-sins-vii
   name_en: Money Lending and Other Sins VII
   name_pt: Agiotagem e Outros Pecados - Parte VII
+  description_en: 'They take place in Chapter 6.
+  
+  
+    Leopold Strauss wants the player to collect two debts, one from J. John Weathers and another from Arthur
+    Londonderry.'
+  description_pt: 'Acontece no Capítulo 6.
+  
+  
+    Leopold Strauss quer que Arthur cobre duas dívidas: uma de J. John Weathers e outra de Arthur Londonderry.'
   chapter: chapter-6
   order: 4
   tags:
@@ -47,120 +79,355 @@ items:
 - slug: visiting-hours
   name_en: Visiting Hours
   name_pt: Horários de Visita
+  description_en: 'Arthur and Sadie row to Sisika Island to break John out of prison.
+  
+  
+    When arriving at Copperhead Landing, Abigail asks Arthur and Sadie if she could join them in rescuing
+    John, but they refuse, saying that she would just become another thing to worry about. She reluctantly
+    agrees, and thanks them both. Arthur and Sadie get into the rowboat and head towards the island.'
+  description_pt: 'Arthur e Sadie remam até a Ilha de Sisika para tirar John da prisão.
+  
+  
+    Em Copperhead Landing, Abigail pede para ir junto, mas eles recusam: ela seria só mais uma preocupação.
+    Ela aceita a contragosto e agradece aos dois, que entram no barco a remo rumo à ilha.'
   chapter: chapter-6
   order: 5
   source_url: https://reddead.fandom.com/wiki/Visiting_Hours
 - slug: the-course-of-true-love-v
   name_en: The Course of True Love V
   name_pt: A Rota do Verdadeiro Amor - Parte V
+  description_en: 'Arthur tries to help Penelope Braithwaite and Beau Gray escape their families once and
+    for all.
+  
+  
+    After showing up at Braithwaite Manor, Penelope tells Arthur that she and Beau are planning on running
+    away to Boston together. Beau is waiting at the train station in Rhodes, but she needs Arthur to escort
+    her there on account of her not being allowed to leave the manor. Arthur agrees to do so.
+  
+  
+    At the station, the couple embrace, and Penelope asks Arthur to accompany them on the train to the first
+    stop. Arthur concurs and goes inside the station to buy train tickets for them.'
+  description_pt: 'Arthur tenta ajudar Penelope Braithwaite e Beau Gray a escapar de suas famílias de uma
+    vez por todas.
+  
+  
+    Na Mansão Braithwaite, Penelope conta que ela e Beau vão fugir juntos para Boston. Beau espera na estação
+    de trem de Rhodes, mas ela não pode sair da mansão sozinha e precisa que Arthur a acompanhe. Na estação,
+    o casal se abraça e Penelope pede que Arthur vá com eles no trem até a primeira parada. Ele aceita e
+    entra para comprar as passagens.'
   chapter: chapter-6
   order: 6
   source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_V
 - slug: just-a-social-call
   name_en: Just a Social Call
   name_pt: Apenas uma Visitinha
+  description_en: Arthur meets Dutch and Micah in Annesburg where they are planning to confront Leviticus
+    Cornwall.
+  description_pt: Arthur encontra Dutch e Micah em Annesburg, onde eles planejam confrontar Leviticus Cornwall.
   chapter: chapter-6
   order: 7
   source_url: https://reddead.fandom.com/wiki/Just_a_Social_Call
 - slug: the-delights-of-van-horn
   name_en: The Delights of Van Horn
   name_pt: As Belezas de Van Horn
+  description_en: Bill and Arthur ambush an army convoy transporting dynamite through Van Horn.
+  description_pt: Bill e Arthur emboscam um comboio do exército que leva dinamite por Van Horn.
   chapter: chapter-6
   order: 8
   source_url: https://reddead.fandom.com/wiki/The_Delights_of_Van_Horn
 - slug: a-rage-unleashed
   name_en: A Rage Unleashed
   name_pt: A Fúria Desenfreada
+  description_en: 'Eagle Flies and the gang launch a raid on an army boat, to reclaim horses stolen from
+    the Wapiti Reservation.
+  
+  
+    In camp, Arthur approaches Reverend Swanson, and the two have a brief conversation. They are quickly
+    interrupted by Dutch, who calls Arthur over to him. Dutch tells him that the gang will go north to New
+    York before heading to the tropics. He explains his ideas regarding "smoke and commotion" and making
+    the gang money, while Arthur instead says that the gang are "not so good at doing scores anymore" and
+    is doubtful of Dutch''s plans.'
+  description_pt: 'Eagle Flies e o bando atacam um barco do exército para recuperar cavalos roubados da
+    Reserva Wapiti.
+  
+  
+    No acampamento, Arthur conversa rapidamente com o Reverendo Swanson até Dutch chamá-lo. Dutch diz que
+    o bando vai para o norte, até Nova York, antes de seguir para os trópicos, e explica suas ideias de
+    "fumaça e confusão" para fazer dinheiro. Arthur responde que o bando "já não é tão bom em golpes" e
+    duvida dos planos dele.'
   chapter: chapter-6
   order: 9
   source_url: https://reddead.fandom.com/wiki/A_Rage_Unleashed
 - slug: mrs-sadie-adler-widow-i
   name_en: Mrs. Sadie Adler, Widow I
   name_pt: Sra. Sadie Adler, Viúva - Parte I
+  description_en: Arthur and Sadie travel to Hanging Dog Ranch to finish business with the O'Driscolls once
+    and for all.
+  description_pt: Arthur e Sadie vão até o Rancho Hanging Dog para acabar de vez com os O'Driscoll.
   chapter: chapter-6
   order: 10
   source_url: https://reddead.fandom.com/wiki/Mrs._Sadie_Adler,_Widow_I
 - slug: mrs-sadie-adler-widow-ii
   name_en: Mrs. Sadie Adler, Widow II
   name_pt: Sra. Sadie Adler, Viúva - Parte II
+  description_en: Arthur and Sadie travel to Hanging Dog Ranch to finish business with the O'Driscolls once
+    and for all.
+  description_pt: Arthur e Sadie vão até o Rancho Hanging Dog para acabar de vez com os O'Driscoll.
   chapter: chapter-6
   order: 11
   source_url: https://reddead.fandom.com/wiki/Mrs._Sadie_Adler,_Widow_II
 - slug: the-bridge-to-nowhere
   name_en: The Bridge to Nowhere
   name_pt: Ponte para Lugar Nenhum
+  description_en: 'John and Arthur plant dynamite on the Bacchus Bridge in order to create a distraction
+    and disrupt the army''s transportation.
+  
+  
+    Arthur meets John at Bacchus Bridge, where they are given the job of attaching dynamite to the bridge
+    and blowing it up. The two begin to talk about how Dutch has gone mad, with John saying that he could
+    have saved him during the bank robbery in Saint Denis but chose not to. In response, Arthur abruptly
+    tells John to take his family and leave the gang. John questions Arthur on loyalty, to which Arthur
+    assures him that it is still the right decision.'
+  description_pt: 'John e Arthur colocam dinamite na Ponte Bacchus para criar uma distração e atrapalhar
+    o transporte do exército.
+  
+  
+    Enquanto trabalham, os dois falam de como Dutch enlouqueceu. John diz que Dutch poderia tê-lo salvado
+    no assalto ao banco de Saint Denis, mas escolheu não fazer isso. Arthur então diz, sem rodeios, que
+    John deve pegar a família e deixar o bando. John questiona a lealdade dele, e Arthur garante que é a
+    decisão certa.'
   chapter: chapter-6
   order: 12
   source_url: https://reddead.fandom.com/wiki/The_Bridge_to_Nowhere
 - slug: my-last-boy
   name_en: My Last Boy
   name_pt: Meu Último Filho
+  description_en: 'This is the antepenultimate mission of the sixth chapter.
+  
+  
+    Eagle Flies rides into Beaver Hollow to rally a war party for the final raid on Cornwall Kerosene &
+    Tar. Against his father, Chief Rains Fall''s wishes. Dutch and the gang then accompany Eagle Flies into
+    battle against the U.S. Army.'
+  description_pt: 'É a antepenúltima missão do sexto capítulo.
+  
+  
+    Eagle Flies chega a Beaver Hollow para reunir guerreiros para o ataque final à Cornwall Kerosene & Tar,
+    contra a vontade do pai, o chefe Rains Fall. Dutch e o bando acompanham Eagle Flies na batalha contra
+    o Exército dos Estados Unidos.'
   chapter: chapter-6
   order: 13
   source_url: https://reddead.fandom.com/wiki/My_Last_Boy
 - slug: our-best-selves
   name_en: Our Best Selves
   name_pt: O Melhor de Nós
+  description_en: 'This is the penultimate mission of the game''s sixth chapter, and the final mission that
+    the player can free roam as protagonist Arthur Morgan beforehand.
+  
+  
+    As their final job, the gang ride to Saint Denis to intercept and rob a train carrying army supplies
+    and payroll, headed for the recently destroyed Bacchus Bridge.'
+  description_pt: 'É a penúltima missão do sexto capítulo e a última antes da qual o jogador ainda pode
+    explorar livremente como Arthur Morgan.
+  
+  
+    No último trabalho, o bando vai até Saint Denis para interceptar e roubar um trem com suprimentos e
+    o pagamento do exército, a caminho da recém-destruída Ponte Bacchus.'
   chapter: chapter-6
   order: 14
   source_url: https://reddead.fandom.com/wiki/Our_Best_Selves
 - slug: red-dead-redemption
   name_en: Red Dead Redemption
   name_pt: Sangue, Morte e Redenção
+  description_en: 'It is the final mission of Chapter 6 and also the final mission in which the player controls
+    the primary protagonist, Arthur Morgan.
+  
+  
+    With John assumed dead, and Abigail captured by Pinkertons, Dutch cuts them loose, and rides for Beaver
+    Hollow. Arthur and Sadie head to Van Horn to rescue Abigail.'
+  description_pt: 'É a última missão do Capítulo 6 e também a última em que o jogador controla o protagonista
+    principal, Arthur Morgan.
+  
+  
+    Com John dado como morto e Abigail capturada pelos Pinkertons, Dutch os abandona e segue para Beaver
+    Hollow. Arthur e Sadie vão a Van Horn resgatar Abigail.'
   chapter: chapter-6
   order: 15
   source_url: https://reddead.fandom.com/wiki/Red_Dead_Redemption_(mission)
 - slug: goodbye-dear-friend
   name_en: Goodbye, Dear Friend
   name_pt: Adeus, Caro Amigo
+  description_en: 'With Colm O''Driscoll under arrest, Sadie, Arthur and Dutch head to Saint Denis to watch
+    him hang.
+  
+  
+    News reaches the gang that Colm is to be hanged. However, knowing that Colm had escaped the noose twice
+    before, Dutch and Sadie are prompted to attend his execution in person to ensure that Colm doesn''t
+    escape this time, and they bring Arthur along with them to help. Knowing that they are wanted outlaws
+    themselves, they attend the hanging in disguise, with Dutch and Arthur dressed in police uniforms and
+    Sadie as a lady of high society.'
+  description_pt: 'Com Colm O''Driscoll preso, Sadie, Arthur e Dutch vão a Saint Denis assistir ao enforcamento.
+  
+  
+    O bando fica sabendo que Colm vai ser enforcado. Como ele já escapou da forca duas vezes, Dutch e Sadie
+    decidem ir pessoalmente garantir que desta vez não haja fuga, e levam Arthur. Por serem procurados,
+    vão disfarçados: Dutch e Arthur com uniforme de policial e Sadie vestida como dama da alta sociedade.'
   chapter: chapter-6
   order: 16
   source_url: https://reddead.fandom.com/wiki/Goodbye,_Dear_Friend
 - slug: archeology-for-beginners
   name_en: Archeology for Beginners
   name_pt: Arqueologia para Iniciantes
+  description_en: 'Arthur visits Rains Fall in Wapiti and they travel to a sacred Native American site in
+    the Grizzlies East.
+  
+  
+    After agreeing with Charles Smith to help Rains Fall, Arthur travels to the Wapiti Indian Reservation
+    to see him. Once there, he is invited into Rains Fall''s tent. Soon afterwards, Arthur begins coughing,
+    which Rains Fall quickly picks up on, and asks Arthur if he is sufficiently well. Rains Fall laments
+    the fact that Arthur went on a raid with Eagle Flies, calling the latter "the impetuous prince".'
+  description_pt: 'Arthur visita Rains Fall em Wapiti e os dois vão a um local sagrado dos nativos americanos
+    no leste das Grizzlies.
+  
+  
+    Depois de combinar com Charles Smith que ajudaria Rains Fall, Arthur vai até a reserva e é convidado
+    para a tenda do chefe. Logo começa a tossir, e Rains Fall percebe na hora e pergunta se ele está bem.
+    O chefe lamenta que Arthur tenha participado de um ataque com Eagle Flies, a quem chama de "príncipe
+    impetuoso".'
   chapter: chapter-6
   order: 17
   source_url: https://reddead.fandom.com/wiki/Archeology_for_Beginners
 - slug: the-fine-art-of-conversation
   name_en: The Fine Art of Conversation
   name_pt: A Arte da Conversa
+  description_en: 'Arthur attends a truce meeting between Colonel Favours and Rains Fall, where Rains Fall
+    hopes to negotiate peace.
+  
+  
+    While in camp, Arthur comes across Trelawny preparing to leave camp again. Trelawny assures Arthur that
+    he''ll be back, but Arthur tells him he should just leave and not come back, because everything is hopeless.
+    Arthur gives Trelawny his blessing to leave, and after thanking Arthur, he leaves. Rains Fall then arrives
+    and tells Arthur of a potential peace treaty between the U.S. Army and the Wapiti Indians. He then asks
+    Arthur to come with Charles Smith and help keep the peace.'
+  description_pt: 'Arthur acompanha uma reunião de trégua entre o coronel Favours e Rains Fall, que espera
+    negociar a paz.
+  
+  
+    No acampamento, Arthur encontra Trelawny se preparando para sair de novo. Trelawny promete voltar, mas
+    Arthur diz que ele deve ir e não voltar, porque tudo está perdido, e lhe dá sua bênção. Depois, Rains
+    Fall chega e conta de um possível tratado de paz entre o Exército e os índios Wapiti, e pede que Arthur
+    vá com Charles Smith ajudar a manter a paz.'
   chapter: chapter-6
   order: 18
   source_url: https://reddead.fandom.com/wiki/The_Fine_Art_of_Conversation
 - slug: favored-sons
   name_en: Favored Sons
   name_pt: Filhos Preferidos
+  description_en: 'In order to draw attention away from the gang and onto the Natives, Dutch convinces Eagle
+    Flies to ambush an army patrol.
+  
+  
+    Arthur speaks with Dutch, Eagle Flies and a group of Wapiti warriors on a clifftop in Cumberland Forest.
+    Dutch tells him that they plan to use dynamite to take several trees down to trap a platoon of soldiers
+    heading through the valley in order to humiliate them by tarring and feathering them.'
+  description_pt: 'Para desviar a atenção do bando para os nativos, Dutch convence Eagle Flies a emboscar
+    uma patrulha do exército.
+  
+  
+    No alto de um penhasco na Floresta Cumberland, Arthur encontra Dutch, Eagle Flies e um grupo de guerreiros
+    Wapiti. Dutch explica o plano: derrubar árvores com dinamite para encurralar um pelotão que atravessa
+    o vale e humilhar os soldados cobrindo-os de piche e penas.'
   chapter: chapter-6
   order: 19
   source_url: https://reddead.fandom.com/wiki/Favored_Sons
 - slug: the-kings-son
   name_en: The King's Son
   name_pt: O Filho do Rei
+  description_en: 'Upon learning that Eagle Flies has been captured by the army, Arthur and Charles infiltrate
+    Fort Wallace to rescue him.
+  
+  
+    Arthur meets Charles at the Wapiti Indian Reservation, where Charles asks him to speak to Rains Fall.
+    Arthur enters Rains Fall''s tent, and the chief expresses his concern over Eagle Flies being captured,
+    stating that he thinks his son is foolish but that he loves him regardless. After hearing this, Arthur,
+    despite Rains Fall''s initial protests, decides to rescue Eagle Flies. He finds Charles and the two
+    set out for Fort Wallace.'
+  description_pt: 'Ao saber que Eagle Flies foi capturado pelo exército, Arthur e Charles se infiltram no
+    Forte Wallace para resgatá-lo.
+  
+  
+    Na reserva, Charles pede que Arthur fale com Rains Fall. O chefe conta sua preocupação: acha o filho
+    tolo, mas o ama mesmo assim. Apesar dos protestos iniciais de Rains Fall, Arthur decide resgatar Eagle
+    Flies e parte com Charles para o Forte Wallace.'
   chapter: chapter-6
   order: 20
   source_url: https://reddead.fandom.com/wiki/The_King's_Son
 - slug: honor-amongst-thieves
   name_en: Honor, Amongst Thieves
   name_pt: Honra Entre Ladrões
+  description_en: Colonel Henry Favours is redirecting smallpox vaccines away from the Wapiti Indian Reservation
+    to punish the Wapiti Indians for the recent unrest. Captain Lyndon Monroe requests Arthur's help to
+    steal the vaccines from the U.S. Army.
+  description_pt: O coronel Henry Favours está desviando as vacinas contra varíola da Reserva Wapiti para
+    punir os índios pelos conflitos recentes. O capitão Lyndon Monroe pede a ajuda de Arthur para roubar
+    as vacinas do exército.
   chapter: chapter-6
   order: 21
   source_url: https://reddead.fandom.com/wiki/Honor,_Amongst_Thieves
 - slug: a-fork-in-the-road
   name_en: A Fork in the Road
   name_pt: Na Encruzilhada
+  description_en: Once Arthur arrives near the quest's area, in Saint Denis, he (will dismount if he's on
+    a horse and) suddenly starts coughing heavily until he passes out. He wakes up to find a stranger dragging
+    and helping him to the local doctor's office, where he is greeted by a spooked receptionist, prompting
+    her to call on doctor Joseph R. Barnes, who brings him into his surgery room. Before he starts examining
+    him, he asks for a payment in order to help him, which Arthur quickly gives.
+  description_pt: Ao chegar à área da missão, em Saint Denis, Arthur (desce do cavalo, se estiver montado
+    e) começa a tossir forte até desmaiar. Ele acorda com um desconhecido o arrastando até o consultório
+    do médico da cidade. A recepcionista, assustada, chama o doutor Joseph R. Barnes, que o leva para a
+    sala de exames. Antes de examiná-lo, o médico cobra a consulta, e Arthur paga na hora.
   chapter: chapter-6
   order: 22
   source_url: https://reddead.fandom.com/wiki/A_Fork_in_the_Road
 - slug: icarus-and-friends
   name_en: Icarus and Friends
   name_pt: Ícaro e Amigos
+  description_en: 'Sadie''s contact, Arturo Bullard, agrees to take Arthur in his hot air balloon to scout
+    out the Sisika Penitentiary.
+  
+  
+    Arthur arrives at Doyle''s Tavern in Saint Denis to meet Sadie, in order to discuss how to rescue John
+    Marston from Sisika Penitentiary. They head outside and ride through town, as Sadie tells Arthur about
+    her plan - a hot air balloon, to scout the prison from above to make sure John is actually still there.'
+  description_pt: 'Arturo Bullard, contato de Sadie, aceita levar Arthur no seu balão de ar quente para
+    observar a Penitenciária de Sisika.
+  
+  
+    Arthur encontra Sadie na Doyle''s Tavern, em Saint Denis, para discutir como resgatar John Marston.
+    Os dois atravessam a cidade a cavalo enquanto Sadie explica o plano: um balão para observar a prisão
+    de cima e confirmar que John ainda está lá.'
   chapter: chapter-6
   order: 23
   source_url: https://reddead.fandom.com/wiki/Icarus_and_Friends
 - slug: do-not-seek-absolution-i
   name_en: Do Not Seek Absolution I
   name_pt: Não Busque Absolvição - Parte I
+  description_en: 'This mission can be completed in both Chapter 5 and Chapter 6. It will not be available
+    if Arthur has low Honor.
+  
+  
+    Edith Downes tells Arthur that her son, Archie, is working at the Annesburg Mine. Arthur heads to the
+    mine, to find Archie being goaded by the foreman, Mr. Dockery.
+  
+  
+    Arthur arrives at the mine in Annesburg, and finds the miners tormenting Archie Downes. Arthur threatens
+    the men, telling them to leave Archie alone. The foreman, Mr. Dockery, quickly becomes irritated, and
+    confronts Arthur.'
+  description_pt: 'Pode ser feita no Capítulo 5 ou no 6. Não fica disponível se Arthur estiver com honra
+    baixa.
+  
+  
+    Edith Downes conta a Arthur que o filho, Archie, trabalha na mina de Annesburg. Lá, Arthur encontra
+    os mineiros atormentando Archie e manda que o deixem em paz. O capataz, Sr. Dockery, se irrita e o confronta.'
   chapter: chapter-6
   order: 24
   tags:
@@ -169,6 +436,18 @@ items:
 - slug: of-men-and-angels-i
   name_en: Of Men and Angels I
   name_pt: Sobre Homens e Anjos - Parte I
+  description_en: 'The quest becomes available during Chapter 5 or 6. It has to be played prior to Trelawny''s
+    mission "The Fine Art of Conversation" or it will become unavailable after that.
+  
+  
+    Optional Honor Mission, required for the "Lending a Hand" Trophy/Achievement. Only available if "Brothers
+    and Sisters, One and All" was completed in Chapter 4.'
+  description_pt: 'Fica disponível no Capítulo 5 ou 6 e precisa ser feita antes da missão de Trelawny "The
+    Fine Art of Conversation", senão deixa de estar disponível.
+  
+  
+    Missão opcional de honra, necessária para o troféu/conquista "Lending a Hand". Só aparece se "Brothers
+    and Sisters, One and All" tiver sido concluída no Capítulo 4.'
   chapter: chapter-6
   order: 25
   tags:
@@ -177,6 +456,18 @@ items:
 - slug: of-men-and-angels-ii
   name_en: Of Men and Angels II
   name_pt: Sobre Homens e Anjos - Parte II
+  description_en: 'The quest becomes available during Chapter 5 or 6. It has to be played prior to Trelawny''s
+    mission "The Fine Art of Conversation" or it will become unavailable after that.
+  
+  
+    Optional Honor Mission, required for the "Lending a Hand" Trophy/Achievement. Only available if "Brothers
+    and Sisters, One and All" was completed in Chapter 4.'
+  description_pt: 'Fica disponível no Capítulo 5 ou 6 e precisa ser feita antes da missão de Trelawny "The
+    Fine Art of Conversation", senão deixa de estar disponível.
+  
+  
+    Missão opcional de honra, necessária para o troféu/conquista "Lending a Hand". Só aparece se "Brothers
+    and Sisters, One and All" tiver sido concluída no Capítulo 4.'
   chapter: chapter-6
   order: 26
   tags:
@@ -185,6 +476,10 @@ items:
 - slug: do-not-seek-absolution-ii
   name_en: Do Not Seek Absolution II
   name_pt: Não Busque Absolvição - Parte II
+  description_en: Unwilling to accept Arthur's money, Edith Downes continues to sell her body. Worried for
+    his mother's safety, Archie Downes asks Arthur to head to Willard's Rest to look for her.
+  description_pt: Sem aceitar o dinheiro de Arthur, Edith Downes continua se prostituindo. Preocupado com
+    a segurança da mãe, Archie Downes pede que Arthur vá até Willard's Rest procurá-la.
   chapter: chapter-6
   order: 27
   tags:

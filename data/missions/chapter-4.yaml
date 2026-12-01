@@ -19,24 +19,84 @@ items:
 - slug: the-joys-of-civilization
   name_en: The Joys of Civilization
   name_pt: Os Prazeres da Civilização
+  description_en: 'Having just arrived in Saint Denis, Dutch and Arthur ask around the Bastille Saloon for
+    information on Angelo Bronte.
+  
+  
+    Arthur arrives at the saloon, and someone aims a gun at his head telling him to surrender. However,
+    it is just Dutch having a bit of fun. He and Arthur talk about the city and how the bar should have
+    some leads about Angelo Bronte. Dutch has already had no luck, so he tells Arthur to try himself and
+    leaves. Arthur enters the bar and asks the bartender for information on Bronte. The bartender, however,
+    refuses to divulge anything.'
+  description_pt: 'Recém-chegados a Saint Denis, Dutch e Arthur procuram informações sobre Angelo Bronte
+    no Bastille Saloon.
+  
+  
+    Quando Arthur chega ao saloon, alguém aponta uma arma para a cabeça dele e manda que se renda, mas é
+    só Dutch se divertindo. Os dois conversam sobre a cidade e sobre as pistas que o bar pode ter. Dutch
+    não conseguiu nada e pede que Arthur tente. O barman, porém, se recusa a falar sobre Bronte.'
   chapter: chapter-4
   order: 1
   source_url: https://reddead.fandom.com/wiki/The_Joys_of_Civilization
 - slug: no-no-and-thrice-no
   name_en: No, No and Thrice, No
   name_pt: Não, não e Três Vezes não
+  description_en: 'Susan and Arthur head to the Foreman Brothers'' hideout to rescue Tilly, who has been
+    kidnapped.
+  
+  
+    In camp, Arthur greets Mary-Beth and the two talk while having a smoke. Susan Grimshaw interrupts the
+    conversation and tells Arthur that Tilly has been taken by the Foreman Brothers. She grabs a revolver
+    and tells Arthur to come with her to rescue Tilly who the Foreman Brothers took to a place called Radley''s
+    House.'
+  description_pt: 'Susan e Arthur vão ao esconderijo dos irmãos Foreman para resgatar Tilly, que foi sequestrada.
+  
+  
+    No acampamento, Arthur conversa com Mary-Beth enquanto fumam, até Susan Grimshaw interromper: os Foreman
+    levaram Tilly para um lugar chamado Radley''s House. Ela pega um revólver e chama Arthur para ir junto.'
   chapter: chapter-4
   order: 2
   source_url: https://reddead.fandom.com/wiki/No,_No_and_Thrice,_No
 - slug: angelo-bronte-a-man-of-honor
   name_en: Angelo Bronte, A Man of Honor
   name_pt: Angelo Bronte, um Homem de Honra
+  description_en: 'Arthur, John, and Dutch head to Angelo Bronte''s mansion to get Jack back. Bronte asks
+    the gang to clear out the local graveyard of thieves in return for Jack.
+  
+  
+    Arthur meets Dutch and John in the park, across the street from Angelo Bronte''s house. As they approach
+    the house, Arthur worries that if they get violent, Jack will likely get killed, but Dutch says that
+    if they stay calm, it will be fine.'
+  description_pt: 'Arthur, John e Dutch vão à mansão de Angelo Bronte para trazer Jack de volta. Em troca
+    do menino, Bronte pede que o bando livre o cemitério da cidade de uns ladrões.
+  
+  
+    Arthur encontra Dutch e John no parque em frente à casa de Bronte. No caminho, Arthur teme que Jack
+    seja morto se a coisa ficar violenta, mas Dutch garante que, se mantiverem a calma, vai dar tudo certo.'
   chapter: chapter-4
   order: 3
   source_url: https://reddead.fandom.com/wiki/Angelo_Bronte,_A_Man_of_Honor
 - slug: help-a-brother-out
   name_en: Help a Brother Out
   name_pt: Ajudando um Irmão
+  description_en: 'Brother Dorkins asks Arthur to investigate a nearby shop suspected of acting as a front
+    for human trafficking.
+  
+  
+    While walking in Saint Denis, Arthur encounters a monk named Dorkins. Dorkins asks Arthur to donate
+    money to the church, and he can either agree to donate or refuse. Dorkins will then ask him to go to
+    the local fence, who he believes is illegally trafficking children from the Spanish isles.
+  
+  
+    Arthur enters the store and the owner greets him. Arthur can intimidate the shop owner until he reveals
+    where the hostages are located.'
+  description_pt: 'O irmão Dorkins pede que Arthur investigue uma loja suspeita de servir de fachada para
+    tráfico de pessoas.
+  
+  
+    Andando por Saint Denis, Arthur encontra o monge Dorkins, que pede uma doação para a igreja (Arthur
+    pode doar ou recusar). Depois, ele pede que Arthur vá ao receptador local, que estaria traficando crianças
+    das ilhas espanholas. Na loja, Arthur pode intimidar o dono até ele revelar onde estão os reféns.'
   chapter: chapter-4
   order: 4
   tags:
@@ -46,42 +106,95 @@ items:
 - slug: horsemen-apocalypses
   name_en: Horsemen, Apocalypses
   name_pt: Cavaleiros, Apocalipses
+  description_en: While planning the Saint Denis trolley robbery, Dutch notices a wave of O'Driscolls attacking
+    the camp, but not before displaying Kieran's corpse.
+  description_pt: Enquanto Dutch planeja o roubo à estação de bondes de Saint Denis, uma leva de O'Driscolls
+    ataca o acampamento, não sem antes exibir o cadáver de Kieran.
   chapter: chapter-4
   order: 5
   source_url: https://reddead.fandom.com/wiki/Horsemen,_Apocalypses
 - slug: urban-pleasures
   name_en: Urban Pleasures
   name_pt: Prazeres Urbanos
+  description_en: After receiving a tip from Angelo Bronte about a trolley station in Saint Denis holding
+    a large amount of cash, Dutch, Arthur and Lenny meet to rob it.
+  description_pt: Depois de uma dica de Angelo Bronte sobre uma estação de bondes de Saint Denis com muito
+    dinheiro guardado, Dutch, Arthur e Lenny se reúnem para roubá-la.
   chapter: chapter-4
   order: 6
   source_url: https://reddead.fandom.com/wiki/Urban_Pleasures
 - slug: country-pursuits
   name_en: Country Pursuits
   name_pt: Um Passeio pelo Pântano
+  description_en: Before they can rob the Saint Denis bank, Dutch convinces Arthur that they must kill Angelo
+    Bronte. They visit Thomas, a local fisherman, to procure a skiff for the assault on Bronte's mansion.
+  description_pt: Antes de roubar o banco de Saint Denis, Dutch convence Arthur de que precisam matar Angelo
+    Bronte. Eles visitam Thomas, um pescador local, para conseguir um barco para o ataque à mansão de Bronte.
   chapter: chapter-4
   order: 7
   source_url: https://reddead.fandom.com/wiki/Country_Pursuits
 - slug: revenge-is-a-dish-best-eaten
   name_en: Revenge is a Dish Best Eaten
   name_pt: A Vingança é um Prato que se Come
+  description_en: Gang members Dutch van der Linde, Arthur Morgan, John Marston, Bill Williamson, and Lenny
+    Summers attack Bronte's mansion from the river to get rid of the threat of Bronte's men and to take
+    revenge for the trolley station setup.
+  description_pt: Dutch van der Linde, Arthur Morgan, John Marston, Bill Williamson e Lenny Summers atacam
+    a mansão de Bronte pelo rio para acabar com a ameaça dos homens dele e se vingar da armadilha na estação
+    de bondes.
   chapter: chapter-4
   order: 8
   source_url: https://reddead.fandom.com/wiki/Revenge_is_a_Dish_Best_Eaten
 - slug: banking-the-old-american-art
   name_en: Banking, The Old American Art
   name_pt: Investimentos, a Velha Arte Americana
+  description_en: 'It is the final mission of Chapter 4.
+  
+  
+    The gang prepare to rob the bank in Saint Denis as one final score that would allow them to retire.
+  
+  
+    In order to fund their escape overseas and retirement from the life of crime, the gang prepare for one
+    last job: robbing Lemoyne National Bank in Saint Denis. Dutch is initially unsure about the robbery
+    but is convinced to go ahead with it by Hosea, who tells him that he has been thorough while planning.'
+  description_pt: 'É a última missão do Capítulo 4.
+  
+  
+    O bando se prepara para roubar o banco de Saint Denis: um último grande golpe que permitiria a todos
+    se aposentar.
+  
+  
+    Para pagar a fuga para fora do país e largar a vida de crimes, o alvo é o Lemoyne National Bank. Dutch
+    tem dúvidas no início, mas Hosea o convence a seguir em frente dizendo que planejou tudo com cuidado.'
   chapter: chapter-4
   order: 9
   source_url: https://reddead.fandom.com/wiki/Banking,_The_Old_American_Art
 - slug: the-gilded-cage
   name_en: The Gilded Cage
   name_pt: Gaiatos na Gaiola
+  description_en: 'The gang attend a party hosted by the Mayor of Saint Denis. While at the party, they
+    meet with Bronte, and look for job opportunities.
+  
+  
+    At Shady Belle, Arthur speaks with Hosea before Dutch appears, saying that they need to go and buy themselves
+    some proper clothing for Mayor Lemieux''s garden party that Bronte invited them to, much to Arthur''s
+    disbelief.'
+  description_pt: 'O bando vai a uma festa oferecida pelo prefeito de Saint Denis, onde encontra Bronte
+    e procura oportunidades de trabalho.
+  
+  
+    Em Shady Belle, Arthur conversa com Hosea até Dutch aparecer dizendo que precisam comprar roupas decentes
+    para a festa no jardim do prefeito Lemieux, para a qual Bronte os convidou, para espanto de Arthur.'
   chapter: chapter-4
   order: 10
   source_url: https://reddead.fandom.com/wiki/The_Gilded_Cage
 - slug: fatherhood-and-other-dreams
   name_en: Fatherhood and Other Dreams
   name_pt: Paternidade e Outros Sonhos
+  description_en: Mary asks Arthur for help with her father, who has become consumed by a gambling addiction.
+    Arthur must retrieve a valuable family heirloom Mary's father has sold off.
+  description_pt: Mary pede ajuda a Arthur com o pai, que está tomado pelo vício em jogo. Arthur precisa
+    recuperar uma valiosa herança de família que o pai de Mary vendeu.
   chapter: chapter-4
   order: 11
   tags:
@@ -90,24 +203,66 @@ items:
 - slug: a-fine-night-of-debauchery
   name_en: A Fine Night of Debauchery
   name_pt: Uma Noite Debochada
+  description_en: While at the Mayor's party, the Van der Linde gang learned of a poker tournament being
+    held on the Grand Korrigan riverboat at the docks in Saint Denis. Leopold Strauss and Josiah Trelawny
+    fix a game so Arthur Morgan can win big on the tables.
+  description_pt: Na festa do prefeito, o bando Van der Linde soube de um torneio de pôquer no barco a vapor
+    Grand Korrigan, no cais de Saint Denis. Leopold Strauss e Josiah Trelawny armam o jogo para Arthur Morgan
+    ganhar alto nas mesas.
   chapter: chapter-4
   order: 12
   source_url: https://reddead.fandom.com/wiki/A_Fine_Night_of_Debauchery
 - slug: american-fathers-i
   name_en: American Fathers I
   name_pt: Pais Americanos - Parte I
+  description_en: 'Dutch mentioned that the gang might be able to help Evelyn Miller with lobbying officials
+    in Saint Denis on behalf of Rains Fall, the Native American Chief, so Arthur goes to meet him.
+  
+  
+    After seeing Rains Fall, Eagle Flies and Evelyn Miller at Saint Denis Mayor Henri Lemieux''s party,
+    Arthur visits them outside the Saint Denis courthouse. They discuss the current situation among the
+    Wapiti Indians, believing that Leviticus Cornwall''s acquisition of their reservation may be illegal
+    and that this could be proven by certain documents, which, in turn, would stop Cornwall''s plans for
+    it altogether.'
+  description_pt: 'Dutch comentou que o bando poderia ajudar Evelyn Miller a pressionar autoridades de Saint
+    Denis em nome de Rains Fall, chefe nativo americano, e Arthur vai encontrá-lo.
+  
+  
+    Depois de ver Rains Fall, Eagle Flies e Evelyn Miller na festa do prefeito Henri Lemieux, Arthur os
+    encontra em frente ao tribunal de Saint Denis. Eles falam da situação dos índios Wapiti: acreditam que
+    a tomada da reserva por Leviticus Cornwall pode ser ilegal e que certos documentos provariam isso, acabando
+    de vez com os planos dele.'
   chapter: chapter-4
   order: 13
   source_url: https://reddead.fandom.com/wiki/American_Fathers_I
 - slug: american-fathers-ii
   name_en: American Fathers II
   name_pt: Pais Americanos - Parte II
+  description_en: 'Arthur meets Eagle Flies outside Cornwall Kerosene & Tar and prepares to break in to
+    steal a report on the oil reserves at the Wapiti Indian Reservation.
+  
+  
+    Arthur meets up with Eagle Flies near the oil fields. Eagle Flies suggests that, in order to get into
+    the refinery unnoticed, Arthur could try hiding in one of the wagons that often enter it. He also tells
+    Arthur to call him if needed, to which Arthur pointedly tells Eagle Flies that the whole idea is that
+    he doesn’t get involved.'
+  description_pt: 'Arthur encontra Eagle Flies em frente à Cornwall Kerosene & Tar e se prepara para invadir
+    o lugar e roubar um relatório sobre as reservas de petróleo na Reserva Indígena Wapiti.
+  
+  
+    Perto dos campos de petróleo, Eagle Flies sugere que Arthur entre na refinaria escondido numa das carroças
+    que entram lá e diz para chamá-lo se precisar. Arthur responde, sem rodeios, que a ideia é justamente
+    ele não se envolver.'
   chapter: chapter-4
   order: 14
   source_url: https://reddead.fandom.com/wiki/American_Fathers_II
 - slug: brothers-and-sisters-one-and-all
   name_en: Brothers and Sisters, One and All
   name_pt: Irmãos e Irmãs, sem Exceção
+  description_en: A street kid steals Sister Calderón's crucifix. Arthur chases the kid throughout Saint
+    Denis. After Arthur retrieves the crucifix, he runs into Edith Downes, who sets the law on him.
+  description_pt: Um menino de rua rouba o crucifixo da irmã Calderón, e Arthur o persegue por Saint Denis.
+    Depois de recuperar o crucifixo, ele dá de cara com Edith Downes, que chama a polícia para ele.
   chapter: chapter-4
   order: 15
   tags:
@@ -117,6 +272,26 @@ items:
 - slug: money-lending-and-other-sins-v
   name_en: Money Lending and Other Sins V
   name_pt: Agiotagem e Outros Pecados - Parte V
+  description_en: 'It takes place in Chapter 4.
+  
+  
+    Leopold Strauss wants the player to collect another overdue debt from a fisherman by the name of Algie
+    Davison.
+  
+  
+    Once Arthur arrives at Catfish Jacksons, he finds Algie sleeping near the water. Algie takes Arthur
+    inside his home to give him the money. In the kitchen, he orders his son Nate to serve a drink to them,
+    while he looks for a box of money under the sink. The player can then choose to either drink the tea
+    or take the empty box from Algie.'
+  description_pt: 'Acontece no Capítulo 4.
+  
+  
+    Leopold Strauss quer que Arthur cobre outra dívida atrasada, de um pescador chamado Algie Davison.
+  
+  
+    Em Catfish Jacksons, Arthur encontra Algie dormindo perto da água. Algie o leva para dentro de casa
+    para pagar. Na cozinha, manda o filho Nate servir uma bebida enquanto procura uma caixa de dinheiro
+    debaixo da pia. O jogador pode beber o chá ou tirar a caixa vazia das mãos de Algie.'
   chapter: chapter-4
   order: 16
   tags:

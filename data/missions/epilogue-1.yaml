@@ -19,66 +19,253 @@ items:
 - slug: the-wheel
   name_en: The Wheel
   name_pt: A Vida não Para
+  description_en: 'It is also the first mission that the player controls the secondary protagonist, John
+    Marston.
+  
+  
+    Several years after fleeing Dutch and the gang, John, Abigail and Jack look for work in the town of
+    Strawberry.
+  
+  
+    The Marston family rides a wagon through Big Valley after fleeing an incident in which John allegedly
+    shot a man. As they travel, John and his family discuss their uncertain future before deciding to head
+    to Strawberry, where they hope to keep a low profile.'
+  description_pt: 'É também a primeira missão em que o jogador controla o protagonista secundário, John
+    Marston.
+  
+  
+    Anos depois de fugir de Dutch e do bando, John, Abigail e Jack procuram trabalho na cidade de Strawberry.
+  
+  
+    A família atravessa Big Valley numa carroça, fugindo de um incidente em que John teria atirado num homem.
+    No caminho, conversam sobre o futuro incerto e decidem ir para Strawberry, onde esperam passar despercebidos.'
   chapter: epilogue-1
   order: 1
   source_url: https://reddead.fandom.com/wiki/The_Wheel
 - slug: simple-pleasures
   name_en: Simple Pleasures
   name_pt: Prazeres Simples
+  description_en: 'Using the pseudonym "Jim Milton," John has secured a job as a hand at Pronghorn Ranch,
+    and gets to work.
+  
+  
+    John enters the blacksmith''s shop at Pronghorn Ranch, where he meets with the ranch foreman, Tom Dickens,
+    and owner David Geddes. John inadvertently reveals his real name to Geddes before quickly correcting
+    himself and introducing himself under the alias "Jim Milton." Although the mistake briefly raises Dickens''
+    suspicion, the conversation continues without incident. Before leaving, Geddes commends John for his
+    role in defending the ranch from the Laramie Gang.'
+  description_pt: 'Usando o nome falso "Jim Milton", John consegue emprego de peão no Rancho Pronghorn e
+    começa a trabalhar.
+  
+  
+    Na ferraria do rancho, ele conhece o capataz, Tom Dickens, e o dono, David Geddes. Sem querer, John
+    diz o nome verdadeiro a Geddes antes de se corrigir e se apresentar como "Jim Milton". O deslize deixa
+    Dickens desconfiado, mas a conversa segue. Antes de sair, Geddes elogia John por ter ajudado a defender
+    o rancho da Gangue Laramie.'
   chapter: epilogue-1
   order: 2
   source_url: https://reddead.fandom.com/wiki/Simple_Pleasures
 - slug: farming-for-beginners
   name_en: Farming, For Beginners
   name_pt: Como Ser um Fazendeiro, para Iniciantes
+  description_en: 'John works a day at the ranch, helping to build a fence, and looking after livestock.
+  
+  
+    Tom Dickens is seen building a fence and asks John to help him. He talks with John and shows him how
+    to build the fence. Tom tells John that he has to get back to work and leaves John to build the remaining
+    sections of the fence. John continues to work throughout the day.'
+  description_pt: 'John passa um dia trabalhando no rancho, ajudando a construir uma cerca e cuidando dos
+    animais.
+  
+  
+    Tom Dickens está erguendo uma cerca e pede ajuda. Ele mostra a John como fazer, volta para o próprio
+    trabalho e deixa John terminar o resto. John segue trabalhando o dia inteiro.'
   chapter: epilogue-1
   order: 3
   source_url: https://reddead.fandom.com/wiki/Farming,_For_Beginners
 - slug: fatherhood-for-beginners
   name_en: Fatherhood, For Beginners
   name_pt: Como Ser Pai, para Iniciantes
+  description_en: 'With the other ranch hands busy, and Geddes heading in to town, John takes on more work
+    on the ranch.
+  
+  
+    John finds David Geddes talking to Abe about the amount of work to be done and a lack of ranch hands
+    on duty. Geddes asks John to help his wife and his youngest son Duncan while Abe searches for some missing
+    horses.
+  
+  
+    Duncan is having trouble taming a Morgan named Jeremiah. John calms him down easily so Duncan asks for
+    lessons on how to bond with a horse. John agrees but first takes Jeremiah for a ride to let loose some
+    energy.'
+  description_pt: 'Com os outros peões ocupados e Geddes indo à cidade, John assume mais tarefas no rancho.
+  
+  
+    John encontra David Geddes conversando com Abe sobre o excesso de trabalho e a falta de peões. Geddes
+    pede que John ajude a esposa dele e o filho caçula, Duncan, enquanto Abe procura uns cavalos desaparecidos.
+  
+  
+    Duncan não consegue domar um Morgan chamado Jeremiah. John acalma o cavalo com facilidade, e Duncan
+    pede aulas de como criar laço com um cavalo. John aceita, mas antes sai para cavalgar com Jeremiah e
+    gastar a energia dele.'
   chapter: epilogue-1
   order: 4
   source_url: https://reddead.fandom.com/wiki/Fatherhood,_For_Beginners
 - slug: old-habits
   name_en: Old Habits
   name_pt: Velhos Hábitos
+  description_en: 'A gang of hired-guns cause trouble on Pronghorn Ranch.
+  
+  
+    John wakes up one morning on the ranch to hear a commotion outside. He heads out to see two Laramie
+    Gang members and the leader of the gang terrorizing and harassing Abe.
+  
+  
+    John threatens the gang leader, which leads to a fistfight. John nearly wins the brawl, but is stopped
+    before doing so by Abigail. The leader then begins to harass Abigail, and proceeds to threaten John
+    and swears that he and his gang will return. The three gang members then finally leave the ranch.'
+  description_pt: 'Um bando de pistoleiros de aluguel arruma confusão no Rancho Pronghorn.
+  
+  
+    John acorda com barulho do lado de fora e encontra dois membros da Gangue Laramie e o líder deles intimidando
+    Abe. John ameaça o líder e os dois partem para a briga. John quase vence, mas Abigail o impede. O líder
+    então passa a assediar Abigail, ameaça John e jura que vai voltar antes de ir embora com os outros.'
   chapter: epilogue-1
   order: 5
   source_url: https://reddead.fandom.com/wiki/Old_Habits
 - slug: fatherhood-for-idiots
   name_en: Fatherhood, For Idiots
   name_pt: Como Ser Pai, para Idiotas
+  description_en: 'John juggles fatherhood and his multiple identities as he heads to Strawberry with Jack
+    to collect mail for Geddes, and a package for Abigail.
+  
+  
+    Upon returning home, John complains to Abigail about how he''s struggling to cope with working as a
+    ranch hand as all his skills are criminal. To console him, Abigail mentions hearing about Beecher''s
+    Hope, where they could move on, getting a bank loan, and "be happy". John angrily tells her that he
+    still has a price on him, making bank loans impossible. The two argue, visibly upsetting Jack.'
+  description_pt: 'John tenta equilibrar a paternidade e suas várias identidades ao ir a Strawberry com
+    Jack buscar a correspondência de Geddes e um pacote para Abigail.
+  
+  
+    De volta para casa, John reclama com Abigail que não consegue se acostumar ao trabalho de peão, já que
+    tudo o que sabe fazer é crime. Para consolá-lo, Abigail fala de Beecher''s Hope, onde poderiam recomeçar
+    com um empréstimo do banco e "ser felizes". John responde, irritado, que ainda há uma recompensa pela
+    cabeça dele, o que torna o empréstimo impossível. Os dois discutem, e Jack fica visivelmente abalado.'
   chapter: epilogue-1
   order: 6
   source_url: https://reddead.fandom.com/wiki/Fatherhood,_For_Idiots
 - slug: jim-milton-rides-again
   name_en: Jim Milton Rides, Again?
   name_pt: Jim Milton Ataca, Novamente?
+  description_en: 'John is thanked by Mr. Geddes for his help with the Laramie Gang, and John turns in for
+    the night, only to be woken by a raid on the ranch.
+  
+  
+    During the night, the Laramie Gang conducts a raid on the ranch, setting fire to stables and buildings
+    and stealing cattle. Mr. Geddes asks John, Tom and Abe to get his cattle back. John mounts his horse
+    with his guns and rides for Hanging Dog Ranch, the base of the gang.'
+  description_pt: 'O Sr. Geddes agradece a John pela ajuda contra a Gangue Laramie, e John vai dormir, até
+    ser acordado por um ataque ao rancho.
+  
+  
+    Durante a noite, a Gangue Laramie ataca, põe fogo nos estábulos e nas construções e rouba o gado. Geddes
+    pede que John, Tom e Abe recuperem os animais. John pega as armas e cavalga até o Rancho Hanging Dog,
+    base da gangue.'
   chapter: epilogue-1
   order: 7
   source_url: https://reddead.fandom.com/wiki/Jim_Milton_Rides,_Again%3F
 - slug: motherhood
   name_en: Motherhood
   name_pt: Maternidade
+  description_en: 'John receives a telegram from Sadie Adler.
+  
+  
+    At Pronghorn Ranch, John receives a telegram from Sadie Adler, asking him to meet her at the saloon
+    in Valentine. Surprised to hear from his old friend, John returns to his cabin to tell Abigail about
+    the message, only to discover that she and Jack have left.
+  
+  
+    He finds a note left by Abigail explaining that she has taken Jack and left the ranch. In the letter,
+    Abigail says she can no longer tolerate John''s constant habit of getting into trouble, whether through
+    his own actions or by coming to the aid of strangers.'
+  description_pt: 'John recebe um telegrama de Sadie Adler.
+  
+  
+    No Rancho Pronghorn, o telegrama de Sadie pede que ele a encontre no saloon de Valentine. Surpreso com
+    notícias da velha amiga, John volta à cabana para contar a Abigail e descobre que ela e Jack foram embora.
+  
+  
+    Ele encontra um bilhete de Abigail explicando que levou Jack e deixou o rancho: ela não aguenta mais
+    a mania de John de se meter em confusão, seja por conta própria, seja ajudando desconhecidos.'
   chapter: epilogue-1
   order: 8
   source_url: https://reddead.fandom.com/wiki/Motherhood
 - slug: gainful-employment
   name_en: Gainful Employment
   name_pt: Emprego Lucrativo
+  description_en: 'After receiving a telegram from Sadie Adler, John Marston meets her in Valentine and
+    helps her with some bounty hunting work.
+  
+  
+    John finds Sadie in Smithfield''s Saloon, in a quarrel with two other patrons who are harassing her.
+    Sadie demands them to stop, but one of the patrons named Bubba retorts “or what?” In response, Sadie
+    stabs Bubba through the hand and smashes a glass cup at the second patron, Jeb. John then intervenes
+    and orders them to leave before she “kills us all.”'
+  description_pt: 'Depois do telegrama de Sadie Adler, John Marston a encontra em Valentine e a ajuda num
+    trabalho de caça a recompensas.
+  
+  
+    No Smithfield''s Saloon, John encontra Sadie discutindo com dois clientes que a importunam. Sadie manda
+    pararem, e um deles, Bubba, retruca: "senão o quê?". Sadie crava uma faca na mão de Bubba e quebra um
+    copo no outro, Jeb. John intervém e manda os dois irem embora antes que ela "mate todo mundo".'
   chapter: epilogue-1
   order: 9
   source_url: https://reddead.fandom.com/wiki/Gainful_Employment
 - slug: the-landowning-classes
   name_en: The Landowning Classes
   name_pt: A Classe Proprietária
+  description_en: 'It is one of the few missions in the game to be presented entirely by a single cutscene.
+  
+  
+    Mr. Geddes gave a credit reference to use at the bank in Blackwater.
+  
+  
+    John knocks on the wall outside Atherton''s office after the bank clerk directs him there. Atherton
+    looks up and asks what he wants. John explains that he is seeking a loan to purchase property at Beecher''s
+    Hope. When asked for his surname, John gives his real name before awkwardly attempting to cover the
+    mistake by claiming that the locals know him as "Milton," insisting it is merely a joke.'
+  description_pt: 'É uma das poucas missões do jogo apresentadas inteiramente numa única cena.
+  
+  
+    O Sr. Geddes deu a John uma carta de referência para usar no banco de Blackwater.
+  
+  
+    Indicado pelo caixa, John bate na parede da sala de Atherton e explica que quer um empréstimo para comprar
+    a propriedade de Beecher''s Hope. Quando perguntam o sobrenome, John dá o verdadeiro e tenta disfarçar,
+    sem jeito, dizendo que na região o conhecem como "Milton" e que era só uma brincadeira.'
   chapter: epilogue-1
   order: 10
   source_url: https://reddead.fandom.com/wiki/The_Landowning_Classes
 - slug: home-of-the-gentry
   name_en: Home of the Gentry?
   name_pt: Misturando-se com a Gentalha?
+  description_en: 'Before he can purchase Beecher''s Hope, John must inspect the land and move on any illegal
+    tenants. Back in Blackwater, he runs into an old friend.
+  
+  
+    After speaking to Ansel Atherton about purchasing Beecher''s Hope in Blackwater, he tells John that
+    with David Geddes vouching for him the bank will provide him a loan to buy the property, but the conditions
+    are going to be heavily in the bank''s favor given his circumstances. Atherton asks John to head out
+    to the ranch and deal with squatters there who have been causing problems for his bank whilst he prepares
+    the paperwork for John''s loan.'
+  description_pt: 'Antes de comprar Beecher''s Hope, John precisa vistoriar a terra e expulsar quem a ocupa
+    ilegalmente. De volta a Blackwater, ele reencontra um velho amigo.
+  
+  
+    Ansel Atherton diz que, com a garantia de David Geddes, o banco vai emprestar o dinheiro, mas em condições
+    muito favoráveis ao banco, dada a situação de John. Enquanto prepara a papelada, Atherton pede que John
+    vá ao rancho resolver o problema dos invasores que vêm dando dor de cabeça ao banco.'
   chapter: epilogue-1
   order: 11
   source_url: https://reddead.fandom.com/wiki/Home_of_the_Gentry%3F

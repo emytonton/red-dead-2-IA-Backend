@@ -19,54 +19,153 @@ items:
 - slug: who-is-not-without-sin
   name_en: Who is Not Without Sin
   name_pt: Aquele que Nunca Pecou
+  description_en: 'Arthur goes to find out what Reverend Swanson is doing at Flatneck Station.
+  
+  
+    Arthur arrives at Flatneck Station to look for Reverend Swanson. He finds him beyond intoxicated, playing
+    poker with two men named Luther and Marvin. After he passes out, Luther asks Arthur to play the Reverend''s
+    hand.
+  
+  
+    If Arthur does, he will play poker with the men until either one of them busts out, until five hands
+    have been played, or if the player decides to simply leave the game. Arthur gets up to leave, and notices
+    that Swanson has gone.'
+  description_pt: 'Arthur vai descobrir o que o Reverendo Swanson está fazendo na Estação Flatneck.
+  
+  
+    Lá, encontra o reverendo completamente bêbado, jogando pôquer com dois homens, Luther e Marvin. Quando
+    ele apaga, Luther pede para Arthur jogar no lugar dele.
+  
+  
+    Se Arthur aceitar, joga até alguém quebrar, até cinco mãos serem jogadas ou até o jogador decidir sair
+    da mesa. Ao se levantar para ir embora, Arthur percebe que Swanson sumiu.'
   chapter: chapter-2
   order: 1
   source_url: https://reddead.fandom.com/wiki/Who_is_Not_Without_Sin
 - slug: a-strange-kindness
   name_en: A Strange Kindness
   name_pt: Uma Estranha Gentileza
+  description_en: 'It is the final mission of Chapter 2.
+  
+  
+    Wanting the gang to lie low after the trouble in Valentine, Dutch asks Arthur and Charles to scout out
+    a new camp location at Dewberry Creek.
+  
+  
+    After getting involved in a shootout in Valentine, Arthur rides back to camp to find the gang packing
+    up. Dutch says that Micah told him of a good hideout spot at Dewberry Creek, and sends Arthur and Charles
+    to check it out.'
+  description_pt: 'É a última missão do Capítulo 2.
+  
+  
+    Querendo que o bando fique escondido depois da confusão em Valentine, Dutch pede a Arthur e Charles
+    que examinem um novo lugar para o acampamento em Dewberry Creek.
+  
+  
+    Depois de se envolver num tiroteio em Valentine, Arthur volta e encontra o bando arrumando as coisas.
+    Dutch conta que Micah indicou um bom esconderijo em Dewberry Creek e manda Arthur e Charles conferir.'
   chapter: chapter-2
   order: 2
   source_url: https://reddead.fandom.com/wiki/A_Strange_Kindness
 - slug: exit-pursued-by-a-bruised-ego
   name_en: Exit Pursued by a Bruised Ego
   name_pt: Procurado por um Ego Ferido
+  description_en: After spotting a huge bear up by the Dakota River, Hosea and Arthur ride out and track
+    it.
+  description_pt: Depois de avistarem um urso enorme perto do Rio Dakota, Hosea e Arthur saem para rastreá-lo.
   chapter: chapter-2
   order: 3
   source_url: https://reddead.fandom.com/wiki/Exit_Pursued_by_a_Bruised_Ego
 - slug: the-spines-of-america
   name_en: The Spines of America
   name_pt: O Sustento da América
+  description_en: To prove their business credentials to the Emerald Ranch fence, Seamus, Arthur, and Hosea
+    attempt to rob a stagecoach from Old Bob Crawford at Carmody Dell.
+  description_pt: Para provar ao receptador de Emerald Ranch que são do ramo, Seamus, Arthur e Hosea tentam
+    roubar uma diligência do velho Bob Crawford em Carmody Dell.
   chapter: chapter-2
   order: 4
   source_url: https://reddead.fandom.com/wiki/The_Spines_of_America
 - slug: the-sheep-and-the-goats
   name_en: The Sheep and the Goats
   name_pt: As Ovelhas e as Cabras
+  description_en: 'Arthur helps John with a plan to rustle a herd of sheep and sell them at auction in Valentine.
+  
+  
+    After selling the sheep, Arthur, John, Dutch and Strauss are confronted by Leviticus Cornwall and his
+    henchmen, which turns into a shootout.'
+  description_pt: 'Arthur ajuda John num plano para roubar um rebanho de ovelhas e vendê-las no leilão de
+    Valentine.
+  
+  
+    Depois da venda, Arthur, John, Dutch e Strauss são confrontados por Leviticus Cornwall e seus capangas,
+    e tudo termina em tiroteio.'
   chapter: chapter-2
   order: 5
   source_url: https://reddead.fandom.com/wiki/The_Sheep_and_the_Goats
 - slug: polite-society-valentine-style
   name_en: Polite Society, Valentine Style
   name_pt: Alta Sociedade, no Estilo de Valentine
+  description_en: In search of new leads for the gang, Karen, Tilly and Mary-Beth convince Arthur and Uncle
+    to ride out to Valentine with them.
+  description_pt: Em busca de novas oportunidades para o bando, Karen, Tilly e Mary-Beth convencem Arthur
+    e o Tio a ir com elas até Valentine.
   chapter: chapter-2
   order: 6
   source_url: https://reddead.fandom.com/wiki/Polite_Society,_Valentine_Style
 - slug: good-honest-snake-oil
   name_en: Good, Honest, Snake Oil
   name_pt: O Bom e Honesto Óleo de Cobra
+  description_en: Following a tip from the Valentine Sheriff, Arthur attempts to capture and turn in Benedict
+    Allbright, a wanted criminal, out near the Dakota River.
+  description_pt: Seguindo uma dica do xerife de Valentine, Arthur tenta capturar e entregar Benedict Allbright,
+    um criminoso procurado, perto do Rio Dakota.
   chapter: chapter-2
   order: 7
   source_url: https://reddead.fandom.com/wiki/Good,_Honest,_Snake_Oil
 - slug: pouring-forth-oil-i
   name_en: Pouring Forth Oil I
   name_pt: A Todo Vapor - Parte I
+  description_en: 'Following Mary-Beth''s train lead, John and Arthur plan to steal an oil wagon to block
+    the tracks.
+  
+  
+    In camp, Susan Grimshaw informs Arthur that John was looking for him, and is by the tree. When Arthur
+    goes to John, John says that Uncle told him about a potential train robbery that was discovered by Mary-Beth
+    during a trip to Valentine. Arthur is initially reluctant, until John tells him of his idea to get an
+    oil wagon and put it onto the tracks, to force the train driver to stop the train.'
+  description_pt: 'Seguindo a pista de Mary-Beth sobre um trem, John e Arthur planejam roubar uma carroça
+    de petróleo para bloquear os trilhos.
+  
+  
+    No acampamento, Susan Grimshaw avisa Arthur que John o procurava. John conta que o Tio falou de um possível
+    assalto a trem descoberto por Mary-Beth numa ida a Valentine. Arthur hesita até John explicar a ideia:
+    pegar uma carroça de petróleo e colocá-la nos trilhos para obrigar o maquinista a parar o trem.'
   chapter: chapter-2
   order: 8
   source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_I
 - slug: pouring-forth-oil-ii
   name_en: Pouring Forth Oil II
   name_pt: A Todo Vapor - Parte II
+  description_en: 'Arthur steals an oil wagon to use in the train job being planned by John.
+  
+  
+    As part of the plan to rob a train with John Marston, Arthur Morgan travels to Cornwall Kerosene & Tar
+    to steal an oil wagon that will be used during the robbery to stop the train. Arthur manages to take
+    the wagon, and delivers it to Old Trail Rise, where it will remain until "Pouring Forth Oil IV".
+  
+  
+    Alternatively, Arthur can intercept an oil wagon en route to the factory from Valentine, which is particularly
+    safer, but it takes longer to get to the drop off.'
+  description_pt: 'Arthur rouba uma carroça de petróleo para o assalto ao trem que John está planejando.
+  
+  
+    Ele vai até a Cornwall Kerosene & Tar, pega a carroça e a leva até Old Trail Rise, onde ela fica até
+    "Pouring Forth Oil IV".
+  
+  
+    Outra opção é interceptar uma carroça a caminho da fábrica vindo de Valentine: é mais seguro, mas demora
+    mais para chegar ao ponto de entrega.'
   chapter: chapter-2
   order: 9
   tags:
@@ -75,42 +174,134 @@ items:
 - slug: pouring-forth-oil-iii
   name_en: Pouring Forth Oil III
   name_pt: A Todo Vapor - Parte III
+  description_en: 'John and Arthur discuss the final plans before the train job.
+  
+  
+    At camp, Arthur informs John that the oil wagon required for the train robbery has been delivered to
+    the drop-off point and that they are now ready to rob the train. Arthur suggests that they should take
+    another gang member, recommending Charles. John goes to find him, and tells Arthur to meet him at the
+    wagon''s location when he can.
+  
+  
+    Alternatively, if the player failed to complete "Pouring Forth Oil II", John tells Arthur that he got
+    the oil wagon himself.'
+  description_pt: 'John e Arthur acertam os últimos detalhes antes do assalto ao trem.
+  
+  
+    No acampamento, Arthur avisa John que a carroça de petróleo já está no ponto combinado e que estão prontos.
+    Ele sugere levar mais alguém do bando e recomenda Charles. John vai chamá-lo e combina de encontrar
+    Arthur no local da carroça.
+  
+  
+    Se o jogador não tiver concluído "Pouring Forth Oil II", John diz que ele mesmo conseguiu a carroça.'
   chapter: chapter-2
   order: 10
   source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_III
 - slug: pouring-forth-oil-iv
   name_en: Pouring Forth Oil IV
   name_pt: A Todo Vapor - Parte IV
+  description_en: Blocking the tracks with the heavy oil wagon, Arthur, John, Charles and Sean board the
+    train and rob valuables from the rich passengers and baggage car.
+  description_pt: Com os trilhos bloqueados pela pesada carroça de petróleo, Arthur, John, Charles e Sean
+    sobem no trem e roubam os objetos de valor dos passageiros ricos e do vagão de bagagens.
   chapter: chapter-2
   order: 11
   source_url: https://reddead.fandom.com/wiki/Pouring_Forth_Oil_IV
 - slug: a-fisher-of-men
   name_en: A Fisher of Men
   name_pt: Aprendendo a Pescar
+  description_en: 'Arthur does a favor for Abigail and takes Jack out on a fishing trip.
+  
+  
+    Arthur speaks to Abigail in camp, who asks him to do something fun with Jack, as he seems rather bored.
+    Arthur is reluctant at first, but soon agrees. He heads over to Jack and greets him as he is playing
+    in the grass. He invites Jack to come fishing with him. Jack seems interested, so Arthur mounts his
+    horse and lifts Jack up so they can go. On the way, Jack asks Arthur if they are going back to the gang''s
+    previous campsite near Blackwater, as he left his Penny Dreadful storybook there.'
+  description_pt: 'Arthur faz um favor para Abigail e leva Jack para pescar.
+  
+  
+    No acampamento, Abigail pede que Arthur faça algo divertido com Jack, que anda entediado. Arthur reluta,
+    mas aceita. Ele encontra o menino brincando na grama, convida-o para pescar e o coloca no cavalo. No
+    caminho, Jack pergunta se vão voltar ao antigo acampamento perto de Blackwater, onde ele esqueceu seu
+    livrinho de histórias.'
   chapter: chapter-2
   order: 12
   source_url: https://reddead.fandom.com/wiki/A_Fisher_of_Men
 - slug: americans-at-rest
   name_en: Americans at Rest
   name_pt: O Descanso Americano
+  description_en: 'Bill starts a brawl in Smithfield''s Saloon in Valentine as Javier, Charles and Arthur
+    attempt to charm the locals.
+  
+  
+    The player can find Javier at the bar speaking to a pair of women with Charles, after which Arthur promptly
+    scares them away with rudeness. Arthur, Javier, and Charles have a drink and wait for Bill at the bar.
+    They don’t have to wait long; Bill walks in, but he bumps into another patron on the way and headbutts
+    him, starting a bar fight.'
+  description_pt: 'Bill começa uma briga no Smithfield''s Saloon, em Valentine, enquanto Javier, Charles
+    e Arthur tentam encantar os moradores.
+  
+  
+    Javier está no balcão conversando com duas mulheres ao lado de Charles, até Arthur espantá-las com sua
+    grosseria. Os três bebem e esperam Bill. Não demora: Bill entra, esbarra em outro cliente, dá uma cabeçada
+    nele e começa a pancadaria.'
   chapter: chapter-2
   order: 13
   source_url: https://reddead.fandom.com/wiki/Americans_at_Rest
 - slug: the-first-shall-be-last
   name_en: The First Shall Be Last
   name_pt: Os Primeiros Serão os Últimos
+  description_en: 'Following a tip-off on Sean''s whereabouts, Arthur, Trelawny, Javier and Charles track
+    Ike Skelding''s bounty hunters up the Upper Montana River and attempt to rescue Sean.
+  
+  
+    Arthur arrives at Charles and Javier''s camp in a clifftop, just north of Blackwater. He joins the two
+    on the cliff edge, where they are examining the high security in the town.'
+  description_pt: 'Seguindo uma pista sobre o paradeiro de Sean, Arthur, Trelawny, Javier e Charles rastreiam
+    os caçadores de recompensa de Ike Skelding pelo alto do Rio Montana e tentam resgatá-lo.
+  
+  
+    Arthur chega ao acampamento de Charles e Javier no alto de um penhasco ao norte de Blackwater, onde
+    os dois observam a segurança reforçada da cidade.'
   chapter: chapter-2
   order: 14
   source_url: https://reddead.fandom.com/wiki/The_First_Shall_Be_Last
 - slug: paying-a-social-call
   name_en: Paying a Social Call
   name_pt: Fazendo uma Visitinha
+  description_en: 'Under the threat of torture, Kieran leads Arthur, John and Bill out to Six Point Cabin
+    where he claims Colm O''Driscoll is holed up.
+  
+  
+    Arthur confronts Kieran, who''s been tied to a tree in camp, about the O''Driscolls. Bill and Dutch
+    approach, and they decide to threaten Kieran. Dutch orders Bill to "geld" (castrate) Kieran straight
+    away, to which Bill finds some burning hot tongs and prepares to use them on Kieran. Before this can
+    happen, Kieran cracks and finally reveals that Colm O''Driscoll is holed up at Six Point Cabin, and
+    offers to take the gang there.'
+  description_pt: 'Sob ameaça de tortura, Kieran leva Arthur, John e Bill até Six Point Cabin, onde diz
+    que Colm O''Driscoll está escondido.
+  
+  
+    Kieran está amarrado a uma árvore no acampamento. Dutch manda Bill "capá-lo" na hora, e Bill pega um
+    ferro em brasa. Antes que algo aconteça, Kieran cede, revela o esconderijo de Colm e se oferece para
+    levar o bando até lá.'
   chapter: chapter-2
   order: 15
   source_url: https://reddead.fandom.com/wiki/Paying_a_Social_Call
 - slug: money-lending-and-other-sins-i
   name_en: Money Lending and Other Sins I
   name_pt: Agiotagem e Outros Pecados - Parte I
+  description_en: 'At the camp, Strauss asks Arthur to retrieve money from three debtors that owe him money.
+    Arthur must collect debts from ranch hand Chick Matthews, Polish smallholder farmer Mr. Wróbel, and
+    ranch maid Lilly Millet.
+  
+  
+    Leopold Strauss greets Arthur at the camp and asks Arthur to help him with his loaning business. He
+    tells Arthur to collect the debts from three people.'
+  description_pt: 'No acampamento, Leopold Strauss pede ajuda a Arthur com o negócio de empréstimos: ele
+    precisa cobrar três devedores, o peão de rancho Chick Matthews, o pequeno agricultor polonês Sr. Wróbel
+    e a empregada de rancho Lilly Millet.'
   chapter: chapter-2
   order: 16
   tags:
@@ -119,6 +310,16 @@ items:
 - slug: money-lending-and-other-sins-ii
   name_en: Money Lending and Other Sins II
   name_pt: Agiotagem e Outros Pecados - Parte II
+  description_en: 'At the camp, Strauss asks Arthur to retrieve money from three debtors that owe him money.
+    Arthur must collect debts from ranch hand Chick Matthews, Polish smallholder farmer Mr. Wróbel, and
+    ranch maid Lilly Millet.
+  
+  
+    Leopold Strauss greets Arthur at the camp and asks Arthur to help him with his loaning business. He
+    tells Arthur to collect the debts from three people.'
+  description_pt: 'Continuação da cobrança para Leopold Strauss: Arthur precisa receber o dinheiro de três
+    devedores, o peão de rancho Chick Matthews, o pequeno agricultor polonês Sr. Wróbel e a empregada de
+    rancho Lilly Millet.'
   chapter: chapter-2
   order: 17
   tags:
@@ -127,18 +328,67 @@ items:
 - slug: we-loved-once-and-true-i
   name_en: We Loved Once and True I
   name_pt: Amamos de Verdade uma Vez - Parte I
+  description_en: 'After receiving a letter from Mary Linton, Arthur Morgan heads to Chadwick Farm to hear
+    what she has to say.
+  
+  
+    In camp, Susan Grimshaw will inform Arthur that Mary sent a letter from Valentine. It is revealed the
+    letter was picked up by one of the girls in camp, who was recognized by Mary as one of the gang members.
+    Mary learned that the gang was camped near the town, and thus requested the letter to be delivered to
+    Arthur.'
+  description_pt: 'Depois de receber uma carta de Mary Linton, Arthur Morgan vai até a Fazenda Chadwick
+    ouvir o que ela tem a dizer.
+  
+  
+    No acampamento, Susan Grimshaw conta que Mary mandou a carta de Valentine. Uma das moças do bando a
+    recebeu, e Mary a reconheceu como alguém do grupo. Sabendo que o bando estava acampado perto da cidade,
+    pediu que a carta chegasse a Arthur.'
   chapter: chapter-2
   order: 18
   source_url: https://reddead.fandom.com/wiki/We_Loved_Once_and_True_I_%26_II
 - slug: we-loved-once-and-true-ii
   name_en: We Loved Once and True II
   name_pt: Amamos de Verdade uma Vez - Parte II
+  description_en: 'After receiving a letter from Mary Linton, Arthur Morgan heads to Chadwick Farm to hear
+    what she has to say.
+  
+  
+    In camp, Susan Grimshaw will inform Arthur that Mary sent a letter from Valentine. It is revealed the
+    letter was picked up by one of the girls in camp, who was recognized by Mary as one of the gang members.
+    Mary learned that the gang was camped near the town, and thus requested the letter to be delivered to
+    Arthur.'
+  description_pt: 'Depois de receber uma carta de Mary Linton, Arthur Morgan vai até a Fazenda Chadwick
+    ouvir o que ela tem a dizer.
+  
+  
+    No acampamento, Susan Grimshaw conta que Mary mandou a carta de Valentine. Uma das moças do bando a
+    recebeu, e Mary a reconheceu como alguém do grupo. Sabendo que o bando estava acampado perto da cidade,
+    pediu que a carta chegasse a Arthur.'
   chapter: chapter-2
   order: 19
   source_url: https://reddead.fandom.com/wiki/We_Loved_Once_and_True_I_%26_II
 - slug: we-loved-once-and-true-iii
   name_en: We Loved Once and True III
   name_pt: Amamos de Verdade uma Vez - Parte III
+  description_en: 'After finding Jamie in Cumberland Forest with the Chelonian religious order, Arthur tries
+    to convince him to return to Mary.
+  
+  
+    When Arthur finds Jamie with the Chelonians, they form a shell of safety around themselves. Arthur asks
+    the Chelonians if he could speak with Jamie, who is surprised to see him and Arthur tells him that Mary
+    is worried about him.
+  
+  
+    The Chelonian Master, who is the leader of the group approaches Arthur and says Jamie has chosen a path.
+    Arthur explains to the Chelonian Master that Jamie''s sister wants to talk to him. Jamie tells Arthur
+    he has chosen a path.'
+  description_pt: 'Depois de encontrar Jamie com a ordem religiosa dos Chelonianos na Floresta Cumberland,
+    Arthur tenta convencê-lo a voltar para Mary.
+  
+  
+    Quando Arthur chega, os Chelonianos formam um "casco de proteção" em volta de si. Jamie se surpreende
+    ao vê-lo, e Arthur conta que Mary está preocupada. O Mestre Cheloniano, líder do grupo, diz que Jamie
+    escolheu seu caminho, e o próprio Jamie confirma.'
   chapter: chapter-2
   order: 20
   tags:
@@ -147,6 +397,19 @@ items:
 - slug: money-lending-and-other-sins-iii
   name_en: Money Lending and Other Sins III
   name_pt: Agiotagem e Outros Pecados - Parte III
+  description_en: 'Arthur attempts to reclaim a debt from Thomas Downes but finds him to be destitute.
+  
+  
+    Thomas Downes previously borrowed money from Leopold Strauss, who sends Arthur to collect the money.
+    Arthur arrives at the Downes Ranch to reclaim the debt. He encounters Downes in the garden, and confronts
+    him. Downes tries to hit him with a rake, but Arthur blocks it and intimidates Downes, who says he doesn''t
+    have the money. Arthur beats him and in the process, he coughs blood in Arthur''s face.'
+  description_pt: 'Arthur tenta cobrar uma dívida de Thomas Downes, mas descobre que ele está na miséria.
+  
+  
+    Downes pegou dinheiro emprestado com Leopold Strauss, que manda Arthur cobrar. Na fazenda dos Downes,
+    Arthur o encontra na horta. Downes tenta acertá-lo com um ancinho, mas Arthur se defende, o intimida
+    e o espanca. Downes diz que não tem o dinheiro e, no meio da surra, tosse sangue no rosto de Arthur.'
   chapter: chapter-2
   order: 21
   tags:
@@ -155,18 +418,67 @@ items:
 - slug: a-quiet-time
   name_en: A Quiet Time
   name_pt: Tempo de Calmaria
+  description_en: 'Arthur takes Lenny for a quiet drink in Valentine to help calm him down after learning
+    of Micah''s arrest in Strawberry.
+  
+  
+    Lenny arrives back at camp with the news that Micah was arrested in Strawberry for murder and that Sheriff
+    Hanley is going to hang him. Dutch instructs Arthur to rescue Micah later and take Lenny into Valentine
+    to calm him down. After arriving, the duo start drinking, until a patron named Jeb annoys the pair,
+    and Arthur can either charm, intimidate, or assault him into leaving them alone. If the player does
+    nothing, the charm button will automatically fill slowly until full.'
+  description_pt: 'Arthur leva Lenny para um drinque tranquilo em Valentine, para acalmá-lo depois da notícia
+    da prisão de Micah em Strawberry.
+  
+  
+    Lenny chega ao acampamento contando que Micah foi preso por assassinato e que o xerife Hanley vai enforcá-lo.
+    Dutch manda Arthur resgatar Micah depois e, antes, levar Lenny à cidade. Os dois começam a beber até
+    um cliente chamado Jeb incomodá-los; Arthur pode conversar, intimidar ou partir para a briga.'
   chapter: chapter-2
   order: 22
   source_url: https://reddead.fandom.com/wiki/A_Quiet_Time
 - slug: blessed-are-the-meek
   name_en: Blessed are the Meek?
   name_pt: Bem-Aventurados os Mansos?
+  description_en: 'With Micah due to be hanged for a double murder near Strawberry, Arthur, on Dutch’s orders,
+    attempts to break him out of jail.
+  
+  
+    Arthur arrives in Strawberry, with Micah in prison. He speaks to Sheriff Hanley, pretending to be a
+    bounty hunter who is looking for the O''Driscolls, but Hanley refuses to release Micah. After exiting,
+    Arthur hears Micah yelling. He goes to the window of his cell, and Micah asks if Arthur is going to
+    free him. Arthur is reluctant, given how much of a thorn in his side Micah has been for the last few
+    months, but eventually, Arthur decides to release him.'
+  description_pt: 'Com Micah prestes a ser enforcado por um duplo assassinato perto de Strawberry, Arthur,
+    por ordem de Dutch, tenta tirá-lo da cadeia.
+  
+  
+    Ele se apresenta ao xerife Hanley como um caçador de recompensas atrás dos O''Driscoll, mas Hanley se
+    recusa a soltar Micah. Do lado de fora, Arthur ouve Micah gritando da cela. Mesmo com toda a dor de
+    cabeça que Micah lhe deu nos últimos meses, Arthur decide libertá-lo.'
   chapter: chapter-2
   order: 23
   source_url: https://reddead.fandom.com/wiki/Blessed_are_the_Meek%3F
 - slug: an-american-pastoral-scene
   name_en: An American Pastoral Scene
   name_pt: Uma Paisagem Bucólica Americana
+  description_en: 'Following a tip-off, Arthur and Micah rob a banking stagecoach.
+  
+  
+    Arthur meets Micah at his camp near Strawberry, where Micah asks for his assistance in robbing a banking
+    coach heading towards Strawberry, as a way to repay Arthur for his help in escaping jail.
+  
+  
+    Arthur follows Micah on horseback until they make it to their destination - a ridge, overlooking where
+    the coach should come through. On the way, the two share a mostly belligerent conversation in which
+    they discuss the security of the coach, and the O''Driscolls. They also argue about Micah''s reckless
+    habit of causing endless trouble.'
+  description_pt: 'Seguindo uma dica, Arthur e Micah roubam uma diligência de banco.
+  
+  
+    Arthur encontra Micah no acampamento dele perto de Strawberry. Como agradecimento pela fuga da cadeia,
+    Micah o chama para roubar uma diligência que vai para Strawberry. A caminho do alto de onde vão emboscá-la,
+    os dois discutem a segurança da carga, os O''Driscoll e a mania de Micah de arrumar confusão sem parar.'
   chapter: chapter-2
   order: 24
   source_url: https://reddead.fandom.com/wiki/An_American_Pastoral_Scene
