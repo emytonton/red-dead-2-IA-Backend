@@ -23,6 +23,7 @@ data/
   treasure-hunts.yaml               sequências de mapas do tesouro (8)
   points-of-interest.yaml           pontos de interesse (50)
   completion-requirements.yaml      requisitos para os 100% (35)
+  characters.yaml                   personagens com foto na wiki (372; só enciclopédia, sem progresso)
 ```
 
 Validar:
@@ -69,6 +70,7 @@ Quando a wiki não tem a lista completa, os **nomes** (fatos) são conferidos em
 Quando a wiki não tem versão PT-BR, o cabeçalho do arquivo diz o que foi feito:
 
 - **Requisitos de 100%:** textos em português são tradução própria.
+- **Descrições das missões (história e estranhos):** o inglês é a introdução da página de cada missão na wiki (link em `source_url`), sem a frase de abertura que só repete o título; o português é tradução própria desse texto, porque a wiki PT-BR não tem página para a maioria das missões.
 - **Peixes lendários, cartas de cigarro, cavalos, armas, equipamentos, gangues, recompensas, mapas do tesouro, pontos de interesse e descrições de locais:** ficam só em inglês (nomes próprios ou sem fonte em português).
 - **Rótulos de colecionáveis numerados** ("Filtro dos Sonhos 1", "Entalhe em Rocha 1"…): gerados a partir do número.
 - **Missões de estranhos:** 10 nomes PT-BR vêm do link de idioma da wiki; os outros 17 foram pareados pelo título equivalente na lista PT-BR.

@@ -19,48 +19,161 @@ items:
 - slug: bare-knuckle-friendships
   name_en: Bare Knuckle Friendships
   name_pt: Amizade no Soco
+  description_en: 'Uncle tells John that he has heard that Charles Smith is alive and in Saint Denis. John
+    and Uncle go to Saint Denis to track him down.
+  
+  
+    At Beecher''s Hope, John visits Uncle, who is lazing around inside the shack. After being berated for
+    his laziness, Uncle reveals that Charles Smith is alive and in Saint Denis. The two then catch a train
+    headed for Saint Denis.'
+  description_pt: 'O Tio conta a John que ouviu dizer que Charles Smith está vivo e em Saint Denis, e os
+    dois vão até lá procurá-lo.
+  
+  
+    Em Beecher''s Hope, John encontra o Tio de papo para o ar no barraco. Depois de levar uma bronca pela
+    preguiça, o Tio revela a notícia, e os dois pegam um trem para Saint Denis.'
   chapter: epilogue-2
   order: 1
   source_url: https://reddead.fandom.com/wiki/Bare_Knuckle_Friendships
 - slug: an-honest-days-labors
   name_en: An Honest Day's Labors
   name_pt: Um Dia de Trabalho Honesto
+  description_en: 'John meets Sadie in Blackwater. Sadie asks John to help her recover a bounty named Shane
+    Finley who was taken from her by a professional rival, James Langton.
+  
+  
+    John meets Sadie in the Blackwater saloon, asking if she has any work. She tells John that, with him,
+    she could attempt to take back the wanted Shane Finley after he was stolen from her by another professional
+    bounty hunter, James Langton.'
+  description_pt: 'John encontra Sadie em Blackwater. Ela pede ajuda para recuperar um procurado, Shane
+    Finley, que um rival de profissão, James Langton, tomou dela.
+  
+  
+    No saloon de Blackwater, John pergunta se ela tem algum trabalho. Sadie diz que, com ele, poderia tentar
+    tomar Shane Finley de volta do outro caçador de recompensas.'
   chapter: epilogue-2
   order: 2
   source_url: https://reddead.fandom.com/wiki/An_Honest_Day's_Labors
 - slug: home-improvement-for-beginners
   name_en: Home Improvement for Beginners
   name_pt: Como Construir uma Casa, para Iniciantes
+  description_en: 'John, Uncle and Charles tear down the derelict shack at Beecher''s Hope.
+  
+  
+    The mission is initiated when John joins Uncle and Charles at the campfire just outside of his newly-bought
+    shack on Beecher''s Hope. Uncle then confronts John with his pessimistic view of things following the
+    departure of Abigail and Jack, even going so far to call him hopeless before eventually urging him to
+    tear down the shack using some rope and the horses.
+  
+  
+    Following the demolition, Uncle informs John about a man in Blackwater that can assist them with building
+    a "pre-cut" house.'
+  description_pt: 'John, o Tio e Charles derrubam o barraco abandonado de Beecher''s Hope.
+  
+  
+    John se junta ao Tio e a Charles na fogueira em frente ao barraco que acabou de comprar. O Tio critica
+    o pessimismo de John desde a partida de Abigail e Jack, chega a chamá-lo de caso perdido e acaba incentivando-o
+    a derrubar o barraco com cordas e cavalos.
+  
+  
+    Depois da demolição, o Tio conta de um homem em Blackwater que pode ajudá-los a construir uma casa "pré-fabricada".'
   chapter: epilogue-2
   order: 3
   source_url: https://reddead.fandom.com/wiki/Home_Improvement_for_Beginners
 - slug: the-tool-box
   name_en: The Tool Box
   name_pt: A Caixa de Ferramentas
+  description_en: 'John purchases a pre-cut house from the Blackwater lumberyard. Hearing the Skinner Brothers
+    are in the area, John, Charles, and two hired guns bring the lumber home via the toolmaker at Manzanita
+    Post.
+  
+  
+    In Blackwater, John goes to Cakes Hardwood & Timber to purchase a pre-cut house from Albert Cakes. Then
+    he must visit Manzanita Post to get the necessary tools. Charles, hearing the news regarding the Skinner
+    Brothers'' activities in the area, comes to help John transport the construction materials through Tall
+    Trees to Beecher''s Hope.'
+  description_pt: 'John compra uma casa pré-fabricada na madeireira de Blackwater. Sabendo que os irmãos
+    Skinner estão na região, John, Charles e dois pistoleiros contratados levam a madeira para casa, passando
+    pelo ferramenteiro de Manzanita Post.
+  
+  
+    Em Blackwater, John compra a casa de Albert Cakes, na Cakes Hardwood & Timber, e depois vai a Manzanita
+    Post buscar as ferramentas. Charles, ao saber da movimentação dos Skinner, vem ajudar a levar o material
+    por Tall Trees até Beecher''s Hope.'
   chapter: epilogue-2
   order: 4
   source_url: https://reddead.fandom.com/wiki/The_Tool_Box
 - slug: a-new-jerusalem
   name_en: A New Jerusalem
   name_pt: Uma Nova Jerusalém
+  description_en: 'John puts together his pre-cut ranch house with the help of Charles and the encouragement
+    of Uncle.
+  
+  
+    John, Charles and Uncle decide to work together to assemble the house. Uncle uses his ''terminal lumbago''
+    as an excuse to get out of doing the actual work and instead contents himself with giving the orders.
+  
+  
+    John and Charles assemble the house over the course of several weeks - first placing the joists to build
+    the foundation, then hammering in the joists, raising the house frame and finally placing the tiles
+    for the rooftop.'
+  description_pt: 'John monta a casa pré-fabricada com a ajuda de Charles e o incentivo do Tio.
+  
+  
+    Os três decidem trabalhar juntos, mas o Tio usa seu "lumbago terminal" como desculpa para escapar do
+    trabalho pesado e se contenta em dar ordens.
+  
+  
+    Ao longo de várias semanas, John e Charles montam a casa: primeiro as vigas da fundação, depois a estrutura
+    e, por fim, as telhas.'
   chapter: epilogue-2
   order: 5
   source_url: https://reddead.fandom.com/wiki/A_New_Jerusalem
 - slug: a-quick-favor-for-an-old-friend
   name_en: A Quick Favor for an Old Friend
   name_pt: Um Favorzinho para um Velho Amigo
+  description_en: With his debts mounting and a barn to buy, John accompanies Sadie to hunt down the wanted
+    criminal, Ramón Cortez, and bring him to justice.
+  description_pt: Com as dívidas aumentando e um celeiro para comprar, John acompanha Sadie na caçada ao
+    criminoso procurado Ramón Cortez para levá-lo à justiça.
   chapter: epilogue-2
   order: 6
   source_url: https://reddead.fandom.com/wiki/A_Quick_Favor_for_an_Old_Friend
 - slug: uncles-bad-day
   name_en: Uncle's Bad Day
   name_pt: Um Mau Dia para o Tio
+  description_en: 'Uncle, John and Charles spend the night celebrating after finishing work on the barn.
+    John and Charles wake to find that Uncle has been taken by the Skinner Brothers. The two must then find
+    and rescue him from the extremely violent gang.
+  
+  
+    Overjoyed at having built a house of his own as well as a barn at Beecher''s Hope, John celebrates with
+    Uncle and Charles by getting drunk and participating in boisterous activities with the other two – John
+    even going as far as playfully chasing Uncle with Charles on his back. The three sing, dance and make
+    merriment with copious amounts of alcohol.'
+  description_pt: 'O Tio, John e Charles passam a noite comemorando o fim da obra do celeiro. Na manhã seguinte,
+    John e Charles descobrem que o Tio foi levado pelos irmãos Skinner e precisam resgatá-lo dessa gangue
+    extremamente violenta.
+  
+  
+    Feliz por ter construído casa e celeiro em Beecher''s Hope, John comemora com os dois: bebem muito,
+    cantam, dançam e fazem farra, com John chegando a correr atrás do Tio carregando Charles nas costas.'
   chapter: epilogue-2
   order: 7
   source_url: https://reddead.fandom.com/wiki/Uncle's_Bad_Day
 - slug: the-best-of-women
   name_en: The Best of Women
   name_pt: O Melhor das Mulheres
+  description_en: 'After months of separation, Jack and Abigail finally arrive at the ranch.
+  
+  
+    While John is doing his everyday work, his wife and son, who have left him because of various incidents
+    some time before, finally reunite with him and are impressed by the house he built with Uncle and Charles.'
+  description_pt: 'Depois de meses de separação, Jack e Abigail finalmente chegam ao rancho.
+  
+  
+    Enquanto John faz o trabalho do dia, a esposa e o filho, que tinham ido embora por causa de vários incidentes,
+    voltam para ele e ficam impressionados com a casa que ele construiu com o Tio e Charles.'
   chapter: epilogue-2
   order: 8
   tags:
@@ -71,24 +184,68 @@ items:
 - slug: trying-again
   name_en: Trying Again
   name_pt: Tentando de Novo
+  description_en: 'John takes Jack fishing with the family dog, Rufus. They catch more than they bargained
+    for.
+  
+  
+    John finds Jack reading, and playing with the dog, Rufus. He asks Jack if he would like to go fishing,
+    and Jack relents. They do agree they''d like to do more of this on the way, though. During their walk,
+    Jack reminisces about the time Arthur took him fishing until the Pinkertons showed up.
+  
+  
+    When John and Jack arrive at the stream, they start to fish. After either John or Jack catches a fish,
+    Jack notices that Rufus isn''t nearby and starts looking for him.'
+  description_pt: 'John leva Jack para pescar com o cachorro da família, Rufus, e os dois fisgam mais do
+    que esperavam.
+  
+  
+    John encontra Jack lendo e brincando com Rufus e o convida para pescar. Jack aceita, e no caminho os
+    dois concordam que deveriam fazer isso mais vezes. Jack lembra da vez em que Arthur o levou para pescar
+    até os Pinkertons aparecerem.
+  
+  
+    No riacho, depois que um deles pega um peixe, Jack percebe que Rufus sumiu e sai à procura dele.'
   chapter: epilogue-2
   order: 9
   source_url: https://reddead.fandom.com/wiki/Trying_Again
 - slug: a-really-big-bastard
   name_en: A Really Big Bastard
   name_pt: Um Grande Filho de uma Quenga
+  description_en: 'Sadie visits John at Beecher''s Hope. They leave to hunt down a bounty, Marshall Thurwell,
+    in Tall Trees and discuss other men who have evaded their capture.
+  
+  
+    With his family now reunited at Beecher''s Hope, John enters the living room to find Abigail knitting,
+    one morning. He asks if she''s pleased with his efforts, to which she responds that she''s pleased,
+    but doesn''t forgive his past behavior in jest. Jack then calls his parents out to the front porch,
+    to find that Sadie Adler has arrived to see them.'
+  description_pt: 'Sadie visita John em Beecher''s Hope. Os dois saem para caçar uma recompensa, Marshall
+    Thurwell, em Tall Trees, e conversam sobre outros homens que escaparam deles.
+  
+  
+    Com a família reunida, John encontra Abigail tricotando na sala certa manhã e pergunta se ela está satisfeita
+    com o esforço dele. Ela diz que sim, mas brinca que não perdoa o passado. Jack então chama os pais até
+    a varanda: Sadie Adler chegou para visitá-los.'
   chapter: epilogue-2
   order: 10
   source_url: https://reddead.fandom.com/wiki/A_Really_Big_Bastard
 - slug: a-new-future-imagined
   name_en: A New Future Imagined
   name_pt: Imaginando um Novo Futuro
+  description_en: John and Abigail go in to Blackwater to spend some quality time together. John has a question
+    to ask her.
+  description_pt: John e Abigail vão a Blackwater passar um tempo juntos. John tem uma pergunta para fazer
+    a ela.
   chapter: epilogue-2
   order: 11
   source_url: https://reddead.fandom.com/wiki/A_New_Future_Imagined
 - slug: american-venom
   name_en: American Venom
   name_pt: Veneno Americano
+  description_en: Sadie Adler hears that Micah Bell is alive somewhere. With the whereabouts of Cleet known
+    in Strawberry, the gang saddles up looking for revenge.
+  description_pt: Sadie Adler fica sabendo que Micah Bell está vivo em algum lugar. Com o paradeiro de Cleet
+    descoberto em Strawberry, o grupo monta nos cavalos em busca de vingança.
   chapter: epilogue-2
   order: 12
   source_url: https://reddead.fandom.com/wiki/American_Venom

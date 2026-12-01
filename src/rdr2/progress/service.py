@@ -4,7 +4,7 @@ import uuid
 
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from rdr2.catalog.dataset import Category
+from rdr2.catalog.dataset import TRACKED_CATEGORIES, Category
 from rdr2.catalog.models import CatalogItem, CatalogStep
 from rdr2.catalog.repository import ItemFilters
 from rdr2.catalog.schemas import ItemOut
@@ -30,6 +30,15 @@ class InvalidCountError(Exception):
     pass
 
 
+class UntrackedError(InvalidCountError):
+    """Item de categoria sem progresso (ex.: personagens)."""
+
+
+def _check_tracked(item: CatalogItem) -> None:
+    if item.category not in TRACKED_CATEGORIES:
+        raise UntrackedError(f"item {item.id} não tem progresso (categoria {item.category})")
+
+
 def _check_count(step: CatalogStep, requested: int | None) -> int:
     if requested is None:
         return step.required_count
@@ -40,6 +49,7 @@ def _check_count(step: CatalogStep, requested: int | None) -> int:
 
 def _item_counts(item: CatalogItem, requested: int | None) -> dict[int, int]:
     """Marca todas as etapas obrigatórias do item. `count` só vale em itens de etapa única."""
+    _check_tracked(item)
     if requested is not None and len(item.steps) != 1:
         raise InvalidCountError(f"item {item.id} tem várias etapas: marque cada etapa")
     return {step.id: _check_count(step, requested) for step in item.steps if not step.optional}
@@ -113,9 +123,11 @@ async def set_step(
     step = await repository.get_step(session, step_id)
     if step is None:
         raise NotFoundError("Etapas não encontradas", [step_id])
+    item = await _item(session, step.item_id)
+    _check_tracked(item)
     await repository.upsert(session, user_id, {step.id: _check_count(step, data.count)})
     await session.commit()
-    return (await _progress(session, user_id, [await _item(session, step.item_id)]))[0]
+    return (await _progress(session, user_id, [item]))[0]
 
 
 async def clear_step(session: AsyncSession, user_id: uuid.UUID, step_id: int) -> None:
@@ -151,7 +163,7 @@ async def summary(session: AsyncSession, user_id: uuid.UUID) -> ProgressSummary:
             steps_completed=rows[category.value][3],
         )
         for category in Category
-        if category.value in rows
+        if category.value in rows and category in TRACKED_CATEGORIES
     ]
     total = sum(c.total for c in categories)
     done = sum(c.completed for c in categories)

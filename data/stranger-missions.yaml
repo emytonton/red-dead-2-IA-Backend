@@ -13,135 +13,556 @@ items:
 - slug: a-better-world-a-new-friend
   name_en: A Better World, A New Friend
   name_pt: Um Mundo Melhor, um Novo Amigo
+  description_en: 'The player finds posters across the map requesting perfect animal carcasses for use in
+    a Wildlife Art Exhibition. The carcasses are to be sent to Ms. L. Hobbs from a Post Office.
+  
+  
+    Picking up the first poster will start the first hunting request from a total of 5. The first four are
+    available from Chapter 2, the fifth list and the rest of the mission can only be completed in the Epilogue.'
+  description_pt: 'O jogador encontra cartazes pelo mapa pedindo carcaças perfeitas de animais para uma
+    Exposição de Arte da Vida Selvagem. As carcaças devem ser enviadas a Sra. L. Hobbs por uma agência de
+    correio.
+  
+  
+    Pegar o primeiro cartaz inicia o primeiro de cinco pedidos de caça. Os quatro primeiros ficam disponíveis
+    a partir do Capítulo 2; a quinta lista e o resto da missão só podem ser concluídos no Epílogo.'
   parts: 2
   source_url: https://reddead.fandom.com/wiki/A_Better_World,_A_New_Friend
 - slug: a-bright-bouncing-boy
   name_en: A Bright Bouncing Boy
   name_pt: Um Garoto Elétrico
+  description_en: 'The quest becomes available during Chapter 4.
+  
+  
+    Professor Marko Dragic can be found sitting on a pond in Saint Denis having an outburst. After being
+    introduced, he recruits the protagonist to help him with a new remote-controlled boat that he wishes
+    to showcase for some investors. When the investors arrive, they ask that someone with no understanding
+    operate Dragic''s machine, and the protagonist decided to help.'
+  description_pt: 'Fica disponível no Capítulo 4.
+  
+  
+    O professor Marko Dragic está à beira de um lago em Saint Denis, tendo um ataque de nervos. Depois das
+    apresentações, ele recruta o protagonista para ajudar com um novo barco de controle remoto que quer
+    mostrar a investidores. Quando eles chegam, pedem que alguém leigo opere a máquina de Dragic, e o protagonista
+    se oferece.'
   parts: 2
   source_url: https://reddead.fandom.com/wiki/A_Bright_Bouncing_Boy
 - slug: a-fine-night-for-it
   name_en: A Fine Night For It
   name_pt: O Povo da Noite
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    After encountering the Night Folk at least once, a stranger will appear on the road heading into Lagras
+    during the night. A old man is sitting at a camp and tells the player about the Night Folk - a murderous
+    group of killers who roam the Bayou. He tells the player that the Night Folk have overrun his house
+    and asks the player to help him evict them. The player follows him to his house to help clear Night
+    Folk off the property. During the walk, the stranger points to corpses, saying the Night Folk have made
+    their mark here.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Depois de encontrar o Povo da Noite pelo menos uma vez, aparece um desconhecido à noite na estrada para
+    Lagras. Um velho sentado numa fogueira fala do Povo da Noite, um grupo de assassinos que vaga pelo pântano,
+    conta que eles tomaram a casa dele e pede ajuda para expulsá-los. No caminho, ele aponta cadáveres,
+    dizendo que o Povo da Noite deixou sua marca ali.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/A_Fine_Night_For_It
 - slug: a-fisher-of-fish
   name_en: A Fisher of Fish
   name_pt: Pescando como Peixe
+  description_en: 'The quest becomes available after completion of the mission "A Fisher of Men".
+  
+  
+    Jeremy Gill, a self-proclaimed legendary fisherman, is found fishing off the dock. After he is approached,
+    he asks if the player is interested in an autograph or photograph before leading them inside his cabin
+    to show off his livelihood - selling stuffed fishes. He gives the player a map of all Legendary Fish
+    sites in the world and says he''ll pay a handsome price for any that are sent his way.
+  
+  
+    The Legendary Northern Pike is not part of this mission.'
+  description_pt: 'Fica disponível depois da missão "A Fisher of Men".
+  
+  
+    Jeremy Gill, que se diz um pescador lendário, está pescando no píer. Ele pergunta se o jogador quer
+    um autógrafo ou uma foto e o leva à cabana para mostrar seu ganha-pão: vender peixes empalhados. Entrega
+    um mapa com os locais de todos os peixes lendários e promete pagar bem por cada um enviado a ele. O
+    Lúcio-do-norte lendário não faz parte desta missão.'
   parts: 2
   source_url: https://reddead.fandom.com/wiki/A_Fisher_of_Fish
 - slug: a-test-of-faith
   name_en: A Test of Faith
   name_pt: Um Teste de Fé
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    Deborah MacGuiness introduces herself as a leading amateur paleontologist in the nation. She vents that
+    no university will hire her and have rejected her theories. She tells the protagonist about her career
+    of gathering dinosaur bones. After partially excavating a large hip bone, she offers a reward for finding
+    dinosaur bones throughout the world.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Deborah MacGuiness se apresenta como uma das principais paleontólogas amadoras do país. Ela desabafa
+    que nenhuma universidade a contrata e que rejeitaram suas teorias, e conta sua trajetória coletando
+    ossos de dinossauro. Depois de desenterrar parte de um grande osso de quadril, oferece uma recompensa
+    por ossos de dinossauro encontrados pelo mundo.'
   parts: 2
   source_url: https://reddead.fandom.com/wiki/A_Test_of_Faith
 - slug: all-that-glitters
   name_en: All That Glitters
   name_pt: Tudo que Brilha
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    Máximo Cristóbal Valdespino, a self-proclaimed famous explorer, can be found southwest of Horseshoe
+    Overlook. He has apparently travelled to the country to hunt for treasure but wishes to leave the United
+    States the next day. He offers to sell the player a treasure map of the location where the Jack Hall
+    Gang''s gold is stashed.
+  
+  
+    The map consists of three treasures that can be found in various locations: the first is located in
+    Caliban''s Seat, the second in Cotorra Springs, and the third in O’Creagh’s Run.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Máximo Cristóbal Valdespino, que se diz um explorador famoso, está a sudoeste de Horseshoe Overlook.
+    Ele veio ao país caçar tesouros, mas quer deixar os Estados Unidos no dia seguinte, e oferece ao jogador
+    um mapa do esconderijo do ouro da Gangue Jack Hall.
+  
+  
+    O mapa leva a três tesouros: o primeiro em Caliban''s Seat, o segundo em Cotorra Springs e o terceiro
+    em O''Creagh''s Run.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/All_That_Glitters
 - slug: american-dreams
   name_en: American Dreams
   name_pt: Sonhos Americanos
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    A coldblooded murderer is out on the loose in the world. While traveling, the player can come across
+    grisly crime scenes, and collect maps from the murdered victims'' severed heads. Collect three partial
+    maps and combine the clue pieces to find the killer''s location.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Um assassino de sangue-frio está à solta. Viajando, o jogador pode encontrar cenas de crime macabras
+    e recolher mapas das cabeças decepadas das vítimas. É preciso juntar três mapas parciais e combinar
+    as pistas para achar o esconderijo do assassino.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/American_Dreams
 - slug: arcadia-for-amateurs
   name_en: Arcadia for Amateurs
   name_pt: Arcádia para Amadores
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    A photographer named Albert Mason is found in a field tending to a camera. The player approaches the
+    man and the two introduce each other as the protagonist stands as a subject in front of Albert''s camera.
+    Albert tells him that he is hoping to photograph some of the world''s predators before the greatest
+    predators "kill them all and stick them on some clubhouse wall." A coyote appears while the men are
+    talking and picks of Albert''s bag and runs off. The player chases after the critter. After a short
+    chase, the animal drops the bag.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Um fotógrafo chamado Albert Mason está num campo arrumando a câmera. O protagonista se apresenta e acaba
+    posando para a foto. Albert conta que quer fotografar os predadores do mundo antes que os maiores predadores
+    "matem todos e os pendurem na parede de algum clube". Enquanto conversam, um coiote aparece, pega a
+    bolsa de Albert e foge. O jogador persegue o bicho até ele largar a bolsa.'
   parts: 5
   source_url: https://reddead.fandom.com/wiki/Arcadia_for_Amateurs
 - slug: duchesses-and-other-animals
   name_en: Duchesses and other Animals
   name_pt: Duquesas e Outros Animais
+  description_en: 'The quest becomes available during Chapter 4.
+  
+  
+    After being saved from choking on a nut at the party during "The Gilded Cage" story mission, the player
+    can find Algernon at his greenhouse in Saint Denis and initiate the first part of the mission by talking
+    to him.
+  
+  
+    Note: The player does not actually have to save him from choking, another NPC steps in after talking
+    to the mayor. His quest will become available regardless.'
+  description_pt: 'Fica disponível no Capítulo 4.
+  
+  
+    Depois de ser salvo de engasgar com uma noz na festa da missão "The Gilded Cage", Algernon pode ser
+    encontrado na estufa dele em Saint Denis, onde começa a primeira parte da missão.
+  
+  
+    Observação: o jogador não precisa salvá-lo de fato; outro personagem intervém depois da conversa com
+    o prefeito, e a missão fica disponível de qualquer forma.'
   parts: 6
   source_url: https://reddead.fandom.com/wiki/Duchesses_and_other_Animals
 - slug: fundraiser
   name_en: Fundraiser
   name_pt: Arrecadação de Fundos
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    An unnamed woman is collecting donations for an expansion of the Quincy Harris Memorial Hall in northwest
+    Saint Denis and wishes to tell Arthur Morgan about it. She requests a donation of $20.
+  
+  
+    If the player chooses to donate money, the player will gain a small boost of honor. By donating $20,
+    Arthur Morgan''s name will be seen on the plaque outside the building in 1907 and John will comment
+    on this.
+  
+  
+    The player can also decide to loot the donation box instead of giving money, but at the risk of losing
+    honor and becoming wanted.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Uma mulher sem nome recolhe doações para ampliar o Quincy Harris Memorial Hall, no noroeste de Saint
+    Denis, e pede US$ 20 a Arthur Morgan.
+  
+  
+    Doar dá um pequeno aumento de honra. Doando os US$ 20, o nome de Arthur Morgan aparece na placa do prédio
+    em 1907, e John comenta isso. O jogador também pode saquear a caixa de doações, com risco de perder
+    honra e virar procurado.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/Fundraiser
 - slug: geology-for-beginners
   name_en: Geology for Beginners
   name_pt: Geologia para Iniciantes
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    When the player approaches the hut, a fast talker named Francis Sinclair emerges and requests that the
+    player find Rock Carvings. He pulls out a book and shows various examples and say he''d pay handsomely
+    for the locations of them. He gives the player his card and retreats back into his hut.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Quando o jogador se aproxima da cabana, um tagarela chamado Francis Sinclair aparece e pede que ele
+    encontre entalhes em rochas. Ele mostra exemplos num livro, promete pagar bem pela localização deles,
+    entrega seu cartão e volta para dentro.'
   parts: 2
   source_url: https://reddead.fandom.com/wiki/Geology_for_Beginners
 - slug: hes-british-of-course
   name_en: He's British, of Course
   name_pt: Só Podia ser Britânico
+  description_en: 'The quest becomes available during Chapter 3.
+  
+  
+    The mission begins with the player finding a destroyed caravan in Lemoyne. Beside it is a man called
+    Margaret, a circus performer who dresses as a woman and fights exotic animals.
+  
+  
+    He informs the protagonist his three animals, a zebra, lion and tiger, have escaped and are on the loose.
+    He asks for the player''s help to find his missing creatures.'
+  description_pt: 'Fica disponível no Capítulo 3.
+  
+  
+    A missão começa quando o jogador encontra uma carroça de circo destruída em Lemoyne. Ao lado está um
+    homem chamado Margaret, artista de circo que se veste de mulher e luta com animais exóticos.
+  
+  
+    Ele conta que seus três animais, uma zebra, um leão e um tigre, fugiram e pede ajuda para encontrá-los.'
   parts: 5
   source_url: https://reddead.fandom.com/wiki/He's_British,_of_Course
 - slug: idealism-and-pragmatism-for-beginners
   name_en: Idealism and Pragmatism for Beginners
   name_pt: Idealismo e Pragmatismo para Iniciantes
+  description_en: 'The quest becomes available after completing "The Gilded Cage" in Chapter 4.
+  
+  
+    Sometime after "The Gilded Cage", Arthur will receive a letter from Henri Lemieux, the mayor of Saint
+    Denis which can be picked up at any post office. In the letter, Lemieux mentions that Arthur robbed
+    him and would like to meet back at his mansion at night.'
+  description_pt: 'Fica disponível depois de concluir "The Gilded Cage", no Capítulo 4.
+  
+  
+    Algum tempo depois, Arthur recebe uma carta de Henri Lemieux, prefeito de Saint Denis, que pode ser
+    retirada em qualquer agência de correio. Na carta, Lemieux diz que Arthur o roubou e pede um encontro
+    na mansão dele à noite.'
   parts: 3
   source_url: https://reddead.fandom.com/wiki/Idealism_and_Pragmatism_for_Beginners
 - slug: no-good-deed
   name_en: No Good Deed
   name_pt: Nenhuma Boa Ação…
+  description_en: 'The quest becomes available after "American Distillation" has been completed in Chapter
+    3.
+  
+  
+    Dr. Alphonse Renaud is found sitting near the front of the Gray Woolen Mill in Rhodes. After the player
+    greets him, he quickly apologizes for offending him and attempts to flee before the player tells him
+    to clarify why he''s acting strangely. The doctor states that his wagon and medical supplies were stolen
+    by a gang.'
+  description_pt: 'Fica disponível depois de concluir "American Distillation", no Capítulo 3.
+  
+  
+    O Dr. Alphonse Renaud está sentado em frente à fábrica de lã dos Gray, em Rhodes. Quando o jogador o
+    cumprimenta, ele pede desculpas por qualquer ofensa e tenta fugir, até o jogador pedir que explique
+    por que está agindo de forma estranha. O médico conta que uma gangue roubou sua carroça e seus suprimentos
+    médicos.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/No_Good_Deed
 - slug: oh-brother
   name_en: Oh, Brother
   name_pt: Oh, Irmão
+  description_en: 'It is a three part quest that becomes available in Chapter 4, after completing "The Battle
+    of Shady Belle".
+  
+  
+    Proetus and Acrisius are two twins, who are competing over a woman named Helen. They are trying to prove
+    their love and show manliness to Helen.
+  
+  
+    Proetus and his brother Acrisius are seen arguing outside of a store in Valentine. Proetus asks the
+    player to help them prove their courage to Helen. He suggests the player shoots bottles off the top
+    of his and Acrisius'' heads, and the player has no choice but to accept.'
+  description_pt: 'É uma missão em três partes que fica disponível no Capítulo 4, depois de "The Battle
+    of Shady Belle".
+  
+  
+    Proetus e Acrisius são gêmeos que disputam uma mulher chamada Helen e tentam provar amor e coragem a
+    ela.
+  
+  
+    Os dois estão discutindo em frente a uma loja em Valentine. Proetus pede ajuda ao jogador para provar
+    a coragem deles a Helen e sugere que ele acerte garrafas na cabeça dos dois a tiros. O jogador não tem
+    como recusar.'
   parts: 3
   source_url: https://reddead.fandom.com/wiki/Oh,_Brother
 - slug: smoking-and-other-hobbies
   name_en: Smoking and other Hobbies
   name_pt: Fumar e Outros Passatempos
+  description_en: 'The quest becomes available during Chapter 2 after the mission "Who is Not Without Sin".
+  
+  
+    Outside of Flatneck Station, an excitable man named Phineas T. Ramsbottom gains the attention of the
+    player. He shares his passion for smoking, and that he smokes up to ''200 cigarettes in one day''. Not
+    for the cigarettes themselves, but for the collectible cigarette cards that can be found in packs. He
+    briefly shows off some of his collection including gunslingers, circus freaks, and feline predators
+    before packing up.'
+  description_pt: 'Fica disponível no Capítulo 2, depois da missão "Who is Not Without Sin".
+  
+  
+    Em frente à Estação Flatneck, um homem agitado chamado Phineas T. Ramsbottom chama a atenção do jogador.
+    Ele conta sua paixão por fumar, até "200 cigarros por dia", não pelos cigarros, mas pelas cartas colecionáveis
+    que vêm nos maços. Antes de ir embora, mostra parte da coleção, com pistoleiros, aberrações de circo
+    e grandes felinos.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/Smoking_and_other_Hobbies
 - slug: the-american-inferno-burnt-out
   name_en: The American Inferno, Burnt Out
   name_pt: O Inferno Americano, Queimado
+  description_en: Near the Upper Montana River, John Marston meets a man atop a mountain side writing a
+    draft for a new book, and the two have a conversation in which he reveals himself to be Evelyn Miller,
+    one of Dutch's personal idols. He then tells John to meet him at his cabin near Tanner's Reach.
+  description_pt: Perto do alto do Rio Montana, John Marston encontra no alto de uma encosta um homem escrevendo
+    o rascunho de um novo livro. Na conversa, ele se revela Evelyn Miller, um dos ídolos de Dutch, e pede
+    que John o encontre na cabana dele perto de Tanner's Reach.
   parts: 5
   source_url: https://reddead.fandom.com/wiki/The_American_Inferno,_Burnt_Out
 - slug: the-artists-way
   name_en: The Artist’s Way
   name_pt: Arte e Manha
+  description_en: 'The quest becomes available during Chapter 4 of the story.
+  
+  
+    Charles Châtenay can be encountered at Doyle''s Tavern, where he asks the player if they could buy him
+    a drink of brandy. Charles and the player start talking while sharing a brandy. He tells the player
+    that he has traveled around the world and painted pictures in various countries. He then gives the player
+    one of his sketches before leaving.'
+  description_pt: 'Fica disponível no Capítulo 4 da história.
+  
+  
+    Charles Châtenay está na Doyle''s Tavern e pede que o jogador lhe pague um conhaque. Enquanto bebem,
+    ele conta que viajou pelo mundo pintando quadros em vários países e, antes de ir embora, dá ao jogador
+    um de seus esboços.'
   parts: 4
   source_url: https://reddead.fandom.com/wiki/The_Artist%E2%80%99s_Way
 - slug: the-iniquities-of-history
   name_en: The Iniquities of History
   name_pt: As Iniquidades da História
+  description_en: 'The quest becomes available after completing "An Honest Mistake", during Chapter 3.
+  
+  
+    The mission begins once the player speaks with a man lying on a bench outside of Rhodes Train Station,
+    Jeremiah Compson. He informs the player that his property and possessions within it have been seized
+    by the court and granted to the Bank of Rhodes.
+  
+  
+    He asks the protagonist to break into his home and retrieve three of his belongings for him; his revolver,
+    his ledger and a valuable pocket watch.'
+  description_pt: 'Fica disponível depois de concluir "An Honest Mistake", no Capítulo 3.
+  
+  
+    A missão começa ao falar com Jeremiah Compson, deitado num banco em frente à estação de trem de Rhodes.
+    Ele conta que a justiça tomou sua propriedade e tudo o que havia nela e entregou ao Banco de Rhodes.
+  
+  
+    Ele pede que o protagonista invada a casa e recupere três objetos: o revólver, o livro-caixa e um valioso
+    relógio de bolso.'
   parts: 2
   source_url: https://reddead.fandom.com/wiki/The_Iniquities_of_History
 - slug: the-mercies-of-knowledge
   name_en: The Mercies of Knowledge
   name_pt: As Benevolências do Conhecimento
+  description_en: 'The quest becomes available during Chapter 4 of the story.
+  
+  
+    Professor Andrew Bell III meets Arthur and asks him if he knows where he can find a large supply of
+    moonshine. He claims the liquor is not for drinking, but will be used for a ''machine of love''. He
+    promises to pay if 100 gallons can be brought to him. After visiting Alden, the train station clerk
+    in Rhodes, Arthur receives a hot tip on where to find a wagon containing it.'
+  description_pt: 'Fica disponível no Capítulo 4 da história.
+  
+  
+    O professor Andrew Bell III pergunta a Arthur onde conseguir uma grande quantidade de bebida clandestina.
+    Diz que não é para beber, mas para uma "máquina do amor", e promete pagar se receber 100 galões. Depois
+    de falar com Alden, funcionário da estação de trem de Rhodes, Arthur recebe uma dica de onde encontrar
+    uma carroça carregada.'
   parts: 7
   source_url: https://reddead.fandom.com/wiki/The_Mercies_of_Knowledge
 - slug: the-noblest-of-men-and-a-woman
   name_en: The Noblest of Men, and a Woman
   name_pt: O mais Nobre dos Homens e uma Mulher
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    After the Van der Linde gang sets up camp in Horseshoe Overlook, the player can travel to Valentine.
+    By entering Keane''s Saloon, he meets biographer Theodore Levin, who is attempting to have a conversation
+    with Jim "Boy" Calloway, a supposed legendary duelist who is visibly past his prime.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Depois que o bando Van der Linde monta acampamento em Horseshoe Overlook, o jogador pode ir a Valentine.
+    No Keane''s Saloon, ele conhece o biógrafo Theodore Levin, que tenta conversar com Jim "Boy" Calloway,
+    um suposto duelista lendário visivelmente decadente.'
   parts: 4
   source_url: https://reddead.fandom.com/wiki/The_Noblest_of_Men,_and_a_Woman
 - slug: the-smell-of-the-grease-paint
   name_en: The Smell of the Grease Paint
   name_pt: O Cheiro de Tinta a Óleo
+  description_en: When entering the saloon of the Van Horn Trading Post, the protagonist encounters Miss
+    Marjorie and a strong simpleton named Bertram, the leader of a traveling sideshow and one half of the
+    talent, respectively. Bertram loses his temper with the bartender for taking a bottle of alcohol away
+    from him. He begins choking the bartender before attempting to fight the protagonist. After a few good
+    punches, Bertram apologizes. Miss Marjorie mentions that the other half of her act – Magnifico – has
+    been missing. She needs help finding him, to save the highlight of her show.
+  description_pt: No saloon do Van Horn Trading Post, o protagonista encontra Miss Marjorie, dona de um
+    espetáculo itinerante, e Bertram, um grandalhão simplório que é metade das atrações. Bertram perde a
+    cabeça com o barman, que tirou uma garrafa dele, começa a enforcá-lo e depois tenta brigar com o protagonista.
+    Depois de alguns bons socos, Bertram pede desculpas. Miss Marjorie conta que a outra metade do show,
+    Magnifico, sumiu, e precisa de ajuda para encontrá-lo.
   parts: 2
   source_url: https://reddead.fandom.com/wiki/The_Smell_of_the_Grease_Paint
 - slug: the-ties-that-bind-us
   name_en: The Ties That Bind Us
   name_pt: Os Laços que nos Unem
+  description_en: 'The quest becomes available during Chapter 4.
+  
+  
+    Two escaped, bickering convicts, Sampson Black and Wendell White, have been surviving in the woods just
+    outside Rhodes for a few days with little to no supplies. They ask the player for help, requesting that
+    he remove their wanted posters.
+  
+  
+    There are 5 posters total, one in the train station, one outside the sheriff''s office and one on a
+    pole by a yard. The 2 other posters are harder to get to as one is behind a citizen who will refuse
+    to move and the other one is taken by a bounty hunter who refuses to hand it over.'
+  description_pt: 'Fica disponível no Capítulo 4.
+  
+  
+    Dois fugitivos que vivem brigando, Sampson Black e Wendell White, sobrevivem há alguns dias na mata
+    perto de Rhodes, quase sem suprimentos. Eles pedem que o jogador arranque os cartazes de procurados
+    deles.
+  
+  
+    São 5 cartazes: um na estação de trem, um em frente ao gabinete do xerife e um num poste perto de um
+    quintal. Os outros dois são mais difíceis: um está atrás de um morador que se recusa a sair da frente
+    e o outro está com um caçador de recompensas que não quer entregá-lo.'
   parts: 4
   source_url: https://reddead.fandom.com/wiki/The_Ties_That_Bind_Us
 - slug: the-veteran
   name_en: The Veteran
   name_pt: O Veterano
+  description_en: 'It becomes available in Chapter 6.
+  
+  
+    When the player approaches a rock, they are greeted by Hamish Sinclair, who asks for help. He informs
+    the player that his horse, Buell, bucked him off and took his wooden leg with him, asking the player
+    for help retrieving his horse.
+  
+  
+    Once Buell is returned to Hamish, he tells the player that, if they please, they can go fishing with
+    him. The player is able to visit Hamish after one in-game day passes. He can then be found at Veteran''s
+    Homestead.'
+  description_pt: 'Fica disponível no Capítulo 6.
+  
+  
+    Ao se aproximar de uma rocha, o jogador encontra Hamish Sinclair pedindo ajuda: o cavalo dele, Buell,
+    o derrubou e fugiu levando sua perna de pau.
+  
+  
+    Depois que Buell é devolvido, Hamish convida o jogador para pescar com ele. Passado um dia no jogo,
+    ele pode ser encontrado em Veteran''s Homestead.'
   parts: 4
   source_url: https://reddead.fandom.com/wiki/The_Veteran
 - slug: the-wisdom-of-the-elders
   name_en: The Wisdom of the Elders
   name_pt: A Sabedoria dos Anciãos
+  description_en: 'A five-part stranger mission, available from Chapter 5.
+  
+  
+    The player finds a distressed man named Lemuel, laying beside a bridge. The man is incoherent and repeatedly
+    mentions Butcher Creek (and variations on the name), alongside rambling words like "the darkness" and
+    "it''s inside me". The protagonist assumes he is from the Butcher Creek settlement not far to the north,
+    and takes him there.'
+  description_pt: 'Missão de estranho em cinco partes, disponível a partir do Capítulo 5.
+  
+  
+    O jogador encontra um homem transtornado chamado Lemuel deitado ao lado de uma ponte. Ele fala coisas
+    sem sentido, repete o nome Butcher Creek (e variações) e frases como "a escuridão" e "está dentro de
+    mim". O protagonista imagina que ele seja do povoado de Butcher Creek, pouco ao norte, e o leva até
+    lá.'
   parts: 5
   source_url: https://reddead.fandom.com/wiki/The_Wisdom_of_the_Elders
 - slug: to-the-ends-of-the-earth
   name_en: To the Ends of the Earth
   name_pt: Cada Palmo de Terra
+  description_en: 'The quest becomes available during Chapter 2.
+  
+  
+    It was first exclusive to PC, but was later made available to consoles (for PS4 on December 13, 2019,
+    and for Xbox One on January 21, 2020). It was added alongside Photo Mode and other previously PC exclusive
+    features.
+  
+  
+    The player is asked by a plant collector, William, to collect four Yarrow for studies. After handing
+    over four of the plant on the mission, the player is rewarded with positive honor and Horse Reviver.'
+  description_pt: 'Fica disponível no Capítulo 2.
+  
+  
+    Primeiro foi exclusiva do PC e depois chegou aos consoles (PS4 em 13 de dezembro de 2019 e Xbox One
+    em 21 de janeiro de 2020), junto com o Modo Foto e outros recursos antes exclusivos do PC.
+  
+  
+    Um colecionador de plantas, William, pede ao jogador quatro milefólios para seus estudos. Ao entregá-los,
+    o jogador ganha honra e um Revigorante para Cavalo.'
   parts: 1
   source_url: https://reddead.fandom.com/wiki/To_the_Ends_of_the_Earth
 - slug: charlotte-balfour
   name_en: Charlotte Balfour missions
   name_pt: Missões de Charlotte Balfour
+  description_en: 'Charlotte Balfour is a minor character featured in Red Dead Redemption 2.
+  
+  
+    Prior to February 1893, Charlotte married a banker named Cal Balfour. Cal invited Charlotte to live
+    a simpler life in the wilderness, and so they bought the homestead in Willard''s Rest and departed from
+    Chicago.'
+  description_pt: 'Charlotte Balfour é uma personagem secundária de Red Dead Redemption 2.
+  
+  
+    Antes de fevereiro de 1893, Charlotte se casou com um banqueiro chamado Cal Balfour. Cal a convidou
+    para uma vida mais simples na natureza, e os dois compraram a propriedade em Willard''s Rest e deixaram
+    Chicago.'
   parts: 3
   source_url: https://reddead.fandom.com/wiki/Charlotte_Balfour

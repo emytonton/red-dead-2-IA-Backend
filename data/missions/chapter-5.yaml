@@ -19,42 +19,123 @@ items:
 - slug: welcome-to-the-new-world
   name_en: Welcome to the New World
   name_pt: Bem-Vindo ao Novo Mundo
+  description_en: 'It begins Chapter 5.
+  
+  
+    Having survived the shipwreck, and washed ashore on Guarma, Arthur begins searching for the gang.
+  
+  
+    On the shore of a sandy beach on a tropical island, Arthur wakes up, distraught and alone with no food
+    or water. He has no idea where he is and begins walking along the beach. Soon, his face becomes sunburned
+    from the heat and he collapses several times, but keeps going until he sees a wisp of smoke in the distance.'
+  description_pt: 'Abre o Capítulo 5.
+  
+  
+    Depois de sobreviver ao naufrágio e ser levado pelo mar até Guarma, Arthur começa a procurar o bando.
+  
+  
+    Ele acorda numa praia de ilha tropical, atordoado e sozinho, sem comida nem água, sem ideia de onde
+    está. Caminha pela areia, a pele queimada de sol, desmaia várias vezes, mas segue até ver uma fumaça
+    ao longe.'
   chapter: chapter-5
   order: 1
   source_url: https://reddead.fandom.com/wiki/Welcome_to_the_New_World
 - slug: a-kind-and-benevolent-despot
   name_en: A Kind and Benevolent Despot
   name_pt: Um Gentil e Benevolente Déspota
+  description_en: 'With the help of a local, Gloria, Dutch and Arthur infiltrate Fussar''s compound to rescue
+    Javier.
+  
+  
+    Arthur meets Dutch at a narrow ledge in a cliff. Dutch hands Arthur a flaming torch and they slowly
+    make their way across the cliff. Arthur asks where they are going to go after leaving Guarma and Dutch
+    says that they will head back to Saint Denis in the US, as that is the least place anyone will expect
+    them to go. Arthur is baffled and skeptical at this idea despite Dutch''s reassurances.'
+  description_pt: 'Com a ajuda de uma moradora, Gloria, Dutch e Arthur se infiltram no complexo de Fussar
+    para resgatar Javier.
+  
+  
+    Arthur encontra Dutch numa saliência estreita do penhasco. Dutch lhe entrega uma tocha e os dois atravessam
+    devagar. Arthur pergunta para onde vão depois de sair de Guarma, e Dutch diz que voltarão para Saint
+    Denis, o último lugar onde alguém os procuraria. Arthur fica perplexo e desconfiado, apesar das garantias
+    de Dutch.'
   chapter: chapter-5
   order: 2
   source_url: https://reddead.fandom.com/wiki/A_Kind_and_Benevolent_Despot
 - slug: savagery-unleashed
   name_en: Savagery Unleashed
   name_pt: Selvageria Desenfreada
+  description_en: 'In order to secure safe passage off the island, Arthur has agreed to rescue some local
+    workers for Hercule and Leon.
+  
+  
+    In the jungle, Arthur comes across a hanged person and a dart hits his neck. He pulls it off but collapses
+    to the ground.'
+  description_pt: 'Para garantir a saída da ilha em segurança, Arthur aceitou resgatar alguns trabalhadores
+    locais para Hercule e Leon.
+  
+  
+    Na selva, Arthur encontra uma pessoa enforcada e é atingido no pescoço por um dardo. Ele o arranca,
+    mas desaba no chão.'
   chapter: chapter-5
   order: 3
   source_url: https://reddead.fandom.com/wiki/Savagery_Unleashed
 - slug: hell-hath-no-fury
   name_en: Hell Hath No Fury
   name_pt: Inferno e Fúria
+  description_en: 'The gang meets Hercule at the fortress of Cinco Torres, and prepare to clear the waters
+    around the island so they can safely depart for America.
+  
+  
+    Arthur arrives at the fortress to find Dutch and the gang arguing with Hercule over the boat he promised
+    them. Hercule tells them they cannot leave yet because Alberto Fussar knows them and has ordered a ship
+    from Cuba to come and attack. He tells them that if they help him kill Fussar before he sends word about
+    them to America, then they can leave safely.'
+  description_pt: 'O bando encontra Hercule na fortaleza de Cinco Torres e se prepara para liberar as águas
+    em volta da ilha para partir em segurança para os Estados Unidos.
+  
+  
+    Arthur chega e encontra Dutch e o bando discutindo com Hercule pelo barco prometido. Hercule diz que
+    ainda não podem ir: Alberto Fussar sabe quem eles são e chamou um navio de Cuba para atacá-los. Se ajudarem
+    a matar Fussar antes que ele mande notícias aos Estados Unidos, poderão sair em segurança.'
   chapter: chapter-5
   order: 4
   source_url: https://reddead.fandom.com/wiki/Hell_Hath_No_Fury
 - slug: paradise-mercifully-departed
   name_en: Paradise Mercifully Departed
   name_pt: Partindo do Paraíso
+  description_en: Arthur and the gang must destroy the gun batteries on the coast and rescue the ship captain,
+    in order to leave the island.
+  description_pt: Arthur e o bando precisam destruir as baterias de canhões da costa e resgatar o capitão
+    do navio para sair da ilha.
   chapter: chapter-5
   order: 5
   source_url: https://reddead.fandom.com/wiki/Paradise_Mercifully_Departed
 - slug: dear-uncle-tacitus
   name_en: Dear Uncle Tacitus
   name_pt: Querido Tio Tacitus
+  description_en: Arthur heads for Shady Belle to try to track down the rest of the gang.
+  description_pt: Arthur vai até Shady Belle tentar encontrar o resto do bando.
   chapter: chapter-5
   order: 6
   source_url: https://reddead.fandom.com/wiki/Dear_Uncle_Tacitus
 - slug: fleeting-joy
   name_en: Fleeting Joy
   name_pt: Alegria Efêmera
+  description_en: 'Arthur is reunited with the gang at Lakay. Milton arrives with his Pinkertons, and attacks
+    the camp.
+  
+  
+    After Arthur finds the letter from Sadie at Shady Belle, he heads to the location described in the letter
+    near Lakay. Upon arrival, he is greeted by the others and given a drink. Sadie tells him that John has
+    been taken to the Sisika Penitentiary after he was arrested during the bank robbery, and is working
+    in a chain gang.'
+  description_pt: 'Arthur reencontra o bando em Lakay. Milton chega com seus Pinkertons e ataca o acampamento.
+  
+  
+    Depois de achar a carta de Sadie em Shady Belle, Arthur vai ao lugar indicado perto de Lakay, onde é
+    recebido pelos outros com uma bebida. Sadie conta que John foi levado para a Penitenciária de Sisika
+    depois de ser preso no assalto ao banco e está trabalhando acorrentado com outros presos.'
   chapter: chapter-5
   order: 7
   source_url: https://reddead.fandom.com/wiki/Fleeting_Joy

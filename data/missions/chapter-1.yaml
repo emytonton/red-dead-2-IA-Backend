@@ -19,36 +19,100 @@ items:
 - slug: outlaws-from-the-west
   name_en: Outlaws from the West
   name_pt: Fora da Lei Vindos do Oeste
+  description_en: Half frozen, close to death, and on the run, the Van der Linde gang find shelter in an
+    old abandoned mining town. Dutch, Arthur, and Micah head out to look for supplies.
+  description_pt: Meio congelado, à beira da morte e em fuga, o bando Van der Linde se abriga numa velha
+    cidade mineradora abandonada. Dutch, Arthur e Micah saem em busca de mantimentos.
   chapter: chapter-1
   order: 1
   source_url: https://reddead.fandom.com/wiki/Outlaws_from_the_West
 - slug: enter-pursued-by-a-memory
   name_en: Enter, Pursued by a Memory
   name_pt: Assombrado por uma Lembrança
+  description_en: John Marston has not returned from an earlier scouting trip. Arthur Morgan and Javier
+    Escuella ride out into the snow to look for him.
+  description_pt: John Marston não voltou de uma missão de reconhecimento. Arthur Morgan e Javier Escuella
+    saem pela neve para procurá-lo.
   chapter: chapter-1
   order: 2
   source_url: https://reddead.fandom.com/wiki/Enter,_Pursued_by_a_Memory
 - slug: the-aftermath-of-genesis
   name_en: The Aftermath of Genesis
   name_pt: As Consequências da Gênese
+  description_en: With the gang low on supplies and starving, Mr. Pearson sends Arthur and Charles out hunting.
+  description_pt: Com o bando sem mantimentos e passando fome, o Sr. Pearson manda Arthur e Charles caçar.
   chapter: chapter-1
   order: 3
   source_url: https://reddead.fandom.com/wiki/The_Aftermath_of_Genesis
 - slug: old-friends
   name_en: Old Friends
   name_pt: Velhos Amigos
+  description_en: 'Looking for information on the O''Driscolls'' planned train job, Dutch leads the gang
+    to attack their camp at Ewing Basin.
+  
+  
+    Arthur enters the men''s shack at Colter and finds Micah Bell and Bill Williamson arguing. The fight
+    almost turns violent before Dutch enters and scolds the pair, saying that Colm O''Driscoll is the one
+    who needs hitting. As the gang members head to their horses, Arthur asks if attacking their long-time
+    rivals is right given the gang''s current state.'
+  description_pt: 'Atrás de informações sobre o assalto a trem planejado pelos O''Driscoll, Dutch leva o
+    bando para atacar o acampamento deles em Ewing Basin.
+  
+  
+    Arthur entra no barracão dos homens em Colter e encontra Micah Bell e Bill Williamson discutindo. A
+    briga quase fica violenta até Dutch entrar e repreender os dois, dizendo que quem merece apanhar é Colm
+    O''Driscoll. Enquanto vão para os cavalos, Arthur pergunta se atacar os velhos rivais é uma boa ideia
+    no estado em que o bando está.'
   chapter: chapter-1
   order: 4
   source_url: https://reddead.fandom.com/wiki/Old_Friends
 - slug: who-the-hell-is-leviticus-cornwall
   name_en: Who the Hell is Leviticus Cornwall?
   name_pt: Quem Diabos é Leviticus Cornwall?
+  description_en: 'In need of money, and with the plans and explosives stolen from the O''Driscolls'' camp,
+    the gang rides out to rob Leviticus Cornwall''s private train.
+  
+  
+    Dutch, Arthur and the gang prepare to rob a private train owned by Leviticus Cornwall. Hosea objects,
+    claiming that Cornwall is wealthy and "no joke" and that they could just leave since the weather was
+    breaking but Dutch doesn’t listen and proceeds with the robbery along with the rest of the gang.'
+  description_pt: 'Precisando de dinheiro, e com os planos e os explosivos roubados do acampamento dos O''Driscoll,
+    o bando sai para roubar o trem particular de Leviticus Cornwall.
+  
+  
+    Hosea é contra: diz que Cornwall é rico, "não é brincadeira", e que eles poderiam simplesmente partir
+    agora que o tempo está melhorando. Dutch não ouve e segue com o assalto junto com o resto do bando.'
   chapter: chapter-1
   order: 5
   source_url: https://reddead.fandom.com/wiki/Who_the_Hell_is_Leviticus_Cornwall%3F
 - slug: eastward-bound
   name_en: Eastward Bound
   name_pt: Rumo ao Leste
+  description_en: 'It is the final mission of Chapter 1.
+  
+  
+    With renewed strength and the weather finally stable, the gang rides down from the mountains to set
+    up camp at Horseshoe Overlook.
+  
+  
+    After the gang decides to move east to Horseshoe Overlook, Arthur gets on a wagon with Hosea, and the
+    rest of the gang gets on wagons and horses for the ride.
+  
+  
+    After crossing a stream, one of the wheels on Arthur''s and Hosea''s wagon falls off. Charles, who was
+    riding with Bill, stays back with them to help. While putting the wheel back on, Hosea points out that
+    some Native Americans are watching them from a nearby cliff.'
+  description_pt: 'É a última missão do Capítulo 1.
+  
+  
+    Com as forças renovadas e o tempo enfim firme, o bando desce das montanhas para montar acampamento em
+    Horseshoe Overlook.
+  
+  
+    Arthur vai numa carroça com Hosea, e o resto do bando segue em carroças e a cavalo. Depois de atravessar
+    um riacho, uma das rodas da carroça de Arthur e Hosea se solta. Charles, que cavalgava com Bill, fica
+    para ajudar. Enquanto recolocam a roda, Hosea percebe que alguns nativos americanos os observam de um
+    penhasco próximo.'
   chapter: chapter-1
   order: 6
   source_url: https://reddead.fandom.com/wiki/Eastward_Bound

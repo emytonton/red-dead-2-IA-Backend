@@ -35,6 +35,7 @@ class Category(StrEnum):
     TREASURE_HUNT = "treasure_hunt"
     POINT_OF_INTEREST = "point_of_interest"
     COMPLETION_REQUIREMENT = "completion_requirement"
+    CHARACTER = "character"
 
 
 class Chapter(StrEnum):
@@ -123,6 +124,8 @@ class CategoryRules(_Model):
     requires_order: bool = False
     requires_group: bool = False
     requires_name_pt: bool = False
+    tracked: bool = True
+    """`False` = só enciclopédia: sem progresso e fora da % de conclusão."""
 
 
 CATEGORY_RULES: dict[Category, CategoryRules] = {
@@ -155,7 +158,13 @@ CATEGORY_RULES: dict[Category, CategoryRules] = {
     Category.COMPLETION_REQUIREMENT: CategoryRules(
         requires_group=True, requires_order=True, requires_name_pt=True
     ),
+    # Nomes próprios; bio PT-BR só quando a wiki PT-BR tem a página.
+    Category.CHARACTER: CategoryRules(requires_group=True, tracked=False),
 }
+
+TRACKED_CATEGORIES = frozenset(
+    category for category, rules in CATEGORY_RULES.items() if rules.tracked
+)
 
 
 def _duplicates(values: list[str]) -> list[str]:

@@ -19,114 +19,358 @@ items:
 - slug: further-questions-of-female-suffrage
   name_en: Further Questions of Female Suffrage
   name_pt: Mais Questões sobre o Sufrágio Feminino
+  description_en: 'To get her out of camp for a while, Arthur takes Sadie into Rhodes to collect supplies.
+  
+  
+    Arthur comes across Pearson and Sadie having a heated argument. Sadie is discontent with having to stay
+    in camp all day and do nothing but cook, stating that when her husband was alive, they shared the chores
+    around their ranch. Arthur decides to take her into Rhodes to buy more supplies for Pearson. Before
+    they leave, Pearson gives Arthur a letter to post for him.'
+  description_pt: 'Para tirá-la um pouco do acampamento, Arthur leva Sadie até Rhodes para buscar mantimentos.
+  
+  
+    Arthur encontra Pearson e Sadie numa discussão acalorada. Sadie está cansada de passar o dia só cozinhando
+    e lembra que, quando o marido era vivo, os dois dividiam as tarefas do rancho. Arthur decide levá-la
+    a Rhodes para comprar mantimentos para Pearson, que antes entrega a ele uma carta para pôr no correio.'
   chapter: chapter-3
   order: 1
   source_url: https://reddead.fandom.com/wiki/Further_Questions_of_Female_Suffrage
 - slug: friends-in-very-low-places
   name_en: Friends in Very Low Places
   name_pt: Amigos em Todos os Lugares
+  description_en: 'Trelawny invites Arthur to see a discouraged worker at Rhodes post office about any available
+    stagecoaches to rob.
+  
+  
+    Arthur speaks to Trelawny at camp, who asks him to come to Rhodes to speak to a teller at the post office,
+    who will be able to provide Arthur with tips about stagecoaches worth stealing.'
+  description_pt: Trelawny chama Arthur para falar com um funcionário desiludido do correio de Rhodes, que
+    pode indicar diligências que valem a pena roubar.
   chapter: chapter-3
   order: 2
   source_url: https://reddead.fandom.com/wiki/Friends_in_Very_Low_Places
 - slug: a-short-walk-in-a-pretty-town
   name_en: A Short Walk in a Pretty Town
   name_pt: Um Breve Passeio em uma Bela Cidade
+  description_en: 'Arthur, Micah, Bill and Sean go to meet some of the Gray boys in Rhodes to discuss a
+    security job.
+  
+  
+    Arthur meets the other three gang members in Rhodes for the “job”, although both he and Sean are deeply
+    suspicious. Before they can voice any more concerns, they are suddenly ambushed by the Grays. Sean is
+    instantly killed by a shot to the head, and Bill is shot in the shoulder. A massive shootout erupts
+    between the remaining three outlaws and the Gray gunmen.'
+  description_pt: 'Arthur, Micah, Bill e Sean vão a Rhodes encontrar alguns homens dos Gray para discutir
+    um serviço de segurança.
+  
+  
+    Arthur e Sean desconfiam do "trabalho", mas antes que possam dizer algo o bando cai numa emboscada dos
+    Gray. Sean morre na hora com um tiro na cabeça e Bill leva um tiro no ombro. Começa um tiroteio enorme
+    entre os três foras da lei que restam e os pistoleiros dos Gray.'
   chapter: chapter-3
   order: 3
   source_url: https://reddead.fandom.com/wiki/A_Short_Walk_in_a_Pretty_Town
 - slug: blood-feuds-ancient-and-modern
   name_en: Blood Feuds, Ancient and Modern
   name_pt: Rixas de Família, Velhas e Novas
+  description_en: 'Suspecting it was Catherine Braithwaite who kidnapped Jack, the van der Linde gang ride
+    to Braithwaite Manor to get him back.
+  
+  
+    Upon returning to camp after the events in Rhodes, Arthur learns from Abigail that Jack has disappeared.
+    The gang quickly determines that the Braithwaites took him as revenge for the gang stealing their prized
+    horses. Enraged, Dutch, Arthur, Hosea, John, Charles, Bill, Javier, and Lenny ride to Braithwaite Manor
+    to find Jack, while Micah and Kieran are tasked with protecting the camp.'
+  description_pt: 'Desconfiando que Catherine Braithwaite sequestrou Jack, o bando Van der Linde cavalga
+    até a Mansão Braithwaite para trazê-lo de volta.
+  
+  
+    Ao voltar de Rhodes, Arthur descobre por Abigail que Jack sumiu. O bando logo conclui que os Braithwaite
+    o levaram como vingança pelo roubo dos seus cavalos premiados. Furiosos, Dutch, Arthur, Hosea, John,
+    Charles, Bill, Javier e Lenny vão até a mansão, enquanto Micah e Kieran ficam protegendo o acampamento.'
   chapter: chapter-3
   order: 4
   source_url: https://reddead.fandom.com/wiki/Blood_Feuds,_Ancient_and_Modern
 - slug: the-battle-of-shady-belle
   name_en: The Battle of Shady Belle
   name_pt: A Batalha de Shady Belle
+  description_en: 'It is the final mission of Chapter 3.
+  
+  
+    John and Arthur clear out the last remaining Lemoyne Raiders from Shady Belle before the gang relocate
+    their caravan there.
+  
+  
+    The morning after the assault on the Braithwaite Manor, Dutch and Hosea unsuccessfully attempt to reassure
+    John—who is worried about Abigail’s retaliation—that Jack will be safe and rescued soon. Pinkerton agents
+    Milton and Ross find the gang''s camp at Clemens Point. They offer the gang a deal: that they will be
+    spared and granted amnesty if they leave and allow Dutch to be captured.'
+  description_pt: 'É a última missão do Capítulo 3.
+  
+  
+    John e Arthur expulsam os últimos Lemoyne Raiders de Shady Belle antes de o bando se mudar para lá.
+  
+  
+    Na manhã seguinte ao ataque à Mansão Braithwaite, Dutch e Hosea tentam, sem sucesso, tranquilizar John,
+    preocupado com a reação de Abigail, dizendo que Jack será resgatado em breve. Os agentes da Pinkerton
+    Milton e Ross encontram o acampamento em Clemens Point e oferecem um acordo: anistia para todos se forem
+    embora e deixarem Dutch ser preso.'
   chapter: chapter-3
   order: 5
   source_url: https://reddead.fandom.com/wiki/The_Battle_of_Shady_Belle
 - slug: the-new-south
   name_en: The New South
   name_pt: O Novo Sul
+  description_en: 'Arthur, Dutch and Hosea go out on a fishing trip.
+  
+  
+    The three men ride out of camp with the intent on going on a fishing trip. Not long after leaving camp,
+    the men encounter Archibald MacGregor and Leigh Gray - the town''s deputy and sheriff respectively -
+    transporting a wagon of captured criminals. Dutch spots Trelawny in the back small cell in the back
+    of the wagon, and asks why he is there. Sheriff Gray tells Dutch that Trelawny was caught running an
+    illegal gold prospecting operation, while Anders Anderson springs the lock and escapes with his henchmen.'
+  description_pt: 'Arthur, Dutch e Hosea saem para pescar.
+  
+  
+    Pouco depois de deixar o acampamento, encontram o subxerife Archibald MacGregor e o xerife Leigh Gray
+    levando uma carroça de presos. Dutch vê Trelawny na pequena cela dos fundos e pergunta o motivo. O xerife
+    diz que ele foi pego numa operação ilegal de garimpo de ouro, enquanto Anders Anderson abre a fechadura
+    e foge com seus capangas.'
   chapter: chapter-3
   order: 6
   source_url: https://reddead.fandom.com/wiki/The_New_South
 - slug: the-course-of-true-love-i
   name_en: The Course of True Love I
   name_pt: A Rota do Verdadeiro Amor - Parte I
+  description_en: 'Dutch asks you to sniff around Caliga Hall to see what you can find out about the Grays.
+  
+  
+    Arthur will first ride to Caliga Hall, where he will go to the front entrance of the property. The guards
+    stop him, but after telling them that Leigh Gray permitted him to look around, they let him through.
+    He then heads to the front steps, and finds a servant who he will question about the family. The servant
+    will tell him to speak to Beau Gray, who is round the side of the house.'
+  description_pt: 'Dutch pede que Arthur investigue Caliga Hall para descobrir o que puder sobre os Gray.
+  
+  
+    Na entrada da propriedade, os guardas o barram, mas o deixam passar quando ele diz que Leigh Gray permitiu
+    a visita. Na escadaria, Arthur interroga um criado sobre a família, que o manda falar com Beau Gray,
+    do lado da casa.'
   chapter: chapter-3
   order: 7
   source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_I
 - slug: american-distillation
   name_en: American Distillation
   name_pt: Destilação Americana
+  description_en: Arthur, Dutch and Bill become temporarily deputized citizens of the Scarlett Meadows Sheriff's
+    Office as they help Archibald shut down a moonshine distillery and steal a wagon-load of the Braithwaites'
+    moonshine.
+  description_pt: Arthur, Dutch e Bill viram ajudantes temporários do xerife de Scarlett Meadows para ajudar
+    Archibald a fechar um alambique clandestino e roubar uma carroça de bebida dos Braithwaite.
   chapter: chapter-3
   order: 8
   source_url: https://reddead.fandom.com/wiki/American_Distillation
 - slug: an-honest-mistake
   name_en: An Honest Mistake
   name_pt: Boas Intenções
+  description_en: 'Uncle receives a tip-off and rides off with Arthur, Charles and Bill to rob a wagon carrying
+    payroll.
+  
+  
+    In camp, Molly O''Shea calls Arthur over to talk to him about Dutch. However, they are quickly interrupted
+    by Uncle, who has received a tip-off about a supply wagon which is allegedly unguarded. Arthur is at
+    first reluctant, but agrees on it as long as Uncle comes along.'
+  description_pt: 'O Tio recebe uma dica e sai com Arthur, Charles e Bill para roubar uma carroça que leva
+    o pagamento de trabalhadores.
+  
+  
+    No acampamento, Molly O''Shea chama Arthur para falar de Dutch, mas o Tio interrompe: soube de uma carroça
+    de suprimentos que estaria sem proteção. Arthur reluta, mas aceita desde que o Tio vá junto.'
   chapter: chapter-3
   order: 9
   source_url: https://reddead.fandom.com/wiki/An_Honest_Mistake
 - slug: the-course-of-true-love-ii
   name_en: The Course of True Love II
   name_pt: A Rota do Verdadeiro Amor - Parte II
+  description_en: 'Beau Gray asks Arthur to deliver a letter to Penelope Braithwaite at Braithwaite Manor.
+  
+  
+    Arthur will first ride to Braithwaite Manor, where he will attempt to sneak undetected to the back of
+    the manor, where Penelope is. After reaching Penelope, Arthur will deliver her Beau''s letter, and she
+    will give you one of her own. You will once again sneak out of the manor, and deliver it to Beau.'
+  description_pt: 'Beau Gray pede que Arthur entregue uma carta a Penelope Braithwaite na Mansão Braithwaite.
+  
+  
+    Arthur precisa entrar escondido até os fundos da mansão, onde Penelope está, entregar a carta de Beau,
+    receber a resposta dela e sair sem ser visto para levá-la a Beau.'
   chapter: chapter-3
   order: 10
   source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_II
 - slug: the-course-of-true-love-iii
   name_en: The Course of True Love III
   name_pt: A Rota do Verdadeiro Amor - Parte III
+  description_en: At the request of Beau, Arthur drives Penelope and other protesters through Rhodes as
+    they participate in a women's suffrage rally lead by Olive Calhoon.
+  description_pt: A pedido de Beau, Arthur conduz Penelope e outras manifestantes pelas ruas de Rhodes numa
+    passeata pelo voto feminino liderada por Olive Calhoon.
   chapter: chapter-3
   order: 11
   source_url: https://reddead.fandom.com/wiki/The_Course_of_True_Love_III
 - slug: advertising-the-new-american-art
   name_en: Advertising, The New American Art
   name_pt: Propaganda, a Nova Arte Americana
+  description_en: 'Catherine Braithwaite pays Hosea and Arthur to head into Rhodes and hand out the stolen
+    moonshine for free at the local saloon.
+  
+  
+    Whilst at camp, Abigail informs Arthur that Hosea and John are waiting at the stolen moonshine stash
+    for him, to attempt to sell it back to the Braithwaites, and that Hosea wants Arthur to join him instead,
+    because John has now been instructed by Dutch to look into something else. Arthur heads over to them.'
+  description_pt: 'Catherine Braithwaite paga Hosea e Arthur para irem a Rhodes distribuir de graça, no
+    saloon da cidade, a bebida roubada.
+  
+  
+    No acampamento, Abigail avisa que Hosea e John esperam Arthur no esconderijo da bebida para tentar vendê-la
+    de volta aos Braithwaite. Como Dutch mandou John cuidar de outra coisa, Hosea quer Arthur no lugar dele.'
   chapter: chapter-3
   order: 12
   source_url: https://reddead.fandom.com/wiki/Advertising,_The_New_American_Art
 - slug: magicians-for-sport
   name_en: Magicians for Sport
   name_pt: Mágicos nas Horas Vagas
+  description_en: 'Arthur and Charles go to track down Trelawny at his rental caravan in Rhodes.
+  
+  
+    Remembering Trelawny''s warnings about bounty hunters in the area, Arthur goes to speak with Dutch,
+    who brushes it off as most likely a rumor, but nonetheless asks him and Charles to go check on Trelawny,
+    as they haven''t heard from him for some time. The pair investigate his caravan in Rhodes and find signs
+    of violence, before deducing that he must have been taken by bounty hunters.
+  
+  
+    Arthur and Charles follow Trelawny''s trail to the woods, where they find two men - with Trelawny''s
+    walking cane next to them.'
+  description_pt: 'Arthur e Charles vão atrás de Trelawny na carroça alugada dele em Rhodes.
+  
+  
+    Lembrando o aviso de Trelawny sobre caçadores de recompensa na região, Arthur fala com Dutch, que acha
+    que é boato mas pede aos dois que vejam como ele está, já que ninguém tem notícias dele. Na carroça,
+    encontram sinais de violência e concluem que ele foi levado. Seguindo o rastro até a mata, acham dois
+    homens com a bengala de Trelawny ao lado.'
   chapter: chapter-3
   order: 13
   source_url: https://reddead.fandom.com/wiki/Magicians_for_Sport
 - slug: the-fine-joys-of-tobacco
   name_en: The Fine Joys of Tobacco
   name_pt: Os Simples Prazeres do Tabaco
+  description_en: Working with the Braithwaites, Arthur and Sean drive to Caliga Hall with the remaining
+    moonshine and attempt to use it to burn the Grays' tobacco fields.
+  description_pt: Trabalhando para os Braithwaite, Arthur e Sean levam o resto da bebida até Caliga Hall
+    e tentam usá-la para incendiar as plantações de tabaco dos Gray.
   chapter: chapter-3
   order: 14
   source_url: https://reddead.fandom.com/wiki/The_Fine_Joys_of_Tobacco
 - slug: horse-flesh-for-dinner
   name_en: Horse Flesh for Dinner
   name_pt: Bife a Cavalo
+  description_en: 'To get back at the Braithwaites, Tavish Gray asks Arthur, John and Javier to steal prized
+    horses from Braithwaite Manor that he claims will sell for $5000.
+  
+  
+    Arthur, John, and Javier group at the stables at Caliga Hall, where they are tasked by Tavish Gray to
+    steal the Braithwaites'' prized horses.
+  
+  
+    The three make their way to the south side of Braithwaite Manor, where they are stopped by a guard.
+    John lies that the group are there to make a large investment in the stables, which convinces the guard
+    to allow them access to the grounds.'
+  description_pt: 'Para se vingar dos Braithwaite, Tavish Gray pede que Arthur, John e Javier roubem cavalos
+    premiados da Mansão Braithwaite que, segundo ele, valem US$ 5.000.
+  
+  
+    Os três se reúnem nos estábulos de Caliga Hall e seguem para o lado sul da mansão, onde um guarda os
+    para. John mente que estão ali para fazer um grande investimento nos estábulos, e o guarda os deixa
+    entrar.'
   chapter: chapter-3
   order: 15
   source_url: https://reddead.fandom.com/wiki/Horse_Flesh_for_Dinner
 - slug: blessed-are-the-peacemakers
   name_en: Blessed are the Peacemakers
   name_pt: Bem-Aventurados os Pacificadores
+  description_en: 'Suspecting a trap, Micah asks Arthur to observe an arranged meeting between Dutch and
+    Colm O''Driscoll from afar.
+  
+  
+    Pearson met some O''Driscolls on the road who said they wanted to arrange a parley. Hosea calls it a
+    trap, but Micah seems to think it is worth looking into and helps convince Dutch to go. Arthur accompanies
+    Dutch and Micah as a bodyguard to watch over the meeting from a distance. Arthur takes the high ground;
+    Dutch and Colm meet. Dutch attempts to make amends, but it is clear that Colm is only there to sneer
+    at Dutch and his gang.'
+  description_pt: 'Desconfiando de uma armadilha, Micah pede que Arthur observe de longe um encontro combinado
+    entre Dutch e Colm O''Driscoll.
+  
+  
+    Pearson encontrou alguns O''Driscoll na estrada, que disseram querer uma conversa. Hosea acha que é
+    armadilha, mas Micah convence Dutch a ir. Arthur acompanha os dois como guarda-costas e fica num ponto
+    alto. Dutch tenta fazer as pazes, mas fica claro que Colm só está ali para zombar dele e do bando.'
   chapter: chapter-3
   order: 16
   source_url: https://reddead.fandom.com/wiki/Blessed_are_the_Peacemakers
 - slug: preaching-forgiveness-as-he-went
   name_en: Preaching Forgiveness as He Went
   name_pt: Pregando Perdão por onde Passa
+  description_en: 'Following a lead about the Lemoyne Raiders sitting on a pile of weapons, Lenny and Arthur
+    ride out deep into the woods towards Shady Belle.
+  
+  
+    Lenny calls over Arthur in camp, telling him that he has heard of a manor called Shady Belle deep in
+    the woods used by the Lemoyne Raiders. Lenny explains that they are delusional ex-confederates who still
+    want an army and, in order to fund it, they have a huge stockpile of weapons at their hideout, which
+    they can sell to finance their operations.'
+  description_pt: 'Seguindo uma pista de que os Lemoyne Raiders estão sentados numa pilha de armas, Lenny
+    e Arthur cavalgam mata adentro rumo a Shady Belle.
+  
+  
+    Lenny conta a Arthur que ouviu falar de uma mansão chamada Shady Belle, no meio da floresta, usada pelos
+    Raiders: ex-confederados iludidos que ainda querem um exército e guardam um grande arsenal no esconderijo
+    para vender e financiar suas operações.'
   chapter: chapter-3
   order: 17
   source_url: https://reddead.fandom.com/wiki/Preaching_Forgiveness_as_He_Went
 - slug: sodom-back-to-gomorrah
   name_en: Sodom? Back to Gomorrah
   name_pt: Sodoma? Voltando para Gomorra
+  description_en: 'With the heat in Valentine having died down, Bill decides it''s finally time to hit the
+    bank. Karen causes a distraction while Arthur handles the vaults.
+  
+  
+    While in camp at Clemens Point, Bill asks Arthur to speak with him. Informing Arthur that him and Karen
+    have planned to rob the bank in Valentine, Bill tells Arthur to come along. Arthur is skeptical at first,
+    but eventually comes around to the idea. Lenny joins the group, and the four change into new clothes
+    and prepare to ride out.'
+  description_pt: 'Com a poeira baixando em Valentine, Bill decide que chegou a hora de assaltar o banco.
+    Karen distrai todo mundo enquanto Arthur cuida do cofre.
+  
+  
+    No acampamento em Clemens Point, Bill conta que ele e Karen planejaram o assalto e chama Arthur. Ele
+    desconfia no início, mas topa. Lenny se junta ao grupo, e os quatro trocam de roupa e partem.'
   chapter: chapter-3
   order: 18
   source_url: https://reddead.fandom.com/wiki/Sodom%3F_Back_to_Gomorrah
 - slug: money-lending-and-other-sins-iv
   name_en: Money Lending and Other Sins IV
   name_pt: Agiotagem e Outros Pecados - Parte IV  # inferido pelo padrão da série; sem página na wiki PT-BR
+  description_en: 'It takes place in Chapter 3.
+  
+  
+    Leopold Strauss wants Arthur to retrieve some money from Winton Holmes, an unemployed refinery worker,
+    and from Gwyn Hughes, an apprentice undertaker.
+  
+  
+    Gwyn will be located at an Undertaker (Mortician''s) in Rhodes doing woodworking on a coffin.'
+  description_pt: 'Acontece no Capítulo 3.
+  
+  
+    Leopold Strauss quer que Arthur cobre dinheiro de Winton Holmes, um operário de refinaria desempregado,
+    e de Gwyn Hughes, aprendiz de agente funerário, que trabalha num caixão na funerária de Rhodes.'
   chapter: chapter-3
   order: 19
   tags:

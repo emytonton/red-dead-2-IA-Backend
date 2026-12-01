@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from rdr2.catalog.dataset import CATEGORY_RULES, Category, Chapter, Tag
+from rdr2.catalog.dataset import CATEGORY_RULES, TRACKED_CATEGORIES, Category, Chapter, Tag
 from rdr2.ingestion.dataset_loader import Dataset, load_dataset
 
 DATA = Path(__file__).resolve().parents[1] / "data"
@@ -37,6 +37,7 @@ def test_every_category_has_items() -> None:
         (Category.BOUNTY, 21),
         (Category.TREASURE_HUNT, 8),
         (Category.POINT_OF_INTEREST, 50),
+        (Category.CHARACTER, 372),
     ],
 )
 def test_fixed_size_categories(category: Category, expected: int) -> None:
@@ -65,3 +66,13 @@ def test_legendary_counts() -> None:
 def test_weapons_follow_compendium_list() -> None:
     weapons = dataset().items(Category.WEAPON)
     assert sum(Tag.UNVERIFIED not in weapon.tags for weapon in weapons) == 60
+
+
+def test_characters_are_an_untracked_encyclopedia() -> None:
+    assert Category.CHARACTER not in TRACKED_CATEGORIES
+    assert set(Category) - {Category.CHARACTER} == TRACKED_CATEGORIES
+    gang = [
+        i.name_en for i in dataset().items(Category.CHARACTER) if i.group == "van-der-linde-gang"
+    ]
+    assert {"Arthur Morgan", "Dutch van der Linde", "John Marston", "Sadie Adler"} <= set(gang)
+    assert "Angelo Bronte" not in gang
